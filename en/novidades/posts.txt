@@ -7,6 +7,24 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 3, 2026 | Version 0.55: shotgun, rifle and a volume fix
+jogo: tamboken
+Version 0.55 is out for testers. The highlights:
+
+**Volume fixed.** The Music, Voices and Effects sliders now really work. Halfway down is much quieter, and all the way down is silent.
+
+**Two new two-handed guns.** Bento holds them with both hands, stock against the shoulder:
+- **Lever-Action Rifle:** fine aim, a strong shot from very far away. He works the lever after every shot. Unlocks at Echo Canyon.
+- **12-Gauge Pump Shotgun:** an area shot that knocks down anyone standing near the target ("BUCKSHOT!"). Few shells, and a "chk-chk" after every shot. Unlocks at the Ventania Relay Station, up North.
+- At the forge, both have their own upgrades: more ammo and faster cocking.
+- When Bento switches to the sword, the long gun hangs on his back.
+
+[foto: ../../novidades/fotos/armas-duas-maos.jpg]
+
+**Forge by location.** There's a new SHOTGUNS tab, and guns and outfits now unlock as Bento moves across the map: Vila Poeira, Pedra Funda, Kaminari Port, Fort Ferrugem, Echo Canyon and the North. The next place shows up with a lock and a price, and places further away show as "???".
+
+**Target practice.** The gun changes the shot. The 12-gauge has a big reticle and can knock down up to 3 at once (watch out for the townsfolk!). The rifle has a fine reticle, fires faster and makes headshots easier.
+
 === Nov 27, 2026 | A new game in the forge: Golden Key
 While TAMBOKEN is in closed testing, the workshop has already started the next game. The name is still a working title: **Golden Key**.
 

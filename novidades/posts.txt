@@ -27,6 +27,24 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 03/12/2026 | Versão 0.55: espingarda, rifle e volume consertado
+jogo: tamboken
+Saiu a versão 0.55 para os testadores. O principal:
+
+**Volume consertado.** As barras de Música, Vozes e Efeitos agora funcionam de verdade. Na metade, o som fica bem mais baixo, e zerada fica mudo.
+
+**Duas armas novas, de duas mãos.** O Bento segura com as duas mãos e a coronha no ombro:
+- **Rifle de Alavanca:** mira fina, tiro forte e de muito longe. A cada tiro ele puxa a alavanca. Abre no Cânion do Eco.
+- **Espingarda 12 de bombear:** tiro em área, que derruba quem está junto do alvo ("CHUMBO GROSSO!"). Tem poucos cartuchos e faz "tchac-tchac" a cada tiro. Abre na Muda do Ventania, no Norte.
+- Na ferraria, as duas têm melhorias próprias: mais munição e engatilhar mais rápido.
+- Quando o Bento está com a espada, a arma longa fica pendurada nas costas.
+
+[foto: fotos/armas-duas-maos.jpg]
+
+**Ferraria por lugar.** Tem uma aba nova, ESPINGARDAS, e agora as armas e roupas liberam conforme o Bento avança no mapa: Vila Poeira, Pedra Funda, Porto Kaminari, Forte Ferrugem, Cânion do Eco e Norte. O próximo lugar aparece com cadeado e preço, e os mais longe ficam como "???".
+
+**Tiro ao alvo.** A arma muda o tiro. A 12 tem mira grande e derruba até 3 de uma vez (cuidado com os moradores!). O rifle tem mira fina, é mais rápido e facilita acertar na cabeça.
+
 === 27/11/2026 | Jogo novo na forja: Golden Key
 Enquanto o TAMBOKEN está no teste fechado, a oficina já começou o próximo jogo. O nome ainda é provisório: **Golden Key**.
 
