@@ -3,97 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jogos — TAMBOKEN</title>
-<meta name="description" content="Jogos de ação em 3D com visual de pixel art pintada, feitos no Brasil. Conheça o TAMBOKEN: um samurai com revólver no faroeste brasileiro.">
+<title>Mestre X Jogos — TAMBOKEN e Golden Key</title>
+<meta name="description" content="Jogos de ação em 3D feitos no Brasil. TAMBOKEN: um samurai com revólver no faroeste brasileiro. Golden Key: hack and slash sombrio.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="TAMBOKEN">
-<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Mestre X Jogos">
 <meta property="og:url" content="https://mestrexo-creator.github.io/">
-<meta property="og:title" content="TAMBOKEN e outros jogos">
-<meta property="og:description" content="Jogos de ação em 3D com visual de pixel art pintada, feitos no Brasil. Conheça o TAMBOKEN: um samurai com revólver no faroeste brasileiro.">
+<meta property="og:title" content="Mestre X Jogos — TAMBOKEN e Golden Key">
+<meta property="og:description" content="Jogos de ação em 3D feitos no Brasil. TAMBOKEN: um samurai com revólver no faroeste brasileiro. Golden Key: hack and slash sombrio.">
 <meta property="og:image" content="https://mestrexo-creator.github.io/tamboken/imagens/previa.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="TAMBOKEN: Bento corre com a katana pela rua da Vila Poeira">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://mestrexo-creator.github.io/">
-<meta name="theme-color" content="#1a0f0a">
-<link rel="alternate" hreflang="en" href="en/">
-<link rel="icon" href="tamboken/imagens/cartao.jpg">
-<link rel="stylesheet" href="assets/estilo.css">
+<meta name="theme-color" content="#0f0f12">
+<!-- Esta página só leva ao JOGO EM DESTAQUE (escolhido no config.js). -->
+<script src="config.js"></script>
+<script>
+  var destino = ((window.SITE && SITE.jogoEmDestaque) || "tamboken") + "/" + location.search + location.hash;
+  location.replace(destino);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=tamboken/"></noscript>
+<style>body{background:#0f0f12;color:#ddd;font-family:Georgia,serif;text-align:center;padding:40px}a{color:#e0b860}</style>
 </head>
 <body>
-<a class="pular" href="#conteudo">Pular para o conteúdo</a>
-
-<header class="topo">
-  <div class="envolve">
-    <a class="marca" href="./" data-estudio>TAMBOKEN</a>
-    <nav class="menu" aria-label="Menu">
-      <a href="./" aria-current="page">Jogos</a>
-      <a href="tamboken/">TAMBOKEN</a>
-      <a href="novidades/">Novidades</a>
-      <a class="idioma" href="en/" lang="en" hreflang="en">English</a>
-    </nav>
-  </div>
-</header>
-
-<main id="conteudo">
-  <section class="estudio-capa">
-    <div class="envolve">
-      <h1 data-estudio>TAMBOKEN</h1>
-      <p class="intro">Jogos de ação em 3D com cara de PS1 e visual de pixel art pintada, feitos no Brasil, com dublagem em português.</p>
-    </div>
-  </section>
-
-  <section class="secao">
-    <div class="envolve">
-      <h2>Jogos</h2>
-      <div class="jogos">
-        <!-- ===== Um cartão por jogo. Para um jogo novo, copie este bloco <a>...</a> ===== -->
-        <a class="jogo-cartao" href="tamboken/">
-          <img src="tamboken/imagens/cartao.jpg" alt="TAMBOKEN" width="920" height="430">
-          <div class="corpo">
-            <h3>TAMBOKEN</h3>
-            <p>Um samurai com revólver no faroeste brasileiro. Android em teste fechado; Steam depois.</p>
-          </div>
-        </a>
-        <!-- ===== fim do cartão ===== -->
-
-        <a class="jogo-cartao" href="novidades/">
-          <img src="novidades/fotos/golden-key-cartao.jpg" alt="Golden Key: o guerreiro Ryzen enfrenta um esqueleto na sala de treino" width="920" height="430">
-          <div class="corpo">
-            <h3>Golden Key <span class="selo">Em produção</span></h3>
-            <p>Novo jogo de ação e exploração em 3D, com masmorras, saque e um dragão. Nome provisório. Acompanhe a fabricação nas novidades.</p>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="secao escura">
-    <div class="envolve">
-      <h2>Últimas novidades</h2>
-      <div class="posts resumo-posts" data-posts="novidades/posts.txt" data-limite="3"></div>
-      <p style="margin-top:22px"><a href="novidades/">Ver todas as novidades →</a></p>
-    </div>
-  </section>
-  <div class="envolve compartilhar-pagina"><a class="botao secundario zap" data-zap="TAMBOKEN: jogos de ação feitos no Brasil. Dá uma olhada!" href="#"><span>Mandar no WhatsApp</span></a></div>
-</main>
-
-<footer class="rodape">
-  <div class="envolve">
-    <div>© <span data-ano>2026</span> <span data-estudio>TAMBOKEN</span>. Feito com Godot.</div>
-    <nav aria-label="Rodapé">
-      <a href="novidades/">Novidades</a>
-      <a href="tamboken/privacidade.html">Privacidade do TAMBOKEN</a>
-      <a href="tamboken/termos.html">Termos do TAMBOKEN</a>
-      <a href="en/" lang="en">English</a>
-    </nav>
-  </div>
-</footer>
-
-<script src="config.js"></script>
-<script src="assets/site.js"></script>
-<script data-goatcounter="https://mestrex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<p><a href="tamboken/">Entrar no site</a></p>
 </body>
 </html>

@@ -231,3 +231,26 @@ a.zap:not(:has(svg))::before {
 .compartilhar-pagina { text-align: center; padding: 28px 0 0; }
 @media (prefers-reduced-motion: reduce) { .capa-video { animation: none; } }
 .chamada p + p { margin-top: 10px; }
+
+
+/* ============ Barra de abas do estúdio (neutra: serve para todos os jogos) ============ */
+.topo { background: rgba(15, 15, 18, .96); border-bottom: 1px solid #2c2c33; }
+.topo .envolve { min-height: 58px; }
+.marca { font-family: "Bitter", Georgia, serif; font-weight: 800; font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase; color: #ececf0; }
+.marca:hover { color: #fff; }
+.abas { gap: 4px; }
+.abas .aba { position: relative; color: #b9b9c2; padding: 17px 12px 15px; font-size: .95rem; font-weight: 700; }
+.abas .aba::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0; background: transparent; transition: background .15s; }
+.abas .aba:hover, .abas .aba.ativa { color: #fff; }
+.abas .aba-tamboken:hover::after, .abas .aba-tamboken.ativa::after { background: #e0702a; }
+.abas .aba-gk:hover::after, .abas .aba-gk.ativa::after { background: #c9a24c; }
+.abas .aba-novidades:hover::after, .abas .aba-novidades.ativa::after { background: #8a8a96; }
+.abas .idioma { color: #b9b9c2; border-color: #3a3a44; margin-left: 8px; }
+@media (max-width: 640px) {
+  .topo .envolve { flex-wrap: wrap; gap: 0; padding-top: 8px; }
+  .marca { width: 100%; font-size: .9rem; }
+  .abas .aba { padding: 10px 8px 12px; font-size: .9rem; }
+  .abas .aba::after { left: 6px; right: 6px; }
+  .topo .envolve { position: relative; }
+  .abas .idioma { position: absolute; top: 6px; right: 20px; margin: 0; padding: 1px 10px; font-size: .78rem; }
+}

@@ -1,0 +1,101 @@
+/* =====================================================================
+   GOLDEN KEY — visual próprio (fantasia sombria: pedra, ferro, ouro velho)
+   Carregado DEPOIS do assets/estilo.css só nas páginas do Golden Key.
+   Fontes: Cinzel e Cinzel Decorative (SIL OFL, uso comercial permitido).
+   ===================================================================== */
+@font-face { font-family: "Cinzel"; src: url("../assets/fontes/Cinzel.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Cinzel Decorative"; src: url("../assets/fontes/CinzelDecorative-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+body.gk {
+  --gk-noite: #0b0b0e;
+  --gk-pedra: #141418;
+  --gk-pedra-2: #1c1b21;
+  --gk-borda: #34313a;
+  --gk-ouro: #c9a24c;
+  --gk-ouro-velho: #8c6f2e;
+  --gk-texto: #e4ddd0;
+  --gk-suave: #a49d92;
+  background: var(--gk-noite);
+  color: var(--gk-texto);
+}
+.gk h1, .gk h2, .gk h3 { font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .04em; }
+.gk h2 { color: var(--gk-ouro); text-shadow: none; font-size: clamp(1.6rem, 3.6vw, 2.3rem); }
+.gk a { color: var(--gk-ouro); }
+.gk .secao { padding-top: 64px; padding-bottom: 64px; }
+
+/* ---------- Capa ---------- */
+.gk-capa {
+  padding: 64px 0 56px; border-bottom: 1px solid var(--gk-borda);
+  background:
+    radial-gradient(ellipse at 72% 45%, rgba(140, 150, 175, .16), transparent 55%),
+    radial-gradient(ellipse at 20% 110%, rgba(201, 162, 76, .10), transparent 50%),
+    linear-gradient(#0b0b0e, #121216);
+}
+.gk-capa-grade { display: grid; grid-template-columns: 1.15fr .85fr; gap: 44px; align-items: center; }
+.gk .selo { background: transparent; color: var(--gk-ouro); border: 1px solid var(--gk-ouro-velho); border-radius: 2px; letter-spacing: .18em; }
+.gk .titulo-jogo {
+  font-family: "Cinzel Decorative", "Cinzel", serif; font-weight: 700;
+  font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.05; margin: 6px 0 0;
+  color: var(--gk-ouro);
+  background: linear-gradient(180deg, #f0d48a 0%, #c9a24c 45%, #7a5a22 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  text-shadow: none; filter: drop-shadow(0 3px 0 #000) drop-shadow(0 0 22px rgba(201, 162, 76, .18));
+}
+.gk .lema { font-family: "Cinzel", serif; font-weight: 600; font-size: clamp(1.1rem, 2.4vw, 1.55rem); color: var(--gk-texto); text-shadow: 0 2px 8px #000; margin: 16px 0 0; line-height: 1.35; }
+.gk .resumo { color: var(--gk-suave); text-shadow: none; }
+.gk .capa-extra a { color: var(--gk-texto); }
+.gk-retrato { margin: 0; padding: 10px; background: linear-gradient(var(--gk-pedra-2), var(--gk-pedra)); border: 1px solid var(--gk-borda); border-radius: 160px 160px 6px 6px; box-shadow: 0 20px 50px rgba(0, 0, 0, .6); }
+.gk-retrato img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 150px 150px 3px 3px; }
+@media (max-width: 760px) { .gk-capa-grade { grid-template-columns: 1fr; } .gk-retrato { max-width: 340px; } }
+
+/* ---------- Ornamento (no lugar da divisa de faroeste) ---------- */
+.gk-ornamento { display: flex; align-items: center; gap: 16px; max-width: 520px; margin: 0 auto; color: var(--gk-ouro); font-size: 1.1rem; }
+.gk-ornamento::before, .gk-ornamento::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gk-ouro-velho), transparent); }
+
+/* ---------- História ---------- */
+.gk-texto { max-width: 760px; text-align: center; }
+.gk-texto p { color: var(--gk-suave); font-size: 1.08rem; }
+.gk-texto p:first-of-type::first-letter { font-family: "Cinzel Decorative", serif; font-size: 3.2em; float: left; line-height: .9; margin: 4px 10px 0 0; color: var(--gk-ouro); }
+.gk-texto p:first-of-type { text-align: left; }
+.gk-texto p + p { text-align: left; }
+
+/* ---------- Heróis ---------- */
+.gk-herois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 30px; }
+@media (max-width: 860px) { .gk-herois { grid-template-columns: 1fr; } }
+.gk-heroi { position: relative; background: linear-gradient(180deg, var(--gk-pedra-2), var(--gk-pedra)); border: 1px solid var(--gk-borda); padding: 26px 24px 28px; text-align: center; }
+.gk-heroi::before { content: ""; position: absolute; left: 50%; top: -1px; width: 60px; height: 2px; transform: translateX(-50%); background: var(--gk-ouro); }
+.gk-heroi h3 { font-size: 1.7rem; color: var(--gk-texto); margin: 0 0 10px; }
+.gk-heroi p { margin: 0; color: var(--gk-suave); }
+.gk-heroi .gk-classe { font-family: "Cinzel", serif; font-size: .78rem; text-transform: uppercase; letter-spacing: .2em; font-weight: 700; color: var(--gk-ouro); margin-bottom: 6px; }
+
+/* ---------- Ameaças (lápides de pedra) ---------- */
+.gk-pedra { background: var(--gk-pedra); border-top: 1px solid var(--gk-borda); border-bottom: 1px solid var(--gk-borda); }
+.gk .intro { color: var(--gk-suave); }
+.gk-procurados { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 30px; }
+@media (max-width: 960px) { .gk-procurados { grid-template-columns: repeat(2, 1fr); } .gk-dragao { grid-column: span 2; } .gk-dragao .gk-sem-retrato { aspect-ratio: 2 / 1; } }
+.gk-procurado {
+  margin: 0; text-align: center; padding: 16px 12px 20px;
+  background: linear-gradient(180deg, #24232a, #16161a); border: 1px solid #3c3943;
+  border-radius: 110px 110px 4px 4px; box-shadow: inset 0 0 30px rgba(0, 0, 0, .6), 0 10px 24px rgba(0, 0, 0, .45);
+}
+.gk-faixa { font-family: "Cinzel", serif; font-weight: 700; font-size: .78rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gk-ouro); margin: 6px 0 12px; }
+.gk-procurado img, .gk-sem-retrato { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border: 1px solid #3c3943; border-radius: 90px 90px 2px 2px; }
+.gk-sem-retrato { display: grid; place-items: center; background: radial-gradient(circle at 50% 45%, #1f1e25, #0b0b0e 70%); font-family: "Cinzel Decorative", serif; font-size: 4.5rem; color: #3c3943; }
+.gk-procurado h3 { font-size: 1.1rem; margin: 14px 0 4px; color: var(--gk-texto); }
+.gk-procurado p { margin: 0; font-size: .92rem; color: var(--gk-suave); }
+.gk-dragao .gk-sem-retrato { color: #5a3b22; background: radial-gradient(circle at 50% 60%, rgba(160, 80, 30, .18), #0b0b0e 70%); }
+
+/* ---------- Galeria ---------- */
+.gk .galeria button { border: 1px solid var(--gk-borda); border-radius: 2px; }
+.gk-galeria img { aspect-ratio: 4 / 3; object-position: center top; }
+.gk .legenda { color: var(--gk-suave); }
+
+/* ---------- Botões (ouro velho, sem a sombra de cartaz) ---------- */
+.gk .botao { background: transparent; color: var(--gk-ouro); border: 1px solid var(--gk-ouro); box-shadow: none; font-family: "Cinzel", serif; letter-spacing: .12em; border-radius: 2px; }
+.gk .botao:hover { background: var(--gk-ouro); color: var(--gk-noite); transform: none; box-shadow: 0 0 24px rgba(201, 162, 76, .35); }
+.gk .chamada p { color: var(--gk-suave); }
+
+/* ---------- Rodapé ---------- */
+.gk .rodape { border-top: 1px solid var(--gk-borda); color: var(--gk-suave); }
+.gk .rodape a { color: var(--gk-suave); }
+.gk .rodape a:hover { color: var(--gk-ouro); }

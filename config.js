@@ -11,7 +11,12 @@
 window.SITE = {
   // Nome que aparece no topo de todas as páginas (pode ser o seu nome
   // ou o nome do seu estúdio).
-  nomeEstudio: "TAMBOKEN",
+  nomeEstudio: "Mestre X Jogos",
+
+  // JOGO EM DESTAQUE: quem entra no endereço principal do site cai direto
+  // na página deste jogo. Para trocar, escreva o nome da pasta do jogo
+  // (por exemplo "golden-key").
+  jogoEmDestaque: "tamboken",
 
   // Um jogo por bloco. Para um jogo novo, copie o bloco do tamboken.
   jogos: {
