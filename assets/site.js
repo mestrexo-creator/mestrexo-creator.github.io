@@ -31,6 +31,70 @@
     if (aviso) aviso.textContent = el.getAttribute("data-embreve") || "Em breve";
   });
 
+  // ---- Botão principal: muda sozinho conforme a fase do jogo -------------
+  // Fase vem de config.js: playStore > preRegistro > testeFechado > (nada).
+  // <a data-principal="tamboken" data-txt-teste="Texto|Linha pequena" ...>
+  function linksDoJogo(nome) {
+    var jogo = (SITE.jogos || {})[nome] || {};
+    function lk(k) { return (jogo[k] || "").trim(); }
+    if (lk("playStore")) return { fase: "play", link: lk("playStore") };
+    if (lk("preRegistro")) return { fase: "pre", link: lk("preRegistro") };
+    if (lk("testeFechado")) return { fase: "teste", link: lk("testeFechado") };
+    return { fase: "", link: "" };
+  }
+  document.querySelectorAll("[data-principal]").forEach(function (el) {
+    var f = linksDoJogo(el.getAttribute("data-principal"));
+    var txt = f.fase ? el.getAttribute("data-txt-" + f.fase)
+                     : (el.getAttribute("data-sem-link") || el.getAttribute("data-txt-teste"));
+    if (txt) {
+      var p = txt.split("|"), b = el.querySelector("b"), s = el.querySelector("small");
+      if (b) b.textContent = p[0];
+      if (s) s.textContent = p[1] || "";
+    }
+    if (f.link) { el.href = f.link; el.target = "_blank"; el.rel = "noopener"; }
+  });
+  // Texto que só vale enquanto o convite do teste não saiu.
+  document.querySelectorAll("[data-fase-texto]").forEach(function (el) {
+    if (linksDoJogo(el.getAttribute("data-jogo") || "tamboken").fase) el.hidden = true;
+  });
+
+  // ---- Mandar no WhatsApp ----------------------------------------------
+  // <a data-zap="Texto da mensagem">…</a>  (o link da página vai junto)
+  var ENDERECO = "https://mestrexo-creator.github.io";
+  var INGLES = /^en/i.test(document.documentElement.lang || "");
+  function enderecoPublico(caminho, ancora) {
+    return ENDERECO + caminho.replace(/index\.html$/, "") + (ancora ? "#" + ancora : "");
+  }
+  function linkZap(texto, url) {
+    return "https://wa.me/?text=" + encodeURIComponent(texto + "\n" + url);
+  }
+  document.querySelectorAll("[data-zap]").forEach(function (el) {
+    el.href = linkZap(el.getAttribute("data-zap") || document.title, enderecoPublico(location.pathname));
+    el.target = "_blank";
+    el.rel = "noopener";
+  });
+
+  // ---- Vídeos que rodam sozinhos (mudos) ---------------------------------
+  var calmo = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var economia = navigator.connection && navigator.connection.saveData;
+  document.querySelectorAll("video.capa-video").forEach(function (v) {
+    v.muted = true;
+    if (calmo || economia) { v.removeAttribute("autoplay"); v.pause(); v.preload = "none"; }
+  });
+  var minis = document.querySelectorAll("video.mini");
+  if (calmo || economia || !("IntersectionObserver" in window)) {
+    minis.forEach(function (v) { v.controls = true; });
+  } else {
+    var olho = new IntersectionObserver(function (vistos) {
+      vistos.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
+        else v.pause();
+      });
+    }, { threshold: 0.4 });
+    minis.forEach(function (v) { olho.observe(v); });
+  }
+
   // ---- Lupa das imagens ------------------------------------------------
   document.querySelectorAll(".galeria button").forEach(function (b) {
     b.addEventListener("click", function () {
@@ -62,6 +126,13 @@
     t = t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
     t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|[^)\s:]+)\)/g, '<a href="$2">$1</a>');
     return t;
+  }
+
+  // Endereço fixo de cada novidade (#n-data-titulo), para mandar o link certo.
+  function idDoPost(p) {
+    var t = (p.data + " " + p.titulo).toLowerCase();
+    if (t.normalize) t = t.normalize("NFD").replace(/[̀-ͯ]/g, "");
+    return "n-" + t.replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70);
   }
 
   function lerPosts(texto) {
@@ -119,10 +190,20 @@
         var posts = lerPosts(texto).filter(function (p) { return !filtro || !p.jogo || p.jogo === filtro; });
         if (limite) posts = posts.slice(0, limite);
         if (!posts.length) { caixa.innerHTML = '<p class="aviso">' + esc(caixa.getAttribute("data-vazio") || "Ainda não há novidades.") + "</p>"; return; }
+        var paginaNovidades = new URL(".", base).pathname;
         caixa.innerHTML = posts.map(function (p) {
           var etiqueta = p.jogo ? '<span class="etiqueta">' + esc(nomes[p.jogo] || p.jogo) + "</span>" : "";
-          return '<article class="post"><h3>' + enfeitar(p.titulo) + '</h3><p class="data">' + esc(p.data) + etiqueta + "</p>" + montarCorpo(p.linhas, base) + "</article>";
+          var id = idDoPost(p);
+          var titulo = p.titulo.replace(/\*\*/g, "");
+          var zap = linkZap(titulo + (INGLES ? " — news from " : " — novidade do ") + "TAMBOKEN", enderecoPublico(paginaNovidades, id));
+          var botao = '<p class="compartilhar"><a class="zap" href="' + esc(zap) + '" target="_blank" rel="noopener">' +
+            (INGLES ? "Send on WhatsApp" : "Mandar no WhatsApp") + "</a></p>";
+          return '<article class="post" id="' + id + '"><h3>' + enfeitar(p.titulo) + '</h3><p class="data">' + esc(p.data) + etiqueta + "</p>" + montarCorpo(p.linhas, base) + botao + "</article>";
         }).join("");
+        if (location.hash) {
+          var alvo = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (alvo) alvo.scrollIntoView();
+        }
       })
       .catch(function () {
         caixa.innerHTML = '<p class="aviso">' + esc(caixa.getAttribute("data-erro") || "Não foi possível carregar as novidades agora.") + "</p>";

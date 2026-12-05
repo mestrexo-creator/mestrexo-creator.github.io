@@ -190,3 +190,44 @@ a.jogo-cartao:hover { transform: translateY(-4px); border-color: var(--ouro-2); 
 .rodape nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .rodape a { color: var(--texto-suave); }
 .rodape a:hover { color: var(--ouro); }
+
+/* ============ Melhorias 1–5 (dez/2026): vídeo na capa, botão da fase, WhatsApp, recursos em vídeo ============ */
+.capa:has(.capa-video)::after {
+  background:
+    linear-gradient(to right, rgba(26, 15, 10, .82) 0%, rgba(26, 15, 10, .45) 38%, transparent 62%),
+    linear-gradient(to bottom, transparent 50%, rgba(26, 15, 10, .7) 80%, var(--tinta) 100%);
+}
+.capa-video { width: 100%; aspect-ratio: 16 / 9; max-height: 82vh; object-fit: cover; background: var(--tinta) center / cover; }
+.titulo-jogo { font-size: clamp(2.4rem, 8vw, 5.2rem); color: var(--ouro); margin: 0; line-height: 1; text-shadow: 4px 4px 0 var(--lanterna), 0 0 24px rgba(0, 0, 0, .6); }
+.botao b { display: block; font-weight: 800; }
+.botao.grande { font-size: 1.2rem; padding: 16px 28px; }
+.capa-extra { margin: 14px 0 0; font-size: .95rem; }
+.zap { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+a.zap:not(:has(svg))::before {
+  content: ""; width: 20px; height: 20px; flex: none; background: currentColor;
+  -webkit-mask: url("zap.svg") center / contain no-repeat; mask: url("zap.svg") center / contain no-repeat;
+}
+.capa-extra .zap { color: var(--texto); text-shadow: 0 2px 6px #000; }
+.capa-extra .zap:hover { color: var(--ouro); }
+
+.cartazes.recursos { grid-template-columns: repeat(6, 1fr); }
+.recursos .cartaz { grid-column: span 2; }
+.recursos .cartaz:nth-child(-n+2) { grid-column: span 3; }
+@media (max-width: 960px) {
+  .cartazes.recursos { grid-template-columns: repeat(2, 1fr); }
+  .recursos .cartaz, .recursos .cartaz:nth-child(-n+2) { grid-column: span 1; }
+  .recursos .cartaz:last-child { grid-column: span 2; }
+}
+@media (max-width: 540px) {
+  .cartazes.recursos { grid-template-columns: 1fr; }
+  .recursos .cartaz:last-child { grid-column: span 1; }
+}
+.recursos .cartaz { margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.recursos .cartaz::before { z-index: 2; top: 8px; right: 10px; color: var(--ouro); text-shadow: 0 1px 3px #000; }
+.recursos .mini { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--tinta); border-bottom: 2px solid var(--madeira); }
+.recursos figcaption { padding: 16px 18px 20px; }
+
+.post .compartilhar { margin: 14px 0 0; font-size: .92rem; }
+.compartilhar-pagina { text-align: center; padding: 28px 0 0; }
+@media (prefers-reduced-motion: reduce) { .capa-video { animation: none; } }
+.chamada p + p { margin-top: 10px; }

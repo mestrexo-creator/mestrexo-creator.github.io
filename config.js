@@ -23,6 +23,11 @@ window.SITE = {
       // Play Console mostra). Se estiver vazio, o botão some.
       testeFechado: "",
 
+      // Link do pré-registro no Google Play, quando existir.
+      // O botão grande da página troca sozinho conforme o que estiver
+      // preenchido: Play Store > pré-registro > teste fechado.
+      preRegistro: "",
+
       // Link da página da Steam (lista de desejos), quando existir.
       steam: "",
     },

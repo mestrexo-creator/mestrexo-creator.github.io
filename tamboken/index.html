@@ -6,9 +6,17 @@
 <title>TAMBOKEN — Seis balas. Uma lâmina.</title>
 <meta name="description" content="Um samurai com revólver no faroeste brasileiro. Rebata balas com a espada, cavalgue pelo sertão e derrube os chefes da Ferro-Sol para salvar o seu pai. Ação 3D estilo PS1 para Android.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="TAMBOKEN">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://mestrexo-creator.github.io/tamboken/">
 <meta property="og:title" content="TAMBOKEN — Seis balas. Uma lâmina.">
-<meta property="og:description" content="Um samurai com revólver no faroeste brasileiro. Ação 3D estilo PS1, dublado em português.">
-<meta property="og:image" content="imagens/compartilhar.jpg">
+<meta property="og:description" content="Um samurai com revólver no faroeste brasileiro. Ação 3D estilo PS1, dublado em português. Teste fechado no Android.">
+<meta property="og:image" content="https://mestrexo-creator.github.io/tamboken/imagens/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TAMBOKEN: Bento corre com a katana pela rua da Vila Poeira">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mestrexo-creator.github.io/tamboken/">
 <meta name="theme-color" content="#1a0f0a">
 <link rel="alternate" hreflang="en" href="../en/tamboken/">
 <link rel="icon" href="imagens/cartao.jpg">
@@ -31,25 +39,24 @@
 
 <main id="conteudo">
   <section class="capa">
-    <img class="capa-img" src="imagens/capa.jpg" alt="TAMBOKEN: Bento corre pela rua da Vila Poeira com a katana e o revólver" width="1232" height="706">
+    <video class="capa-img capa-video" autoplay muted loop playsinline preload="auto" poster="video/capa_loop.jpg" aria-label="Cenas do jogo: Bento luta com a katana na Vila Poeira e enfrenta o Barão Caldeira" width="960" height="540">
+      <source src="video/capa_loop.mp4" type="video/mp4">
+    </video>
     <div class="capa-texto">
       <div class="envolve">
-        <span class="selo">Android · Teste fechado</span>
+        <h1 class="titulo-jogo">TAMBOKEN</h1>
         <p class="lema">Seis balas. Uma lâmina.</p>
-        <p class="resumo">Um samurai com revólver no faroeste brasileiro. Rebata balas com a espada, cavalgue pelo sertão e derrube os chefes da Ferro-Sol para salvar o seu pai.</p>
+        <p class="resumo">Um samurai com revólver no faroeste brasileiro. Rebata balas com a espada e derrube os chefes da Ferro-Sol para salvar o seu pai.</p>
         <div class="botoes">
-          <a class="botao" data-loja="tamboken:playStore" data-embreve="Em breve" href="#">
+          <a class="botao" data-principal="tamboken" href="#testar"
+             data-txt-teste="Quero testar|Teste fechado no Android"
+             data-txt-pre="Pré-registro|No Google Play"
+             data-txt-play="Baixar grátis|No Google Play">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
-            <span>Google Play<small>Baixar grátis</small></span>
-          </a>
-          <a class="botao secundario" data-loja="tamboken:testeFechado" data-esconder-vazio href="#">
-            <span>Entrar no teste<small>Para testadores</small></span>
-          </a>
-          <a class="botao secundario" data-loja="tamboken:steam" data-embreve="Em breve" href="#">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.5.8-1.3 2.3-2.5 4.4-2.5 3.6 0 5.7 3.8 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
-            <span>Steam<small>Lista de desejos</small></span>
+            <span><b>Quero testar</b><small>Teste fechado no Android</small></span>
           </a>
         </div>
+        <p class="capa-extra"><a class="zap" data-zap="TAMBOKEN: um samurai com revólver no faroeste brasileiro. Olha esse jogo!" href="#">Mandar no WhatsApp</a></p>
       </div>
     </div>
   </section>
@@ -79,11 +86,12 @@
   <section class="secao papel">
     <div class="envolve">
       <h2>Ação de verdade</h2>
-      <div class="cartazes">
-        <div class="cartaz"><h3>Rebata balas</h3><p>Acerte a espada na hora certa e mande o tiro de volta para quem atirou.</p></div>
-        <div class="cartaz"><h3>Combos de espada</h3><p>Corte em círculo, investidas, quedas do céu e o Sol Poente: o charuto aceso que deixa tudo mais rápido.</p></div>
-        <div class="cartaz"><h3>Seis balas</h3><p>Munição curta e paciência zero. Cada tiro conta.</p></div>
-        <div class="cartaz"><h3>Chefes de cinema</h3><p>Barão Caldeira, Kenji Trilho, Iara Boiadeira, o Espantalho-Rei… e todos ficam enfurecidos no fim da luta.</p></div>
+      <div class="cartazes recursos">
+        <figure class="cartaz"><video class="mini" muted loop playsinline preload="none" poster="video/r_rebater.jpg" width="640" height="360"><source src="video/r_rebater.mp4" type="video/mp4"></video><figcaption><h3>Rebata balas</h3><p>Espada na hora certa: o tiro volta para quem atirou.</p></figcaption></figure>
+        <figure class="cartaz"><video class="mini" muted loop playsinline preload="none" poster="video/r_combo.jpg" width="640" height="360"><source src="video/r_combo.mp4" type="video/mp4"></video><figcaption><h3>Combos de espada</h3><p>Cortes em círculo, investidas e o Sol Poente, o charuto que acelera tudo.</p></figcaption></figure>
+        <figure class="cartaz"><video class="mini" muted loop playsinline preload="none" poster="video/r_duelo.jpg" width="640" height="360"><source src="video/r_duelo.mp4" type="video/mp4"></video><figcaption><h3>Duelo ao meio-dia</h3><p>O relógio do pai bate três vezes. Saque primeiro.</p></figcaption></figure>
+        <figure class="cartaz"><video class="mini" muted loop playsinline preload="none" poster="video/r_chefao.jpg" width="640" height="360"><source src="video/r_chefao.mp4" type="video/mp4"></video><figcaption><h3>Chefões de cinema</h3><p>Barão Caldeira, Kenji Trilho, Iara Boiadeira… e todos se enfurecem no fim.</p></figcaption></figure>
+        <figure class="cartaz"><video class="mini" muted loop playsinline preload="none" poster="video/r_espingarda.jpg" width="640" height="360"><source src="video/r_espingarda.mp4" type="video/mp4"></video><figcaption><h3>Espingarda 12</h3><p>Seis balas no revólver, e para a multidão, a doze nas duas mãos.</p></figcaption></figure>
       </div>
     </div>
   </section>
@@ -130,17 +138,22 @@
     </div>
   </section>
 
-  <section class="secao papel chamada">
+  <section class="secao papel chamada" id="testar">
     <div class="envolve">
       <h2>Pegue a katana</h2>
-      <p>O TAMBOKEN chega primeiro para Android. Depois, Steam.</p>
+      <p data-fase-texto="teste">O TAMBOKEN está em <strong>teste fechado</strong> no Android. As vagas de testador abrem em breve: quando o convite sair, este botão leva direto para o Google Play. Fique de olho nas <a href="../novidades/">Novidades</a>.</p>
+      <p>Primeiro Android. Depois, Steam.</p>
       <div class="botoes">
-        <a class="botao" data-loja="tamboken:playStore" data-embreve="Em breve" href="#">
+        <a class="botao" data-principal="tamboken" data-sem-link="Vagas em breve|Teste fechado no Android" href="../novidades/"
+           data-txt-teste="Quero testar|Teste fechado no Android"
+           data-txt-pre="Pré-registro|No Google Play"
+           data-txt-play="Baixar grátis|No Google Play">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
-          <span>Google Play<small>Baixar grátis</small></span>
+          <span><b>Vagas em breve</b><small>Teste fechado no Android</small></span>
         </a>
-        <a class="botao secundario" data-loja="tamboken:steam" data-embreve="Em breve" href="#">
-          <span>Steam<small>Lista de desejos</small></span>
+        <a class="botao secundario zap" data-zap="TAMBOKEN: um samurai com revólver no faroeste brasileiro. Olha esse jogo!" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+          <span>Mandar no WhatsApp<small>Chame um amigo</small></span>
         </a>
       </div>
     </div>
