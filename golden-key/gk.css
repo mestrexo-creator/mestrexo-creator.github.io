@@ -99,3 +99,22 @@ body.gk {
 .gk .rodape { border-top: 1px solid var(--gk-borda); color: var(--gk-suave); }
 .gk .rodape a { color: var(--gk-suave); }
 .gk .rodape a:hover { color: var(--gk-ouro); }
+
+/* ---------- Novo na Cripta (06/12) ---------- */
+.gk-novos { display: grid; gap: 34px; margin-top: 30px; }
+.gk-novo { display: grid; grid-template-columns: 300px 1fr; gap: 36px; align-items: center; background: linear-gradient(180deg, var(--gk-pedra-2), var(--gk-pedra)); border: 1px solid var(--gk-borda); padding: 26px; }
+.gk-novo.largo { grid-template-columns: 1fr; }
+.gk-novo figure { margin: 0; }
+.gk-novo img { width: 100%; display: block; border: 1px solid #3c3943; }
+.gk-novo .gk-arco img { aspect-ratio: 2 / 3; object-fit: cover; border-radius: 150px 150px 3px 3px; }
+.gk-novo .gk-faixa-larga img { aspect-ratio: 3 / 1; object-fit: cover; }
+.gk-novo h3 { font-size: 1.5rem; color: var(--gk-texto); margin: 0 0 10px; }
+.gk-novo p { color: var(--gk-suave); margin: 0 0 10px; }
+.gk-novo .gk-classe { font-family: "Cinzel", serif; font-size: .78rem; text-transform: uppercase; letter-spacing: .2em; font-weight: 700; color: var(--gk-ouro); margin-bottom: 6px; }
+.gk-golpes { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
+.gk-golpes li { color: var(--gk-texto); padding-left: 20px; position: relative; }
+.gk-golpes li::before { content: "✦"; position: absolute; left: 0; color: var(--gk-ouro); font-size: .8rem; top: 3px; }
+@media (max-width: 760px) { .gk-novo { grid-template-columns: 1fr; padding: 20px; } .gk-novo .gk-arco { max-width: 260px; margin: 0 auto; } .gk-golpes { grid-template-columns: 1fr; } }
+/* 6 lápides: 3 por linha no computador, 2 no celular */
+.gk-procurados.seis { grid-template-columns: repeat(3, 1fr); max-width: 760px; margin-left: auto; margin-right: auto; }
+@media (max-width: 960px) { .gk-procurados.seis { grid-template-columns: repeat(2, 1fr); } .gk-procurados.seis .gk-dragao { grid-column: auto; } .gk-procurados.seis .gk-dragao .gk-sem-retrato { aspect-ratio: 1; } }
