@@ -7,6 +7,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 5, 2026 | Golden Key: the hero select screen is ready
+Golden Key (working title, still in production) got its front door. The main menu and the hero select screen were approved today.
+
+**A cleaner menu.** Now there are just two big buttons: PLAY and OPTIONS. They look like dark iron plates with a gold trim, and the selected one gets a little key next to it.
+
+**Choose your hero.** Each hero has a card on old parchment, written in ink:
+- **Ryzen**, the tank: takes hits and protects. Uses FURY, which fills up by hitting and blocking.
+- **Raya**, the assassin: fast, strikes from behind. Uses BREATH.
+- **Mestre**, the wizard: the only one who uses magic. Uses ETHER.
+- Each card shows Strength, Agility and Magic, the difficulty (in skulls) and three skills. The skill names are still temporary.
+
+[foto: ../../novidades/fotos/golden-key-escolha-heroi.jpg]
+
+At the bottom are the BACK, LOAD (to continue your saved journey) and ENTER THE CRYPT buttons. In the first part of the game, Ryzen opens the Crypt; Raya and Mestre come later.
+
 === Dec 3, 2026 | Version 0.55: shotgun, rifle and a volume fix
 jogo: tamboken
 Version 0.55 is out for testers. The highlights:

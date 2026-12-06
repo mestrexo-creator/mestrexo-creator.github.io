@@ -27,6 +27,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 05/12/2026 | Golden Key: a tela de escolha do herói ficou pronta
+O Golden Key (nome provisório, ainda em produção) ganhou a sua porta de entrada. O menu e a tela de escolha do herói foram aprovados hoje.
+
+**Menu mais limpo.** Agora são só dois botões grandes: JOGAR e OPÇÕES. Os botões parecem placas de ferro escuro com filete de ouro, e o escolhido ganha uma chavinha ao lado.
+
+**Escolha o herói.** Cada herói tem a sua carta em pergaminho antigo, escrita a tinta:
+- **Ryzen**, o tanque: aguenta e protege. Usa a FÚRIA, que enche batendo e bloqueando.
+- **Raya**, a assassina: rápida, golpeia pelas costas. Usa o FÔLEGO.
+- **Mestre**, o mago: o único que usa magia. Usa o ÉTER.
+- Cada carta mostra Força, Agilidade e Magia, a dificuldade (em caveiras) e três habilidades. Os nomes das habilidades ainda são provisórios.
+
+[foto: fotos/golden-key-escolha-heroi.jpg]
+
+Embaixo ficam os botões VOLTAR, CARREGAR (para seguir a jornada salva) e ENTRAR NA CRIPTA. Na primeira parte do jogo, quem abre a Cripta é o Ryzen; a Raya e o Mestre chegam depois.
+
 === 03/12/2026 | Versão 0.55: espingarda, rifle e volume consertado
 jogo: tamboken
 Saiu a versão 0.55 para os testadores. O principal:
