@@ -7,6 +7,23 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 7, 2026 | TAMBOKEN 0.57: lighter, with sliders made for your finger
+jogo: tamboken
+Two new versions of TAMBOKEN are ready and will go up to the closed test on the Play Store.
+
+**Sliders made for your finger (0.56).** On phones, the volume and sensitivity sliders did not move with touch. They were rebuilt: thicker track, a big knob to drag and the volume percentage shown on the side.
+
+[foto: ../../novidades/fotos/tamboken-barras-volume.jpg]
+
+**A lighter game (0.57).**
+- Switching menus is faster: the model-style map is no longer built from scratch every time.
+- When you open the Map, Forge, Shop, Bestiary, Achievements or Travel screens, the town behind the screen stops working and the phone gets a break.
+- Older 32-bit phones can now install the game.
+
+**Forge tidied up.** In the SHOTGUNS tab, the AMMO and COCKING SPEED buttons were hidden behind the blacksmith. Now they sit on the same line as UPGRADE.
+
+TAMBOKEN is still in closed testing on Android; Steam comes later.
+
 === Dec 5, 2026 | Golden Key: the hero select screen is ready
 Golden Key (working title, still in production) got its front door. The main menu and the hero select screen were approved today.
 

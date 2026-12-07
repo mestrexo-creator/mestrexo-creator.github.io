@@ -27,6 +27,23 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 07/12/2026 | TAMBOKEN 0.57: mais leve e com barras feitas para o dedo
+jogo: tamboken
+Duas versões novas do TAMBOKEN ficaram prontas e vão subir para o teste fechado da Play Store.
+
+**Barras feitas para o dedo (0.56).** No celular, as barras de volume e de sensibilidade não andavam com o toque. Agora elas foram refeitas: trilho mais grosso, bolinha grande para arrastar e a porcentagem do volume aparecendo ao lado.
+
+[foto: fotos/tamboken-barras-volume.jpg]
+
+**Jogo mais leve (0.57).**
+- Trocar de menu ficou mais rápido: o mapa de maquete não é mais montado do zero toda vez.
+- Quando você abre o Mapa, a Ferraria, a Loja, o Bestiário, as Conquistas ou a Viagem, a vila que fica atrás da tela para de trabalhar e o celular respira.
+- Celulares mais antigos, de 32 bits, agora conseguem instalar o jogo.
+
+**Ferraria arrumada.** Na aba ESPINGARDAS, os botões de MUNIÇÃO e ENGATILHAR estavam escondidos atrás da ferreira. Agora ficam na mesma linha do MELHORAR.
+
+O TAMBOKEN segue em teste fechado no Android; a Steam vem depois.
+
 === 05/12/2026 | Golden Key: a tela de escolha do herói ficou pronta
 O Golden Key (nome provisório, ainda em produção) ganhou a sua porta de entrada. O menu e a tela de escolha do herói foram aprovados hoje.
 
