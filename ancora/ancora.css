@@ -1,0 +1,69 @@
+/* =====================================================================
+   ÂNCORA — visual próprio (noite azul calma, igual ao app)
+   Carregado DEPOIS do assets/estilo.css só na página do Âncora.
+   ===================================================================== */
+body.an {
+  --an-noite: #0e1620;
+  --an-cartao: #16212d;
+  --an-borda: #26364a;
+  --an-azul: #8cc4e6;
+  --an-verde: #7fd1b0;
+  --an-texto: #e6eef5;
+  --an-suave: #9fb1c2;
+  background: var(--an-noite);
+  color: var(--an-texto);
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+.an h1, .an h2, .an h3 { font-family: system-ui, "Segoe UI", Roboto, sans-serif; text-shadow: none; }
+.an h2 { color: var(--an-azul); font-size: clamp(1.5rem, 3.4vw, 2.1rem); margin-bottom: 18px; }
+.an a { color: var(--an-azul); }
+.an .secao { padding-top: 56px; padding-bottom: 56px; }
+.an .menu .ativa { color: var(--an-azul); }
+
+/* Botões no tom do app */
+.an .botao { background: var(--an-azul); color: #0b1520; border-color: var(--an-azul); box-shadow: 4px 4px 0 #2b4a63; border-radius: 14px; }
+.an .botao:hover { color: #0b1520; box-shadow: 6px 6px 0 #2b4a63; }
+.an .botao.secundario { background: transparent; color: var(--an-azul); }
+.an .botao.em-breve { background: var(--an-cartao); color: var(--an-suave); border-color: var(--an-borda); box-shadow: none; }
+
+/* ---------- Capa ---------- */
+.an-capa {
+  padding: 56px 0 48px; border-bottom: 1px solid var(--an-borda);
+  background:
+    radial-gradient(ellipse at 75% 40%, rgba(140, 196, 230, .16), transparent 55%),
+    radial-gradient(ellipse at 15% 90%, rgba(127, 209, 176, .10), transparent 50%);
+}
+.an-capa-grade { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: center; }
+.an-icone { width: 112px; height: 112px; border-radius: 26px; display: block; margin-bottom: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+.an-selo { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--an-verde); border: 1px solid var(--an-verde); border-radius: 20px; padding: 2px 12px; }
+.an-capa h1 { font-size: clamp(2.6rem, 7vw, 4.2rem); margin: 10px 0 8px; color: var(--an-texto); letter-spacing: .01em; }
+.an-frase { font-size: clamp(1.15rem, 2.6vw, 1.45rem); line-height: 1.45; color: var(--an-texto); margin: 0 0 14px; }
+.an-sub { color: var(--an-suave); max-width: 34em; line-height: 1.6; }
+.an-botoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 22px; }
+.an-celular { margin: 0; justify-self: center; }
+.an-celular img { width: 100%; max-width: 280px; height: auto; border-radius: 28px; border: 6px solid #1f2c3a; box-shadow: 0 20px 50px rgba(0,0,0,.5); display: block; }
+
+/* ---------- Recursos ---------- */
+.an-cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.an-cards li { background: var(--an-cartao); border: 1px solid var(--an-borda); border-radius: 16px; padding: 20px; }
+.an-cards span { font-size: 1.6rem; }
+.an-cards h3 { font-size: 1.08rem; margin: 8px 0 6px; color: var(--an-texto); }
+.an-cards p { margin: 0; color: var(--an-suave); line-height: 1.55; }
+
+/* ---------- Telas ---------- */
+.an-telas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.an-telas figure { margin: 0; text-align: center; }
+.an-telas img { width: 100%; max-width: 260px; height: auto; border-radius: 22px; border: 5px solid #1f2c3a; display: block; margin: 0 auto; }
+.an-telas figcaption { margin-top: 10px; color: var(--an-suave); font-weight: 600; }
+
+/* ---------- Ouvir ---------- */
+.an-ouvir audio { width: 100%; max-width: 460px; margin: 10px 0; }
+.an-nota { color: var(--an-suave); font-size: .92rem; }
+.an-aviso { padding-top: 0; }
+.an-aviso p { color: var(--an-suave); font-size: .9rem; border-top: 1px solid var(--an-borda); padding-top: 20px; }
+
+@media (max-width: 760px) {
+  .an-capa-grade { grid-template-columns: 1fr; }
+  .an-celular img { max-width: 230px; }
+  .an-telas { grid-template-columns: 1fr 1fr; }
+}
