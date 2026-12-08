@@ -144,3 +144,15 @@ button.botao { font: inherit; cursor: pointer; display: inline-flex; align-items
 .gk-yt iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
 .gk-trailer-links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; justify-content: center; padding: .7rem 1rem; font-size: .9rem; }
 .gk-trailer-links a { color: var(--gk-ouro); }
+
+/* Ficha, linha do tempo e perguntas (08/12/2026) */
+.gk .ficha-faixa { background: var(--gk-pedra); border-color: var(--gk-borda); }
+.gk .ficha div { border-left-color: var(--gk-ouro-velho); }
+.gk .ficha dt, .gk .lt-data { color: var(--gk-ouro); }
+.gk .linha-tempo { border-left-color: var(--gk-ouro-velho); }
+.gk .linha-tempo li::before { background: var(--gk-ouro-velho); }
+.gk .linha-tempo li.agora::before { background: var(--gk-ouro); box-shadow: 0 0 0 5px rgba(201, 162, 76, .25); }
+.gk .linha-tempo li.depois::before { background: transparent; border-color: var(--gk-ouro-velho); }
+.gk .faq details { border-bottom-color: var(--gk-borda); }
+.gk .faq summary::after { color: var(--gk-ouro); }
+.gk .faq details p { color: var(--gk-suave); }

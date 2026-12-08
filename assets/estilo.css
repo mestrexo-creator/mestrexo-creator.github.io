@@ -145,6 +145,36 @@ h3 { font-size: 1.35rem; color: var(--ouro); margin: 0 0 .3em; }
 .lupa { position: fixed; inset: 0; z-index: 50; background: rgba(0, 0, 0, .92); display: grid; place-items: center; padding: 20px; }
 .lupa img { max-height: 90vh; border: 3px solid var(--madeira); }
 .lupa button { position: absolute; top: 14px; right: 18px; font-size: 2rem; background: none; border: 0; color: #fff; cursor: pointer; }
+.lupa .lupa-seta { top: 50%; right: auto; transform: translateY(-50%); font-size: 3rem; line-height: 1; padding: 10px 14px; background: rgba(0, 0, 0, .45); border-radius: var(--raio); }
+.lupa .lupa-seta.ant { left: 10px; }
+.lupa .lupa-seta.prox { left: auto; right: 10px; }
+.lupa-conta { position: absolute; bottom: 10px; left: 0; right: 0; margin: 0; text-align: center; color: #ddd; font-size: .9rem; }
+
+/* ============ Ficha do jogo ============ */
+.ficha-faixa { background: var(--tinta-2); border-top: 2px solid var(--ouro-2); border-bottom: 2px solid var(--ouro-2); padding: 22px 0; }
+.ficha { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px 22px; margin: 0; }
+.ficha div { border-left: 3px solid var(--sol); padding-left: 12px; }
+.ficha dt { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ouro); }
+.ficha dd { margin: 2px 0 0; font-size: 1rem; line-height: 1.35; }
+
+/* ============ Linha do tempo ============ */
+.linha-tempo { list-style: none; margin: 0; padding: 0 0 0 26px; border-left: 2px solid var(--ouro-2); max-width: 760px; }
+.linha-tempo li { position: relative; padding: 0 0 18px; }
+.linha-tempo li::before { content: ""; position: absolute; left: -33px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--ouro-2); }
+.linha-tempo li.agora::before { background: var(--sol); box-shadow: 0 0 0 5px rgba(224, 112, 42, .3); }
+.linha-tempo li.depois::before { background: transparent; border: 2px dashed var(--ouro-2); }
+.linha-tempo li.depois { opacity: .85; }
+.lt-data { display: block; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ouro); }
+.linha-tempo li.agora .lt-txt { font-weight: 700; }
+
+/* ============ Perguntas frequentes ============ */
+.faq { max-width: 820px; }
+.faq details { border-bottom: 1px solid rgba(242, 196, 107, .3); }
+.faq summary { cursor: pointer; list-style: none; padding: 14px 36px 14px 0; position: relative; font-weight: 700; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 6px; top: 8px; font-size: 1.5rem; color: var(--ouro); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 0 0 16px; color: var(--texto-suave); }
 
 /* ============ Estúdio (página inicial) ============ */
 .estudio-capa { padding: 80px 0 60px; background:

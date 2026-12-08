@@ -96,24 +96,52 @@
   }
 
   // ---- Lupa das imagens ------------------------------------------------
-  document.querySelectorAll(".galeria button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var img = b.querySelector("img");
-      var caixa = document.createElement("div");
-      caixa.className = "lupa";
-      caixa.setAttribute("role", "dialog");
-      caixa.setAttribute("aria-modal", "true");
-      caixa.innerHTML = '<button type="button" aria-label="Fechar">×</button>';
-      var grande = document.createElement("img");
-      grande.src = img.src;
-      grande.alt = img.alt;
-      caixa.appendChild(grande);
-      function fechar() { caixa.remove(); document.removeEventListener("keydown", tecla); b.focus(); }
-      function tecla(e) { if (e.key === "Escape") fechar(); }
-      caixa.addEventListener("click", fechar);
-      document.addEventListener("keydown", tecla);
-      document.body.appendChild(caixa);
-      caixa.querySelector("button").focus();
+  // Setas (e deslizar o dedo) passam para a próxima foto da mesma galeria.
+  var ingles = (document.documentElement.lang || "").indexOf("en") === 0;
+  document.querySelectorAll(".galeria").forEach(function (gal) {
+    var botoes = Array.prototype.slice.call(gal.querySelectorAll("button"));
+    botoes.forEach(function (b, n) {
+      b.addEventListener("click", function () {
+        var atual = n;
+        var caixa = document.createElement("div");
+        caixa.className = "lupa";
+        caixa.setAttribute("role", "dialog");
+        caixa.setAttribute("aria-modal", "true");
+        caixa.innerHTML = '<button type="button" class="lupa-fechar" aria-label="' + (ingles ? "Close" : "Fechar") + '">×</button>' +
+          (botoes.length > 1 ? '<button type="button" class="lupa-seta ant" aria-label="' + (ingles ? "Previous photo" : "Foto anterior") + '">‹</button>' +
+          '<button type="button" class="lupa-seta prox" aria-label="' + (ingles ? "Next photo" : "Próxima foto") + '">›</button>' : "") +
+          '<p class="lupa-conta" aria-live="polite"></p>';
+        var grande = document.createElement("img");
+        caixa.appendChild(grande);
+        function mostra(i) {
+          atual = (i + botoes.length) % botoes.length;
+          var img = botoes[atual].querySelector("img");
+          grande.src = img.src; grande.alt = img.alt;
+          caixa.querySelector(".lupa-conta").textContent = botoes.length > 1 ? (atual + 1) + " / " + botoes.length : "";
+        }
+        function fechar() { caixa.remove(); document.removeEventListener("keydown", tecla); botoes[atual].focus(); }
+        function tecla(e) {
+          if (e.key === "Escape") fechar();
+          else if (e.key === "ArrowRight") mostra(atual + 1);
+          else if (e.key === "ArrowLeft") mostra(atual - 1);
+        }
+        caixa.addEventListener("click", function (e) {
+          if (e.target.classList.contains("prox")) mostra(atual + 1);
+          else if (e.target.classList.contains("ant")) mostra(atual - 1);
+          else if (e.target !== grande) fechar();
+        });
+        var x0 = null;
+        caixa.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+        caixa.addEventListener("touchend", function (e) {
+          if (x0 === null) return;
+          var dx = e.changedTouches[0].clientX - x0; x0 = null;
+          if (Math.abs(dx) > 40) mostra(atual + (dx < 0 ? 1 : -1));
+        });
+        document.addEventListener("keydown", tecla);
+        document.body.appendChild(caixa);
+        mostra(n);
+        caixa.querySelector(".lupa-fechar").focus();
+      });
     });
   });
 
