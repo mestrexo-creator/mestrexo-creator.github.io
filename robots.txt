@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mestrexo-creator.github.io/sitemap.xml
