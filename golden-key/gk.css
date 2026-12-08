@@ -139,3 +139,8 @@ button.botao { font: inherit; cursor: pointer; display: inline-flex; align-items
 .gk-trailer video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000 center / cover; }
 .gk-fechar { position: absolute; top: -46px; right: 0; width: 40px; height: 40px; border: 1px solid var(--gk-ouro-velho); background: var(--gk-noite); color: var(--gk-ouro); font-size: 1.6rem; line-height: 1; cursor: pointer; border-radius: 2px; }
 .gk-fechar:hover, .gk-fechar:focus-visible { background: var(--gk-ouro); color: var(--gk-noite); }
+
+/* Trailer pelo YouTube (09/12/2026) */
+.gk-yt iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
+.gk-trailer-links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; justify-content: center; padding: .7rem 1rem; font-size: .9rem; }
+.gk-trailer-links a { color: var(--gk-ouro); }
