@@ -40,12 +40,16 @@
 
 <main id="conteudo">
   <section class="gk-capa">
+    <video class="gk-capa-fundo" autoplay muted loop playsinline preload="auto" poster="video/capa_loop.jpg" aria-hidden="true" width="960" height="540">
+      <source src="video/capa_loop.mp4" type="video/mp4">
+    </video>
     <div class="envolve gk-capa-grade">
       <div>
         <span class="selo">Em produção</span>
         <h1 class="titulo-jogo">Golden Key</h1>
         <p class="lema">Uma chave partida. Três estranhos. Uma noite que não termina.</p>
         <p class="resumo">Hack and slash 3D sombrio, com câmera sobre o ombro, feito para o celular. O primeiro capítulo, <b>A Cripta</b>, chega antes no Android.</p>
+        <div class="botoes"><button type="button" class="botao gk-ver-trailer" data-trailer="video/trailer.mp4" data-capa="video/trailer_capa.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg><span>Ver o trailer</span></button></div>
         <p class="capa-extra"><a class="zap" data-zap="Golden Key: uma chave partida, três estranhos e uma noite que não termina. Olha esse jogo!" href="#">Mandar no WhatsApp</a></p>
       </div>
       <figure class="gk-retrato">
@@ -179,6 +183,11 @@
   <div class="envolve compartilhar-pagina"><a class="botao secundario zap" data-zap="Golden Key: uma chave partida, três estranhos e uma noite que não termina. Olha esse jogo!" href="#"><span>Mandar no WhatsApp</span></a></div>
 </main>
 
+<dialog class="gk-trailer" aria-label="Trailer do Golden Key">
+  <button type="button" class="gk-fechar" aria-label="Fechar">×</button>
+  <video controls playsinline preload="none"></video>
+</dialog>
+
 <footer class="rodape">
   <div class="envolve">
     <div>© <span data-ano>2026</span> <span data-estudio>TAMBOKEN</span>. Feito com Godot.</div>
@@ -193,6 +202,7 @@
 
 <script src="../config.js"></script>
 <script src="../assets/site.js"></script>
+<script src="gk.js"></script>
 <script data-goatcounter="https://mestrex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

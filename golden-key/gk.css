@@ -118,3 +118,24 @@ body.gk {
 /* 6 lápides: 3 por linha no computador, 2 no celular */
 .gk-procurados.seis { grid-template-columns: repeat(3, 1fr); max-width: 760px; margin-left: auto; margin-right: auto; }
 @media (max-width: 960px) { .gk-procurados.seis { grid-template-columns: repeat(2, 1fr); } .gk-procurados.seis .gk-dragao { grid-column: auto; } .gk-procurados.seis .gk-dragao .gk-sem-retrato { aspect-ratio: 1; } }
+
+/* ---------- Trailer (08/12): corte em loop no fundo da capa + janela do trailer ---------- */
+.gk-capa { position: relative; overflow: hidden; }
+.gk-capa-fundo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .9; filter: brightness(1.45) saturate(1.1); z-index: 0; background: var(--gk-noite) url(video/capa_loop.jpg) center / cover; }
+.gk-capa::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    linear-gradient(to right, rgba(11, 11, 14, .9) 0%, rgba(11, 11, 14, .5) 42%, rgba(11, 11, 14, .05) 75%),
+    linear-gradient(to bottom, rgba(11, 11, 14, .35) 0%, transparent 30%, transparent 70%, var(--gk-noite) 100%);
+}
+.gk-capa-grade { position: relative; z-index: 2; }
+@media (max-width: 760px) { .gk-capa::before { background: linear-gradient(to bottom, rgba(11, 11, 14, .3), rgba(11, 11, 14, .7) 45%, rgba(11, 11, 14, .85) 70%, var(--gk-noite)); } }
+.gk .gk-capa .botoes { margin-top: 22px; }
+button.botao { font: inherit; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; }
+.gk .gk-ver-trailer { background: rgba(11, 11, 14, .55); padding: 14px 26px; font-size: 1.05rem; }
+.gk .gk-ver-trailer svg { width: 20px; height: 20px; }
+.gk-trailer { width: min(1100px, 94vw); padding: 0; border: 1px solid var(--gk-ouro-velho); background: #000; color: var(--gk-texto); border-radius: 4px; box-shadow: 0 0 60px rgba(201, 162, 76, .2); overflow: visible; }
+.gk-trailer::backdrop { background: rgba(0, 0, 0, .88); }
+.gk-trailer video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000 center / cover; }
+.gk-fechar { position: absolute; top: -46px; right: 0; width: 40px; height: 40px; border: 1px solid var(--gk-ouro-velho); background: var(--gk-noite); color: var(--gk-ouro); font-size: 1.6rem; line-height: 1; cursor: pointer; border-radius: 2px; }
+.gk-fechar:hover, .gk-fechar:focus-visible { background: var(--gk-ouro); color: var(--gk-noite); }

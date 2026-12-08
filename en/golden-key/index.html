@@ -40,12 +40,16 @@
 
 <main id="conteudo">
   <section class="gk-capa">
+    <video class="gk-capa-fundo" autoplay muted loop playsinline preload="auto" poster="../../golden-key/video/capa_loop.jpg" aria-hidden="true" width="960" height="540">
+      <source src="../../golden-key/video/capa_loop.mp4" type="video/mp4">
+    </video>
     <div class="envolve gk-capa-grade">
       <div>
         <span class="selo">In development</span>
         <h1 class="titulo-jogo">Golden Key</h1>
         <p class="lema">One broken key. Three strangers. A night that never ends.</p>
         <p class="resumo">A dark 3D hack and slash with an over-the-shoulder camera, made for mobile. The first chapter, <b>The Crypt</b>, comes to Android first.</p>
+        <div class="botoes"><button type="button" class="botao gk-ver-trailer" data-trailer="../../golden-key/video/trailer.mp4" data-capa="../../golden-key/video/trailer_capa.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg><span>Watch the trailer</span></button></div>
         <p class="capa-extra"><a class="zap" data-zap="Golden Key: one broken key, three strangers and a night that never ends. Check out this game!" href="#">Share on WhatsApp</a></p>
       </div>
       <figure class="gk-retrato">
@@ -179,6 +183,11 @@
   <div class="envolve compartilhar-pagina"><a class="botao secundario zap" data-zap="Golden Key: one broken key, three strangers and a night that never ends. Check out this game!" href="#"><span>Share on WhatsApp</span></a></div>
 </main>
 
+<dialog class="gk-trailer" aria-label="Golden Key trailer">
+  <button type="button" class="gk-fechar" aria-label="Close">×</button>
+  <video controls playsinline preload="none"></video>
+</dialog>
+
 <footer class="rodape">
   <div class="envolve">
     <div>© <span data-ano>2026</span> <span data-estudio>TAMBOKEN</span>. Made with Godot.</div>
@@ -193,6 +202,7 @@
 
 <script src="../../config.js"></script>
 <script src="../../assets/site.js"></script>
+<script src="../../golden-key/gk.js"></script>
 <script data-goatcounter="https://mestrex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
