@@ -66,7 +66,7 @@ O Golden Key (nome provisório, ainda em produção) ganhou a sua porta de entra
 **Menu mais limpo.** Agora são só dois botões grandes: JOGAR e OPÇÕES. Os botões parecem placas de ferro escuro com filete de ouro, e o escolhido ganha uma chavinha ao lado.
 
 **Escolha o herói.** Cada herói tem a sua carta em pergaminho antigo, escrita a tinta:
-- **Ryzen**, o tanque: aguenta e protege. Usa a FÚRIA, que enche batendo e bloqueando.
+- **Ryzen**, o guerreiro: aguenta e protege. Usa a FÚRIA, que enche batendo e bloqueando.
 - **Raya**, a assassina: rápida, golpeia pelas costas. Usa o FÔLEGO.
 - **Mestre**, o mago: o único que usa magia. Usa o ÉTER.
 - Cada carta mostra Força, Agilidade e Magia, a dificuldade (em caveiras) e três habilidades. Os nomes das habilidades ainda são provisórios.

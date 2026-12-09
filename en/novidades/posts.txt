@@ -46,7 +46,7 @@ Golden Key (working title, still in production) got its front door. The main men
 **A cleaner menu.** Now there are just two big buttons: PLAY and OPTIONS. They look like dark iron plates with a gold trim, and the selected one gets a little key next to it.
 
 **Choose your hero.** Each hero has a card on old parchment, written in ink:
-- **Ryzen**, the tank: takes hits and protects. Uses FURY, which fills up by hitting and blocking.
+- **Ryzen**, the warrior: takes hits and protects. Uses FURY, which fills up by hitting and blocking.
 - **Raya**, the assassin: fast, strikes from behind. Uses BREATH.
 - **Mestre**, the wizard: the only one who uses magic. Uses ETHER.
 - Each card shows Strength, Agility and Magic, the difficulty (in skulls) and three skills. The skill names are still temporary.
