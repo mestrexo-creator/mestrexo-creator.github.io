@@ -7,6 +7,22 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 8, 2026 | Golden Key: the Master got new robes
+Golden Key (working title, still in production) had a day full of approved news for the **Master**, the party's wizard.
+
+**Robes are now items.** The Master's robe is now a piece you swap in the inventory, in the chest slot, with the item details on screen:
+- **Brown**: the robe you start the journey with.
+- **Night Blue**: can show up inside chests while playing as the Master. Gives a little extra defense.
+- **Moss Green**: dropped by the first boss you defeat. Each potion heals a bit more.
+
+[foto: ../../novidades/fotos/golden-key-mantos-mestre.jpg]
+
+**A robe that really sways.** Before, when the Master ran, the bottom of the robe split open like trousers. Now it falls and sways like a long gown, the way a real wizard would wear it.
+
+**Green goblins again.** The small goblins in the Crypt were coming out almost black. They are back to green, but an old, dirty green: olive, moss and swamp tones, with slime stains and ember eyes.
+
+**Brighter spells.** The Master's spell effects got more detail and color: faceted crystals, branching lightning and fire with a yellow core.
+
 === Dec 7, 2026 | TAMBOKEN 0.57: lighter, with sliders made for your finger
 jogo: tamboken
 Two new versions of TAMBOKEN are ready and will go up to the closed test on the Play Store.

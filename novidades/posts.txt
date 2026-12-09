@@ -4,6 +4,22 @@
 #  COMO ESCREVER UM POST NOVO:
 #   1. Copie o MODELO abaixo (sem os # do começo das linhas).
 #   2. Cole logo depois da linha "COMECE AQUI", em cima dos posts antigos.
+
+=== 08/12/2026 | Golden Key: o Mestre ganhou mantos novos
+O Golden Key (nome provisório, ainda em produção) teve um dia cheio de novidades aprovadas para o **Mestre**, o mago do grupo.
+
+**Mantos viraram itens.** Agora o manto do Mestre é uma peça que você troca no inventário, no encaixe do peito, com os detalhes do item na tela:
+- **Marrom**: o manto de começo de jornada.
+- **Azul-Noite**: pode aparecer dentro dos baús, jogando de Mestre. Dá um pouquinho mais de defesa.
+- **Verde-Musgo**: cai do primeiro chefe vencido. Cada poção cura um pouco mais.
+
+[foto: fotos/golden-key-mantos-mestre.jpg]
+
+**Manto que balança de verdade.** Antes, quando o Mestre corria, a barra do manto se abria como uma calça. Agora ela cai e balança como um vestido longo, do jeito que um mago de verdade usaria.
+
+**Goblins verdes de novo.** Os goblins pequenos da Cripta estavam saindo quase pretos. Eles voltaram para o verde, mas um verde velho e sujo: tons de oliva, musgo e pântano, com manchas de lodo e olhos em brasa.
+
+**Magias com mais brilho.** Os efeitos das magias do Mestre ganharam mais detalhe e cor: cristais com facetas, raio com galhos e fogo com miolo amarelo.
 #      (o post mais novo fica sempre em cima)
 #   3. Troque a data, o título e o texto. Salve (botão "Commit changes").
 #
