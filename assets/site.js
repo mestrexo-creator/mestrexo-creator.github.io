@@ -58,6 +58,23 @@
     if (linksDoJogo(el.getAttribute("data-jogo") || "tamboken").fase) el.hidden = true;
   });
 
+  // ---- Formulário de testadores (Google Forms) -------------------------
+  // <div data-formulario>…aviso…</div>  — link em SITE.formulario (config.js)
+  var form = (SITE.formulario || "").trim();
+  var m = form.match(/src="([^"]+)"/); // aceita o código <iframe> inteiro
+  if (m) form = m[1];
+  if (/^https:\/\/docs\.google\.com\/forms\//.test(form)) {
+    if (!/embedded=true/.test(form)) form += (form.indexOf("?") < 0 ? "?" : "&") + "embedded=true";
+    var ingles = /^en/i.test(document.documentElement.lang || "");
+    document.querySelectorAll("[data-formulario]").forEach(function (el) {
+      el.innerHTML = '<iframe loading="lazy" title="' + (ingles ? "Tester sign-up form" : "Formulário de testadores") +
+        '"></iframe><p class="form-espera" style="padding:10px"><a target="_blank" rel="noopener">' +
+        (ingles ? "Form not showing? Open it in a new tab" : "A caixa não apareceu? Abra em outra aba") + "</a></p>";
+      el.querySelector("iframe").src = form;
+      el.querySelector("a").href = form.replace(/[?&]embedded=true/, "");
+    });
+  }
+
   // ---- Mandar no WhatsApp ----------------------------------------------
   // <a data-zap="Texto da mensagem">…</a>  (o link da página vai junto)
   var ENDERECO = "https://mestrexo-creator.github.io";

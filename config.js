@@ -18,6 +18,11 @@ window.SITE = {
   // (por exemplo "golden-key").
   jogoEmDestaque: "tamboken",
 
+  // FORMULÁRIO DE TESTADORES (Google Forms): cole aqui o link do
+  // formulário (o que termina em /viewform). Vazio = a página
+  // "Seja testador" mostra "abre em breve".
+  formulario: "https://docs.google.com/forms/d/e/1FAIpQLSdQ12IfR9XOxgwql3i2ilagvOHCGLJOtzsY4XBSNpjEZ-m5dA/viewform",
+
   // Um jogo por bloco. Para um jogo novo, copie o bloco do tamboken.
   jogos: {
     tamboken: {
