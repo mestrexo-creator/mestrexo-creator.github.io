@@ -7,6 +7,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 9, 2026 | TAMBOKEN 0.59: same looks, much lighter
+jogo: tamboken
+TAMBOKEN version **0.59** is ready and will soon reach everyone in the closed test on the Play Store (Android). Steam comes later.
+
+**Lighter textures.** We shrank 111 large scenery textures. The game now uses much less of your phone's memory, and it still looks the same: we compared before and after, picture by picture, and the difference is barely visible. The hero keeps his detailed texture.
+
+[foto: ../../novidades/fotos/tamboken-texturas-leves.jpg]
+
+**Tested from start to finish.** Before releasing it, we ran an automatic test through **all 169 missions**:
+- none of them froze and no errors showed up;
+- all 12 menus were checked with screenshots;
+- the blacksmith and the volume work just right.
+
+**The right version on the title screen.** It used to say "version 0.50 — PC" even on phones. Now the title shows the real version number and whether you are on phone or PC.
+
 === Dec 8, 2026 | Golden Key: the Master got new robes
 Golden Key (working title, still in production) had a day full of approved news for the **Master**, the party's wizard.
 
