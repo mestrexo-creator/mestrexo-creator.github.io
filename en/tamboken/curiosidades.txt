@@ -1,0 +1,18 @@
+# TAMBOKEN TRIVIA (shown in the "Trivia" section of the game page)
+# Newest on TOP, right below the "START HERE" line. Same format as the Portuguese file.
+# Media paths start with ../../tamboken/
+# Lines starting with # are hidden.
+
+# ---------- START HERE (newest right below) ----------
+
+=== No. 3 | The Pocket Watch Duel
+In a duel, the camera closes in on both gunslingers' eyes and the pocket watch ticks three times. On the third tick, whoever shoots first wins. Shot too early? You lose.
+[video: ../../tamboken/video/r_duelo.mp4]
+
+=== No. 2 | Armor that blows smoke
+Baron Caldeira's armor is a real boiler, chimney and all. When he gets angry, it puffs smoke. He's so vain he talks about himself in the third person: "The Baron never loses!"
+[photo: ../../tamboken/imagens/04_barao.jpg]
+
+=== No. 1 | Where the name comes from
+TAMBOKEN joins two words: **tambor**, Portuguese for the revolver's cylinder, and **ken**, Japanese for sword. Revolver + sword, just like Bento.
+[photo: ../../tamboken/imagens/capa.jpg]

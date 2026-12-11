@@ -208,7 +208,11 @@
       function soltarItens() { if (itens.length) { html += "<ul>" + itens.map(function (i) { return "<li>" + enfeitar(i) + "</li>"; }).join("") + "</ul>"; itens = []; } }
       ls.forEach(function (l) {
         var foto = l.match(/^\s*\[(?:foto|imagem|image|photo):\s*([^\]]+)\]\s*$/i);
-        if (foto) {
+        var video = l.match(/^\s*\[(?:video|vídeo):\s*([^\]]+)\]\s*$/i);
+        if (video) {
+          soltarPar(); soltarItens();
+          html += '<video controls playsinline preload="metadata" src="' + esc(new URL(video[1].trim(), base).href) + '"></video>';
+        } else if (foto) {
           soltarPar(); soltarItens();
           var src = new URL(foto[1].trim(), base).href;
           html += '<img loading="lazy" src="' + esc(src) + '" alt="">';

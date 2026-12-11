@@ -1,0 +1,21 @@
+# CURIOSIDADES DO TAMBOKEN (aparecem na seção "Curiosidades" da página do jogo)
+# A mais nova fica EM CIMA, logo abaixo da linha "COMECE AQUI".
+# Formato:  === Nº 4 | Título
+#           texto (pode ter **negrito**)
+#           [foto: imagens/arquivo.jpg]   ou   [video: video/arquivo.mp4]
+# Lista completa e quais já foram usadas: Desktop\TAMBOKEN\CURIOSIDADES_SITE.md
+# Linhas com # não aparecem no site.
+
+# ---------- COMECE AQUI (mais nova logo abaixo) ----------
+
+=== Nº 3 | O Duelo do Relógio
+No duelo, a tela fecha nos olhos dos dois pistoleiros e o relógio de bolso bate três vezes. Na terceira batida, quem atirar primeiro vence. Atirou antes da hora? Perdeu.
+[video: video/r_duelo.mp4]
+
+=== Nº 2 | A armadura que solta fumaça
+A armadura do Barão Caldeira é uma caldeira de verdade, com chaminé. Quando ele fica bravo, sai fumaça. E ele é tão vaidoso que fala de si mesmo na terceira pessoa: "O Barão não perde!"
+[foto: imagens/04_barao.jpg]
+
+=== Nº 1 | De onde vem o nome
+TAMBOKEN junta duas palavras: **tambor**, a parte do revólver que guarda as balas, e **ken**, que quer dizer espada em japonês. Revólver + espada, igualzinho ao Bento.
+[foto: imagens/capa.jpg]
