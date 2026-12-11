@@ -27,6 +27,32 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 11/12/2026 | Golden Key: o Cavaleiro aprendeu seu primeiro golpe
+O Golden Key (nome provisório, ainda em produção) ganhou hoje uma novidade aprovada: o **Cavaleiro** já tem o seu primeiro golpe de espada grande!
+
+[foto: fotos/golden-key-cavaleiro-golpe.jpg]
+
+É um corte largo, com a espada nas duas mãos, e foi revisado com calma, quadro por quadro, de vários ângulos. Dois consertos fizeram toda a diferença:
+- **Braço livre.** O braço não grudava mais no corpo da armadura durante o giro.
+- **Ombros para a frente.** Agora o Cavaleiro avança com o peso do golpe, em vez de bater com o peito duro.
+
+E isso é só o começo: ainda tem uma fila de golpes esperando a vez para deixar o Cavaleiro pronto para a briga.
+
+=== 11/12/2026 | Golden Key: o Cavaleiro Abissal deu o primeiro golpe
+O Golden Key (nome provisório, ainda em produção) ganhou hoje uma novidade aprovada para um dos inimigos mais pesados do jogo: o **Cavaleiro Abissal**.
+
+**Primeiro golpe de espadão pronto.** O Cavaleiro agora ergue a espada com as duas mãos e desce um corte forte, com o corpo todo acompanhando o movimento.
+
+[foto: fotos/golden-key-cavaleiro-golpe.jpg]
+
+**Movimento conferido de perto.** Antes de aprovar, olhamos o golpe quadro a quadro, de vários lados, e consertamos dois detalhes:
+- o braço não "solta" mais do corpo quando o tronco gira;
+- os ombros não avançam mais para a frente de um jeito estranho.
+
+**Postura de guarda aprovada.** O Cavaleiro também ganhou a pose de espera, respirando com a espada pronta.
+
+Agora vêm os próximos golpes da lista, um de cada vez, até ele estar pronto para a luta.
+
 === 09/12/2026 | TAMBOKEN 0.59: mesma beleza, bem mais leve
 jogo: tamboken
 A versão **0.59** do TAMBOKEN está pronta e logo chega para quem está no teste fechado da Play Store (Android). A Steam vem depois.

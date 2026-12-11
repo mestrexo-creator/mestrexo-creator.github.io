@@ -7,6 +7,32 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 11, 2026 | Golden Key: the Knight learned his first strike
+Golden Key (working title, still in production) got an approved update today: the **Knight** now has his first greatsword strike!
+
+[foto: ../../novidades/fotos/golden-key-cavaleiro-golpe.jpg]
+
+It is a wide two-handed slash, checked carefully frame by frame from several angles. Two fixes made all the difference:
+- **Free arm.** The arm no longer sticks to the armor's body during the swing.
+- **Shoulders forward.** The Knight now leans into the weight of the strike instead of hitting with a stiff chest.
+
+And this is just the start: a whole line of moves is waiting its turn to get the Knight ready for battle.
+
+=== Dec 11, 2026 | Golden Key: the Abyssal Knight landed his first strike
+Golden Key (working title, still in production) got approved news today for one of the heaviest enemies in the game: the **Abyssal Knight**.
+
+**First greatsword strike ready.** The Knight now raises his sword with both hands and brings down a heavy slash, with his whole body following the move.
+
+[foto: ../../novidades/fotos/golden-key-cavaleiro-golpe.jpg]
+
+**Checked up close.** Before approving it, we went through the strike frame by frame, from several angles, and fixed two details:
+- the arm no longer "comes loose" from the body when the torso turns;
+- the shoulders no longer push forward in a strange way.
+
+**Guard stance approved.** The Knight also got his idle pose, breathing with the sword ready.
+
+Next come the other strikes on the list, one at a time, until he is ready to fight.
+
 === Dec 9, 2026 | TAMBOKEN 0.59: same looks, much lighter
 jogo: tamboken
 TAMBOKEN version **0.59** is ready and will soon reach everyone in the closed test on the Play Store (Android). Steam comes later.
