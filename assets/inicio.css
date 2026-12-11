@@ -1,0 +1,88 @@
+/* =====================================================================
+   PÁGINA INICIAL (vitrine do estúdio) — visual neutro, cada produto
+   com a sua cor. Carregado DEPOIS do assets/estilo.css só no início.
+   ===================================================================== */
+body.inicio {
+  --in-fundo: #0f0f12;
+  --in-cartao: #17171c;
+  --in-borda: #2a2a33;
+  --in-texto: #ececf1;
+  --in-suave: #a9a9b6;
+  --cor-tamboken: #e0702a;
+  --cor-gk: #c9a24c;
+  --cor-ancora: #8cc4e6;
+  background: var(--in-fundo);
+  color: var(--in-texto);
+}
+.inicio .topo { background: rgba(15, 15, 18, .94); border-bottom-color: var(--in-borda); }
+.inicio .marca { color: #fff; }
+.inicio a { color: #f2c46b; }
+
+/* ---------- Capa do estúdio ---------- */
+.in-capa {
+  padding: 64px 0 44px;
+  background:
+    radial-gradient(ellipse at 12% 20%, rgba(224, 112, 42, .16), transparent 50%),
+    radial-gradient(ellipse at 55% 0%, rgba(201, 162, 76, .12), transparent 55%),
+    radial-gradient(ellipse at 92% 30%, rgba(140, 196, 230, .13), transparent 50%);
+  border-bottom: 1px solid var(--in-borda);
+}
+.in-capa h1 { font-size: clamp(2.4rem, 7vw, 4.4rem); color: #fff; margin: 0 0 10px; text-shadow: 3px 3px 0 #000; }
+.in-frase { font-size: clamp(1.15rem, 2.8vw, 1.5rem); line-height: 1.4; margin: 0 0 10px; max-width: 30em; }
+.in-sub { color: var(--in-suave); max-width: 36em; margin: 0; }
+.inicio .in-capa .botao.secundario { color: #f2c46b; box-shadow: 4px 4px 0 #3a3a44; }
+
+/* ---------- Os três produtos ---------- */
+.in-produtos { padding: 56px 0 64px; }
+.in-produtos h2, .in-novidades h2 { color: #fff; }
+.in-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 26px; }
+.in-cartao {
+  --cor: #f2c46b;
+  display: flex; flex-direction: column;
+  background: var(--in-cartao); border: 1px solid var(--in-borda); border-top: 4px solid var(--cor);
+  border-radius: 10px; overflow: hidden; text-decoration: none; color: var(--in-texto);
+  transition: transform .15s, box-shadow .15s;
+}
+.in-cartao:hover, .in-cartao:focus-visible { color: var(--in-texto); transform: translateY(-4px); box-shadow: 0 14px 34px rgba(0, 0, 0, .45); }
+.in-cartao.tamboken { --cor: var(--cor-tamboken); }
+.in-cartao.gk { --cor: var(--cor-gk); }
+.in-cartao.ancora { --cor: var(--cor-ancora); }
+.in-cartao img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; }
+.in-cartao .in-arte-ancora {
+  aspect-ratio: 1200 / 630; display: grid; place-items: center;
+  background: radial-gradient(ellipse at 50% 60%, rgba(140, 196, 230, .28), transparent 60%), #0e1620;
+}
+.in-cartao .in-arte-ancora img { width: 34%; aspect-ratio: 1; border-radius: 24%; box-shadow: 0 10px 30px rgba(0, 0, 0, .5); }
+.in-corpo { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.in-selo {
+  align-self: flex-start; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--cor); border: 1px solid var(--cor); border-radius: 20px; padding: 1px 11px;
+}
+.in-corpo h3 { color: #fff; font-size: 1.5rem; margin: 4px 0 0; }
+.in-cartao.ancora h3 { font-family: system-ui, "Segoe UI", Roboto, sans-serif; font-weight: 700; }
+.in-corpo p { margin: 0; color: var(--in-suave); font-size: 1rem; line-height: 1.5; }
+.in-ver { margin-top: auto; padding-top: 8px; font-weight: 800; color: var(--cor); letter-spacing: .03em; }
+
+/* ---------- Novidades (só os títulos) ---------- */
+.in-novidades { padding: 56px 0; background: #131317; border-top: 1px solid var(--in-borda); border-bottom: 1px solid var(--in-borda); }
+.in-lista { list-style: none; margin: 18px 0 0; padding: 0; max-width: 780px; }
+.in-lista li { border-bottom: 1px solid var(--in-borda); }
+.in-lista a { display: flex; gap: 16px; align-items: baseline; padding: 14px 4px; color: var(--in-texto); text-decoration: none; }
+.in-lista a:hover { color: #fff; background: rgba(255, 255, 255, .03); }
+.in-lista time { flex: none; font-size: .85rem; color: var(--in-suave); min-width: 6.5em; }
+.in-lista .in-titulo { font-weight: 700; }
+
+/* ---------- Chamada final ---------- */
+.in-chamada { padding: 64px 0; text-align: center; }
+.in-chamada h2 { color: #fff; }
+.in-chamada p { max-width: 620px; margin: 0 auto; color: var(--in-suave); }
+.in-chamada .botoes { justify-content: center; }
+.inicio .in-chamada .botao.secundario { color: #f2c46b; box-shadow: 4px 4px 0 #3a3a44; }
+
+.inicio .rodape { border-top-color: var(--in-borda); }
+
+@media (max-width: 860px) {
+  .in-grade { grid-template-columns: 1fr; max-width: 520px; }
+  .in-capa { padding: 44px 0 34px; }
+  .in-lista a { flex-direction: column; gap: 2px; }
+}
