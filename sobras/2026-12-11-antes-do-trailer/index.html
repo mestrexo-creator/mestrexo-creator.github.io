@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mestre X Jogos — TAMBOKEN, Golden Key e o app Âncora</title>
+<meta name="description" content="Estúdio independente brasileiro. TAMBOKEN: um samurai com revólver no faroeste brasileiro. Golden Key: hack and slash sombrio para celular. Âncora: app de foco em poucos minutos por dia. Primeiro no Android.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mestre X Jogos">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://mestrexo-creator.github.io/">
+<meta property="og:title" content="Mestre X Jogos — TAMBOKEN, Golden Key e o app Âncora">
+<meta property="og:description" content="Jogos de ação em 3D e um app de foco, feitos no Brasil com Godot e Blender. Seja testador no Android.">
+<meta property="og:image" content="https://mestrexo-creator.github.io/tamboken/imagens/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TAMBOKEN: Bento corre com a katana pela rua da Vila Poeira">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mestrexo-creator.github.io/">
+<meta name="theme-color" content="#0f0f12">
+<link rel="icon" href="tamboken/imagens/cartao.jpg">
+<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/inicio.css">
+<link rel="preload" as="image" href="tamboken/video/capa_loop.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mestrexo-creator.github.io/#estudio",
+      "name": "Mestre X Jogos",
+      "url": "https://mestrexo-creator.github.io/",
+      "logo": "https://mestrexo-creator.github.io/tamboken/imagens/cartao.jpg",
+      "sameAs": [
+        "https://www.youtube.com/channel/UCubZuuw1K6Xbbtes1tuRmyg",
+        "https://www.instagram.com/dercisantoso",
+        "https://www.facebook.com/mestrex.santos"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "name": "Mestre X Jogos",
+      "url": "https://mestrexo-creator.github.io/",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://mestrexo-creator.github.io/#estudio" }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Jogos e apps do Mestre X Jogos",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "url": "https://mestrexo-creator.github.io/tamboken/", "name": "TAMBOKEN" },
+        { "@type": "ListItem", "position": 2, "url": "https://mestrexo-creator.github.io/golden-key/", "name": "Golden Key" },
+        { "@type": "ListItem", "position": 3, "url": "https://mestrexo-creator.github.io/ancora/", "name": "Âncora" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="inicio">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="envolve">
+    <a class="marca" href="./" aria-current="page" data-estudio>Mestre X Jogos</a>
+    <nav class="menu abas" aria-label="Jogos">
+      <a class="aba aba-tamboken" href="tamboken/">TAMBOKEN</a>
+      <a class="aba aba-gk" href="golden-key/">Golden Key</a>
+      <a class="aba aba-novidades" href="novidades/">Novidades</a>
+      <a class="aba aba-ancora" href="ancora/">Âncora</a>
+      <a class="idioma" href="en/tamboken/" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <!-- TOPO: dois mundos, um estúdio. Cada metade é um jogo.
+       Os vídeos só carregam em tela larga e sem "reduzir movimento"; no celular fica a foto. -->
+  <section class="dm" aria-labelledby="t-estudio">
+    <a class="dm-lado dm-sertao" href="tamboken/" aria-label="TAMBOKEN: seis balas, uma lâmina">
+      <video class="dm-video" muted loop playsinline preload="none" poster="tamboken/video/capa_loop.jpg" data-src="tamboken/video/capa_loop.mp4" aria-hidden="true"></video>
+      <span class="dm-nome"><b>TAMBOKEN</b><small>Seis balas. Uma lâmina.</small></span>
+    </a>
+    <a class="dm-lado dm-cripta" href="golden-key/" aria-label="Golden Key: uma chave partida, três estranhos">
+      <video class="dm-video" muted loop playsinline preload="none" poster="golden-key/video/trailer_capa.jpg" data-src="golden-key/video/capa_loop.mp4" aria-hidden="true"></video>
+      <span class="dm-nome"><b>Golden Key</b><small>Uma chave partida. Três estranhos.</small></span>
+    </a>
+    <span class="dm-costura" aria-hidden="true"></span>
+    <div class="dm-estudio">
+      <h1 id="t-estudio" data-estudio>Mestre X Jogos</h1>
+      <p class="dm-frase">Jogos de ação em 3D para celular, feitos no Brasil com Godot e Blender.</p>
+      <div class="botoes">
+        <a class="botao" href="participe/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
+          <span><b>Quero testar</b><small>Teste fechado no Android</small></span>
+        </a>
+        <a class="botao secundario" href="novidades/"><span>Ver novidades<small>Diário de produção</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OS JOGOS: uma faixa por jogo, com a cor e o clima de cada um.
+       O jogoEmDestaque do config.js vem primeiro. -->
+  <div id="jogos">
+    <section class="faixa f-tamboken" data-produto="tamboken" aria-labelledby="t-tamboken">
+      <div class="envolve faixa-grade">
+        <div class="faixa-texto">
+          <p class="estagio">Em teste fechado no Android</p>
+          <h2 id="t-tamboken">TAMBOKEN</h2>
+          <p>Um samurai com revólver no faroeste brasileiro. Rebata balas com a espada e derrube os chefes da Ferro-Sol para salvar o seu pai.</p>
+          <p class="faixa-fatos">Ação 3D · dublado em português · sem anúncios</p>
+          <a class="botao" href="tamboken/"><span><b>Conhecer o TAMBOKEN</b><small>Vídeo, fotos e história</small></span></a>
+        </div>
+        <ul class="clipes" aria-label="Momentos do TAMBOKEN">
+          <li class="clipe"><video muted loop playsinline preload="none" poster="tamboken/video/r_rebater.jpg" data-src="tamboken/video/r_rebater.mp4" aria-hidden="true"></video><span>Rebata balas</span></li>
+          <li class="clipe"><video muted loop playsinline preload="none" poster="tamboken/video/r_duelo.jpg" data-src="tamboken/video/r_duelo.mp4" aria-hidden="true"></video><span>Duelo ao meio-dia</span></li>
+          <li class="clipe"><video muted loop playsinline preload="none" poster="tamboken/video/r_chefao.jpg" data-src="tamboken/video/r_chefao.mp4" aria-hidden="true"></video><span>Chefões de cinema</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faixa f-gk" data-produto="gk" aria-labelledby="t-gk">
+      <div class="envolve faixa-grade">
+        <div class="faixa-texto">
+          <p class="estagio">Em produção</p>
+          <h2 id="t-gk">Golden Key</h2>
+          <p>Uma chave partida. Três estranhos. Uma noite que não termina. Hack and slash 3D sombrio para celular, começando pela Cripta.</p>
+          <p class="faixa-fatos">Escolha Ryzen, O Mestre ou Raya</p>
+          <a class="botao" href="golden-key/"><span><b>Conhecer o Golden Key</b><small>Heróis, chefões e trailer</small></span></a>
+        </div>
+        <ul class="clipes" aria-label="Fotos do Golden Key">
+          <li class="clipe"><img src="golden-key/imagens/esqueleto.jpg" width="960" height="750" loading="lazy" decoding="async" alt="Ryzen enfrenta um esqueleto de escudo e espada"><span>A Cripta</span></li>
+          <li class="clipe"><img src="golden-key/imagens/zumbi.jpg" width="960" height="614" loading="lazy" decoding="async" alt="Um zumbi agarra o guerreiro Ryzen"><span>Os mortos não dormem</span></li>
+          <li class="clipe"><img src="golden-key/video/trailer_capa.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Cena do trailer do Golden Key"><span>Trailer na página do jogo</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faixa f-ancora" data-produto="ancora" aria-labelledby="t-ancora">
+      <div class="envolve faixa-grade faixa-app">
+        <div class="faixa-texto">
+          <p class="estagio">App em teste</p>
+          <h2 id="t-ancora">Âncora</h2>
+          <p>Você não precisa de motivação para começar. Um app de foco em português: um botão, uma voz que guia e poucos minutos por dia.</p>
+          <a class="botao secundario" href="ancora/"><span>Conhecer o Âncora<small>Telas e como funciona</small></span></a>
+        </div>
+        <div class="ancora-telas" aria-hidden="true">
+          <img src="ancora/imagens/tela_treino.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="">
+          <img src="ancora/imagens/tela_jornadas.jpg" width="780" height="1688" loading="lazy" decoding="async" alt="">
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- OFICINA: os personagens 3D, cada um sob a sua luz. -->
+  <section class="oficina" aria-labelledby="t-oficina">
+    <div class="envolve">
+      <h2 id="t-oficina">Da oficina</h2>
+      <p class="oficina-intro">Personagens modelados no Blender e animados para o jogo, um por um.</p>
+      <ul class="vitrine">
+        <li><figure><img src="golden-key/imagens/rei.jpg" width="700" height="700" loading="lazy" decoding="async" alt="O Rei Esqueleto, de coroa, capa rasgada e escudo"><figcaption><b>O Rei Esqueleto</b>Chefão da Cripta</figcaption></figure></li>
+        <li><figure><img src="golden-key/imagens/lich.jpg" width="660" height="700" loading="lazy" decoding="async" alt="O Lich, de capuz e cajado"><figcaption><b>O Lich</b>Chefão da Cripta Real</figcaption></figure></li>
+        <li><figure><img src="golden-key/imagens/ryzen.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ryzen, de cota de placas e túnica de couro"><figcaption><b>Ryzen</b>Guerreiro de Brumarca</figcaption></figure></li>
+        <li><figure><img src="golden-key/imagens/arqueiro.jpg" width="700" height="700" loading="lazy" decoding="async" alt="Esqueleto arqueiro puxando a corda do arco"><figcaption><b>Esqueleto arqueiro</b>Guarda da Cripta</figcaption></figure></li>
+        <li><figure><img src="golden-key/imagens/abissal.jpg" width="480" height="480" loading="lazy" decoding="async" alt="O elmo de um Cavaleiro Abissal, com olhos brilhando"><figcaption><b>Cavaleiro Abissal</b>Guarda da Cripta</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="in-novidades" aria-labelledby="t-novidades">
+    <div class="envolve">
+      <h2 id="t-novidades">Últimas novidades</h2>
+      <!-- A lista se atualiza sozinha a partir de novidades/posts.txt.
+           Os itens abaixo ficam para o Google e para quem está sem JavaScript. -->
+      <ul class="in-lista" id="ultimas" data-posts-titulos="novidades/posts.txt" data-limite="4">
+        <li><a href="novidades/#n-09-12-2026-tamboken-0-59-mesma-beleza-bem-mais-leve"><time>09/12/2026</time><span class="in-titulo">TAMBOKEN 0.59: mesma beleza, bem mais leve</span></a></li>
+        <li><a href="novidades/#n-08-12-2026-golden-key-o-mestre-ganhou-mantos-novos"><time>08/12/2026</time><span class="in-titulo">Golden Key: o Mestre ganhou mantos novos</span></a></li>
+        <li><a href="novidades/#n-07-12-2026-tamboken-0-57-mais-leve-e-com-barras-feitas-para-o-dedo"><time>07/12/2026</time><span class="in-titulo">TAMBOKEN 0.57: mais leve e com barras feitas para o dedo</span></a></li>
+        <li><a href="novidades/#n-05-12-2026-golden-key-a-tela-de-escolha-do-heroi-ficou-pronta"><time>05/12/2026</time><span class="in-titulo">Golden Key: a tela de escolha do herói ficou pronta</span></a></li>
+      </ul>
+      <p class="in-todas"><a href="novidades/">Ver todas as novidades</a></p>
+    </div>
+  </section>
+
+  <section class="in-chamada" aria-labelledby="t-testar">
+    <div class="envolve">
+      <h2 id="t-testar">Jogue antes de todo mundo</h2>
+      <p>O teste fechado do Android só libera quem está na lista. Entrar leva 1 minuto.</p>
+      <ol class="passos">
+        <li><b>Escolha o jogo</b>TAMBOKEN ou Golden Key.</li>
+        <li><b>Deixe seu e-mail</b>O mesmo da conta Google que você usa no Google Play.</li>
+        <li><b>Receba o convite</b>Quando a vaga abrir, ele chega nesse e-mail.</li>
+      </ol>
+      <div class="botoes">
+        <a class="botao" href="participe/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
+          <span><b>Quero testar</b><small>Inscreva-se como testador</small></span>
+        </a>
+        <a class="botao secundario zap" data-zap="Mestre X Jogos: TAMBOKEN, Golden Key e o app Âncora. Olha só!" href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+          <span>Mandar no WhatsApp<small>Chame um amigo</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="envolve">
+    <div>© <span data-ano>2026</span> <span data-estudio>Mestre X Jogos</span>. Feito com Godot e Blender.</div>
+    <nav aria-label="Rodapé">
+      <a href="novidades/">Novidades</a>
+      <a href="tamboken/privacidade.html">Política de Privacidade</a>
+      <a href="tamboken/termos.html">Termos de Uso</a>
+      <a href="https://www.youtube.com/channel/UCubZuuw1K6Xbbtes1tuRmyg" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/dercisantoso" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/mestrex.santos" target="_blank" rel="noopener">Facebook</a>
+      <a href="mailto:mestrexo@gmail.com">Contato</a>
+      <a href="en/tamboken/" lang="en">English</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="assets/site.js"></script>
+<script>
+// Início: o JOGO EM DESTAQUE do config.js vira a primeira faixa,
+// e a lista de novidades mostra os títulos mais novos do posts.txt.
+(function () {
+  var destaque = (window.SITE && SITE.jogoEmDestaque) || "";
+  var jogos = document.getElementById("jogos");
+  var primeiro = destaque && jogos.querySelector('[data-produto="' + destaque + '"]');
+  if (primeiro) jogos.insertBefore(primeiro, jogos.firstElementChild);
+
+  // Vídeos: só em tela larga e sem "reduzir movimento". Os do topo tocam sozinhos
+  // enquanto estão na tela; os clipes dos jogos tocam quando o mouse passa ou o dedo toca.
+  var calmo = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var largo = window.matchMedia && matchMedia("(min-width: 861px)").matches;
+  function liga(v) { if (!v.src) v.src = v.getAttribute("data-src"); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  function desliga(v) { v.pause(); }
+  if (!calmo && largo && "IntersectionObserver" in window) {
+    var olho = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.isIntersecting ? liga(e.target) : desliga(e.target); });
+    }, { threshold: 0.25 });
+    [].forEach.call(document.querySelectorAll(".dm-video"), function (v) { olho.observe(v); });
+  }
+  if (!calmo) {
+    [].forEach.call(document.querySelectorAll(".clipe video"), function (v) {
+      var li = v.parentNode;
+      li.addEventListener("mouseenter", function () { liga(v); });
+      li.addEventListener("mouseleave", function () { desliga(v); });
+      li.addEventListener("click", function () { v.paused ? liga(v) : desliga(v); });
+    });
+  }
+
+  var lista = document.getElementById("ultimas");
+  var limite = parseInt(lista.getAttribute("data-limite") || "4", 10);
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function idDoPost(d, t) {
+    var s = (d + " " + t).toLowerCase();
+    if (s.normalize) s = s.normalize("NFD").replace(/[̀-ͯ]/g, "");
+    return "n-" + s.replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70);
+  }
+  fetch(lista.getAttribute("data-posts-titulos"), { cache: "no-cache" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function (texto) {
+      var itens = [];
+      texto.replace(/\r/g, "").split("\n").forEach(function (linha) {
+        if (/^\s*#/.test(linha)) return;
+        var cab = linha.match(/^===\s*([^|]+?)\s*\|\s*(.+)$/);
+        if (cab) itens.push({ data: cab[1], titulo: cab[2].trim() });
+      });
+      if (!itens.length) return;
+      lista.innerHTML = itens.slice(0, limite).map(function (p) {
+        var t = p.titulo.replace(/\*\*/g, "");
+        return '<li><a href="novidades/#' + idDoPost(p.data, p.titulo) + '"><time>' + esc(p.data) +
+          '</time><span class="in-titulo">' + esc(t) + "</span></a></li>";
+      }).join("");
+    })
+    .catch(function () { /* fica a lista escrita acima */ });
+})();
+</script>
+<script data-goatcounter="https://mestrex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
