@@ -7,17 +7,6 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
-=== Dec 11, 2026 | Golden Key: the Knight learned his first strike
-Golden Key (working title, still in production) got an approved update today: the **Knight** now has his first greatsword strike!
-
-[foto: ../../novidades/fotos/golden-key-cavaleiro-golpe.jpg]
-
-It is a wide two-handed slash, checked carefully frame by frame from several angles. Two fixes made all the difference:
-- **Free arm.** The arm no longer sticks to the armor's body during the swing.
-- **Shoulders forward.** The Knight now leans into the weight of the strike instead of hitting with a stiff chest.
-
-And this is just the start: a whole line of moves is waiting its turn to get the Knight ready for battle.
-
 === Dec 11, 2026 | Golden Key: the Abyssal Knight landed his first strike
 Golden Key (working title, still in production) got approved news today for one of the heaviest enemies in the game: the **Abyssal Knight**.
 

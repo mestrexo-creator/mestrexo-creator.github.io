@@ -27,17 +27,6 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
-=== 11/12/2026 | Golden Key: o Cavaleiro aprendeu seu primeiro golpe
-O Golden Key (nome provisório, ainda em produção) ganhou hoje uma novidade aprovada: o **Cavaleiro** já tem o seu primeiro golpe de espada grande!
-
-[foto: fotos/golden-key-cavaleiro-golpe.jpg]
-
-É um corte largo, com a espada nas duas mãos, e foi revisado com calma, quadro por quadro, de vários ângulos. Dois consertos fizeram toda a diferença:
-- **Braço livre.** O braço não grudava mais no corpo da armadura durante o giro.
-- **Ombros para a frente.** Agora o Cavaleiro avança com o peso do golpe, em vez de bater com o peito duro.
-
-E isso é só o começo: ainda tem uma fila de golpes esperando a vez para deixar o Cavaleiro pronto para a briga.
-
 === 11/12/2026 | Golden Key: o Cavaleiro Abissal deu o primeiro golpe
 O Golden Key (nome provisório, ainda em produção) ganhou hoje uma novidade aprovada para um dos inimigos mais pesados do jogo: o **Cavaleiro Abissal**.
 
