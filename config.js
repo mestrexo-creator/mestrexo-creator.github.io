@@ -13,8 +13,8 @@ window.SITE = {
   // ou o nome do seu estúdio).
   nomeEstudio: "Mestre X Jogos",
 
-  // JOGO EM DESTAQUE: aparece como o PRIMEIRO cartão da página inicial
-  // (a vitrine com os três). Para trocar, escreva o nome da pasta
+  // JOGO EM DESTAQUE: aparece como a PRIMEIRA faixa da página inicial
+  // (logo abaixo do topo com os dois jogos). Para trocar, escreva o nome da pasta
   // (por exemplo "golden-key" ou "ancora").
   jogoEmDestaque: "tamboken",
 
