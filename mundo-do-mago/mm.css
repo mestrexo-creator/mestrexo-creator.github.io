@@ -1,0 +1,147 @@
+/* =====================================================================
+   MUNDO DO MAGO — floresta, pedra e luz de magia.
+   Carregado DEPOIS do assets/estilo.css. Usado também pela versão em inglês.
+   Onde ainda não há captura do jogo aparece um quadro "Captura em breve":
+   é só trocar o quadro por uma <img> quando a captura chegar.
+   ===================================================================== */
+@font-face { font-family: "Cinzel"; src: url("../assets/fontes/Cinzel.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Cinzel Decorative"; src: url("../assets/fontes/CinzelDecorative-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+.mm {
+  --mm-noite: #0c1210;
+  --mm-mata: #132019;
+  --mm-mata-2: #1b2c22;
+  --mm-musgo: #7fa36a;
+  --mm-magia: #9fd8ff;
+  --mm-lume: #e9c46a;
+  --mm-borda: #2c4033;
+  --mm-texto: #e6eadf;
+  --mm-suave: #a9b5a4;
+  background: var(--mm-noite);
+  color: var(--mm-texto);
+}
+.mm h1, .mm h2, .mm h3 { font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .03em; }
+.mm h2 { color: var(--mm-lume); font-size: clamp(1.6rem, 3.6vw, 2.3rem); }
+.mm h3 { color: var(--mm-texto); }
+.mm a { color: var(--mm-lume); }
+.mm a:hover { color: #fff; }
+.mm .topo { background: rgba(12, 18, 16, .94); border-bottom-color: var(--mm-borda); }
+.mm .marca { color: #fff; }
+.mm .menu a[aria-current="page"] { color: var(--mm-magia); }
+.mm .secao { padding: 64px 0; }
+.mm .secao.escura { background: var(--mm-mata); }
+.mm .intro { color: var(--mm-suave); }
+.mm :focus-visible { outline: 3px solid var(--mm-magia); outline-offset: 3px; }
+.mm .botao { background: var(--mm-lume); border-color: var(--mm-lume); color: #10140f; box-shadow: 4px 4px 0 #2f4a39; }
+.mm .botao:hover { color: #10140f; box-shadow: 6px 6px 0 #2f4a39; }
+.mm .botao.secundario { background: transparent; color: var(--mm-lume); box-shadow: 4px 4px 0 var(--mm-borda); }
+.mm .botao.secundario:hover { color: #fff; }
+
+/* ---------- Capa ---------- */
+.mm-capa {
+  position: relative; overflow: hidden; padding: 70px 0 60px; border-bottom: 1px solid var(--mm-borda);
+  background:
+    radial-gradient(ellipse at 78% 30%, rgba(159, 216, 255, .18), transparent 50%),
+    radial-gradient(ellipse at 15% 115%, rgba(127, 163, 106, .28), transparent 55%),
+    linear-gradient(#0a0f0d, #142219);
+}
+/* estrelas e vaga-lumes feitos só com CSS (sem imagem inventada) */
+.mm-capa::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .55;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff, transparent),
+    radial-gradient(1px 1px at 28% 8%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 46% 22%, #dff, transparent),
+    radial-gradient(1px 1px at 63% 12%, #fff, transparent),
+    radial-gradient(2px 2px at 84% 9%, #fff, transparent),
+    radial-gradient(2px 2px at 20% 70%, var(--mm-lume), transparent),
+    radial-gradient(2px 2px at 35% 84%, var(--mm-lume), transparent),
+    radial-gradient(1.5px 1.5px at 8% 90%, var(--mm-lume), transparent);
+}
+.mm-capa-grade { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: 44px; align-items: center; }
+.mm .selo { background: transparent; color: var(--mm-magia); border: 1px solid rgba(159, 216, 255, .5); letter-spacing: .16em; }
+.mm .titulo-jogo {
+  font-family: "Cinzel Decorative", "Cinzel", serif; font-weight: 700;
+  font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.04; margin: 6px 0 0; color: var(--mm-lume);
+  text-shadow: 0 3px 0 #000, 0 0 26px rgba(159, 216, 255, .25);
+}
+.mm .lema { font-family: "Cinzel", serif; font-weight: 600; font-size: clamp(1.1rem, 2.4vw, 1.5rem); color: var(--mm-texto); text-shadow: 0 2px 8px #000; margin: 14px 0 0; line-height: 1.35; }
+.mm .resumo { color: var(--mm-suave); text-shadow: none; max-width: 34em; }
+.mm-steam { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 8px 14px; border: 1px dashed rgba(233, 196, 106, .6); border-radius: var(--raio); color: var(--mm-lume); font-weight: 700; font-size: .95rem; }
+.mm-steam span { color: var(--mm-suave); font-weight: 400; }
+@media (max-width: 820px) { .mm-capa-grade { grid-template-columns: 1fr; } }
+
+/* ---------- Quadro "Captura em breve" ---------- */
+.mm-quadro {
+  position: relative; margin: 0; aspect-ratio: 16 / 9; display: grid; place-items: center; text-align: center;
+  border: 2px dashed var(--mm-borda); border-radius: var(--raio);
+  background:
+    repeating-linear-gradient(135deg, rgba(127, 163, 106, .06) 0 14px, transparent 14px 28px),
+    linear-gradient(160deg, var(--mm-mata-2), #0e1713);
+  color: var(--mm-suave); padding: 14px;
+}
+.mm-quadro b { display: block; font-family: "Cinzel", serif; color: var(--mm-texto); font-size: 1.05rem; letter-spacing: .04em; }
+.mm-quadro small { display: block; font-size: .85rem; margin-top: 4px; }
+.mm-quadro::before { content: "✦"; display: block; color: var(--mm-magia); font-size: 1.6rem; margin-bottom: 4px; }
+.mm-capa .mm-quadro { box-shadow: 0 20px 50px rgba(0, 0, 0, .55); }
+/* quando a captura chegar: <figure class="mm-foto"><img …></figure> */
+.mm-foto { margin: 0; }
+.mm-foto img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--mm-borda); border-radius: var(--raio); }
+
+/* ---------- Ornamento ---------- */
+.mm-ornamento { display: flex; align-items: center; gap: 16px; max-width: 520px; margin: 0 auto; color: var(--mm-musgo); font-size: 1.1rem; }
+.mm-ornamento::before, .mm-ornamento::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--mm-musgo), transparent); }
+
+/* ---------- História ---------- */
+.mm-texto { max-width: 760px; }
+.mm-texto p { color: var(--mm-suave); font-size: 1.08rem; }
+.mm-texto p:first-of-type::first-letter { font-family: "Cinzel Decorative", serif; font-size: 3.1em; float: left; line-height: .9; margin: 4px 10px 0 0; color: var(--mm-lume); }
+
+/* ---------- Mago e magias ---------- */
+.mm-mago { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px; align-items: center; }
+.mm-mago .mm-quadro { aspect-ratio: 4 / 5; }
+@media (max-width: 820px) { .mm-mago { grid-template-columns: 1fr; } .mm-mago .mm-quadro { aspect-ratio: 16 / 9; } }
+.mm-fatos { list-style: none; margin: 18px 0 0; padding: 0; }
+.mm-fatos li { padding: 8px 0 8px 28px; position: relative; border-bottom: 1px solid rgba(44, 64, 51, .7); }
+.mm-fatos li::before { content: "✦"; position: absolute; left: 0; color: var(--mm-magia); }
+
+/* ---------- Lugares ---------- */
+.mm-lugares { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+.mm-lugar { background: linear-gradient(180deg, var(--mm-mata-2), var(--mm-mata)); border: 1px solid var(--mm-borda); border-radius: var(--raio); overflow: hidden; display: flex; flex-direction: column; }
+.mm-lugar .mm-quadro, .mm-lugar .mm-foto img { border-width: 0 0 1px; border-radius: 0; }
+.mm-lugar .mm-quadro { border-style: dashed; }
+.mm-lugar-corpo { padding: 18px 20px 22px; }
+.mm-lugar h3 { font-size: 1.25rem; margin: 0 0 6px; }
+.mm-lugar p { margin: 0; color: var(--mm-suave); font-size: 1rem; }
+.mm-etapa { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--mm-musgo); margin-bottom: 6px; }
+
+/* ---------- Animais e povo ---------- */
+.mm-duas { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+@media (max-width: 820px) { .mm-duas { grid-template-columns: 1fr; } }
+.mm-etiquetas { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.mm-etiquetas li { padding: 4px 12px; border: 1px solid var(--mm-borda); border-radius: 20px; background: rgba(27, 44, 34, .6); font-size: .95rem; }
+.mm-povo { list-style: none; margin: 16px 0 0; padding: 0; }
+.mm-povo li { padding: 9px 0; border-bottom: 1px solid rgba(44, 64, 51, .7); color: var(--mm-suave); }
+.mm-povo b { color: var(--mm-texto); }
+.mm-povo .em-criacao { opacity: .75; font-style: italic; }
+
+/* ---------- Linha do tempo e perguntas (cores) ---------- */
+.mm .linha-tempo { border-left-color: var(--mm-musgo); }
+.mm .linha-tempo li::before { background: var(--mm-musgo); }
+.mm .linha-tempo li.agora::before { background: var(--mm-magia); box-shadow: 0 0 0 5px rgba(159, 216, 255, .25); }
+.mm .linha-tempo li.depois::before { background: transparent; border-color: var(--mm-musgo); }
+.mm .lt-data { color: var(--mm-lume); }
+.mm .faq details { border-bottom-color: rgba(127, 163, 106, .3); }
+.mm .faq summary::after { color: var(--mm-lume); }
+.mm .faq details p { color: var(--mm-suave); }
+
+/* ---------- Chamada final ---------- */
+.mm-chamada { text-align: center; background: radial-gradient(ellipse at 50% 120%, rgba(159, 216, 255, .14), transparent 60%), var(--mm-mata); border-top: 1px solid var(--mm-borda); }
+.mm-chamada .botoes { justify-content: center; }
+.mm-chamada p { max-width: 640px; margin: 0 auto; color: var(--mm-suave); }
+.mm .rodape { border-top-color: var(--mm-borda); }
+
+/* ---------- Ficha nas cores do Mago ---------- */
+.mm .ficha-faixa { background: var(--mm-mata); border-color: var(--mm-musgo); }
+.mm .ficha div { border-left-color: var(--mm-musgo); }
+.mm .ficha dt { color: var(--mm-lume); }
