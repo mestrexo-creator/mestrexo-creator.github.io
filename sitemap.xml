@@ -1,39 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://mestrexo-creator.github.io/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://mestrexo-creator.github.io/tamboken/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://mestrexo-creator.github.io/</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/"/>
+  </url>
+  <url><loc>https://mestrexo-creator.github.io/en/</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/"/>
+  </url>
+  <url><loc>https://mestrexo-creator.github.io/tamboken/</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/tamboken/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/tamboken/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/tamboken/"/>
   </url>
-  <url><loc>https://mestrexo-creator.github.io/en/tamboken/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://mestrexo-creator.github.io/en/tamboken/</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/tamboken/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/tamboken/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/tamboken/"/>
   </url>
-  <url><loc>https://mestrexo-creator.github.io/golden-key/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://mestrexo-creator.github.io/golden-key/</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/golden-key/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/golden-key/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/golden-key/"/>
   </url>
-  <url><loc>https://mestrexo-creator.github.io/en/golden-key/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://mestrexo-creator.github.io/en/golden-key/</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/golden-key/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/golden-key/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/golden-key/"/>
   </url>
-  <url><loc>https://mestrexo-creator.github.io/novidades/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://mestrexo-creator.github.io/novidades/</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/novidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/novidades/"/>
   </url>
-  <url><loc>https://mestrexo-creator.github.io/en/novidades/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://mestrexo-creator.github.io/en/novidades/</loc><lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/novidades/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/novidades/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/novidades/"/>
   </url>
+  <url><loc>https://mestrexo-creator.github.io/participe/</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/participe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/participe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/participe/"/>
+  </url>
+  <url><loc>https://mestrexo-creator.github.io/en/participe/</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/participe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/participe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/participe/"/>
+  </url>
+  <url><loc>https://mestrexo-creator.github.io/ancora/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://mestrexo-creator.github.io/tamboken/privacidade.html</loc></url>
   <url><loc>https://mestrexo-creator.github.io/tamboken/termos.html</loc></url>
-  <url><loc>https://mestrexo-creator.github.io/ancora/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://mestrexo-creator.github.io/participe/</loc><lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/participe/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/participe/"/>
-  </url>
-  <url><loc>https://mestrexo-creator.github.io/en/participe/</loc><lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/participe/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/participe/"/>
-  </url>
 </urlset>

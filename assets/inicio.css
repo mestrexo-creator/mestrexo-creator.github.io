@@ -149,3 +149,10 @@ body.inicio {
 @media (prefers-reduced-motion: reduce) {
   .dm-lado::after { transition: none; }
 }
+
+/* ---------- Manutenção 12/12/2026 ----------
+   No computador, a frase de cada jogo no topo ficava em cima dos textos do próprio jogo
+   (placar, dicas) que aparecem no vídeo. Uma faixa escura atrás da frase deixa ela legível. */
+@media (min-width: 861px) {
+  .dm-nome small { display: inline-block; padding: 3px 9px 4px; border-radius: 4px; background: rgba(10, 8, 12, .7); }
+}

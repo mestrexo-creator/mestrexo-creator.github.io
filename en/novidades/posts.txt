@@ -8,6 +8,7 @@
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
 === Dec 11, 2026 | Golden Key: the Abyssal Knight landed his first strike
+jogo: golden-key
 Golden Key (working title, still in production) got approved news today for one of the heaviest enemies in the game: the **Abyssal Knight**.
 
 **First greatsword strike ready.** The Knight now raises his sword with both hands and brings down a heavy slash, with his whole body following the move.
@@ -38,6 +39,7 @@ TAMBOKEN version **0.59** is ready and will soon reach everyone in the closed te
 **The right version on the title screen.** It used to say "version 0.50 — PC" even on phones. Now the title shows the real version number and whether you are on phone or PC.
 
 === Dec 8, 2026 | Golden Key: the Master got new robes
+jogo: golden-key
 Golden Key (working title, still in production) had a day full of approved news for the **Master**, the party's wizard.
 
 **Robes are now items.** The Master's robe is now a piece you swap in the inventory, in the chest slot, with the item details on screen:
@@ -71,6 +73,7 @@ Two new versions of TAMBOKEN are ready and will go up to the closed test on the 
 TAMBOKEN is still in closed testing on Android; Steam comes later.
 
 === Dec 5, 2026 | Golden Key: the hero select screen is ready
+jogo: golden-key
 Golden Key (working title, still in production) got its front door. The main menu and the hero select screen were approved today.
 
 **A cleaner menu.** Now there are just two big buttons: PLAY and OPTIONS. They look like dark iron plates with a gold trim, and the selected one gets a little key next to it.
@@ -104,6 +107,7 @@ Version 0.55 is out for testers. The highlights:
 **Target practice.** The gun changes the shot. The 12-gauge has a big reticle and can knock down up to 3 at once (watch out for the townsfolk!). The rifle has a fine reticle, fires faster and makes headshots easier.
 
 === Nov 27, 2026 | A new game in the forge: Golden Key
+jogo: golden-key
 While TAMBOKEN is in closed testing, the workshop has already started the next game. The name is still a working title: **Golden Key**.
 
 It's a 3D action and exploration game with the same pixel-painted look as TAMBOKEN. Instead of levels, there's a world to explore: a village at the center, roads, graveyards, mines and dark dungeons, with loot, a blacksmith to craft and upgrade gear and, at the bottom of it all, a dragon.

@@ -300,3 +300,16 @@ a.zap:not(:has(svg))::before {
 .curiosidades .post .compartilhar { font-size: .85rem; }
 .curiosidades .post { color: var(--texto); }
 .curiosidades .post a { color: var(--ouro); }
+
+/* ---------- Manutenção 12/12/2026 ---------- */
+/* Título principal das páginas Novidades e Seja testador (era h2, virou h1 para o Google; mesma cara). */
+h1.titulo-pagina { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--ouro); margin: 0 0 .4em; }
+/* Links com # (ex.: tamboken/#trailer) não escondem o título embaixo do topo fixo. */
+[id] { scroll-margin-top: 96px; }
+/* Página de erro 404. */
+.erro404 { min-height: 60vh; display: flex; align-items: center; text-align: center; }
+.erro404 .envolve { max-width: 720px; }
+.erro404 .codigo { font-family: "Rye", Georgia, serif; font-size: clamp(4rem, 14vw, 8rem); color: var(--ouro); margin: 0; line-height: 1; text-shadow: 5px 5px 0 var(--lanterna); }
+.erro404 .botoes { justify-content: center; }
+.erro404 hr { border: 0; border-top: 1px solid rgba(255,255,255,.15); margin: 34px auto; max-width: 320px; }
+.galeria picture { display: block; }

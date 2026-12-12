@@ -133,7 +133,7 @@
         function mostra(i) {
           atual = (i + botoes.length) % botoes.length;
           var img = botoes[atual].querySelector("img");
-          grande.src = img.src; grande.alt = img.alt;
+          grande.src = img.getAttribute("data-grande") || img.currentSrc || img.src; grande.alt = img.alt;
           caixa.querySelector(".lupa-conta").textContent = botoes.length > 1 ? (atual + 1) + " / " + botoes.length : "";
         }
         function fechar() { caixa.remove(); document.removeEventListener("keydown", tecla); botoes[atual].focus(); }
@@ -231,7 +231,7 @@
     var arquivo = caixa.getAttribute("data-posts");
     var filtro = (caixa.getAttribute("data-jogo") || "").toLowerCase();
     var limite = parseInt(caixa.getAttribute("data-limite") || "0", 10);
-    var nomes = { tamboken: "TAMBOKEN" };
+    var nomes = { tamboken: "TAMBOKEN", "golden-key": "Golden Key" };
     var base = new URL(arquivo, location.href).href;
     fetch(arquivo, { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
@@ -244,7 +244,8 @@
           var etiqueta = p.jogo ? '<span class="etiqueta">' + esc(nomes[p.jogo] || p.jogo) + "</span>" : "";
           var id = idDoPost(p);
           var titulo = p.titulo.replace(/\*\*/g, "");
-          var zap = linkZap(titulo + (INGLES ? " — news from " : " — novidade do ") + "TAMBOKEN", enderecoPublico(paginaNovidades, id));
+          var nomeJogo = nomes[p.jogo] || (filtro && nomes[filtro]) || caixa.getAttribute("data-nome") || "Mestre X Jogos";
+          var zap = linkZap(titulo + (INGLES ? " — news from " : " — novidade do ") + nomeJogo, enderecoPublico(paginaNovidades, id));
           var botao = '<p class="compartilhar"><a class="zap" href="' + esc(zap) + '" target="_blank" rel="noopener">' +
             (INGLES ? "Send on WhatsApp" : "Mandar no WhatsApp") + "</a></p>";
           return '<article class="post" id="' + id + '"><h3>' + enfeitar(p.titulo) + '</h3><p class="data">' + esc(p.data) + etiqueta + "</p>" + montarCorpo(p.linhas, base) + botao + "</article>";
