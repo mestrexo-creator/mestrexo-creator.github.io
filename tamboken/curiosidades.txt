@@ -8,6 +8,10 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 4 | Nada de bala no saloon
+No saloon do jogo vale a lei da casa: o barman avisa "aqui dentro, nada de bala". Por isso a briga de bar é só no braço e na bainha da espada.
+[foto: imagens/08_saloon2.jpg]
+
 === Nº 3 | O Duelo do Relógio
 No duelo, a tela fecha nos olhos dos dois pistoleiros e o relógio de bolso bate três vezes. Na terceira batida, quem atirar primeiro vence. Atirou antes da hora? Perdeu.
 [video: video/r_duelo.mp4]

@@ -5,6 +5,10 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 4 | No Bullets in the Saloon
+The saloon has a house rule: the bartender warns "no bullets in here". So bar fights are fists and the sword's sheath only.
+[photo: ../../tamboken/imagens/08_saloon2.jpg]
+
 === No. 3 | The Pocket Watch Duel
 In a duel, the camera closes in on both gunslingers' eyes and the pocket watch ticks three times. On the third tick, whoever shoots first wins. Shot too early? You lose.
 [video: ../../tamboken/video/r_duelo.mp4]
