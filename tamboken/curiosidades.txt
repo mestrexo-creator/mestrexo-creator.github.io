@@ -8,6 +8,10 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 6 | Onde ficam as armas
+A katana do Bento se chama **Brasa-Mansa** e fica na cintura, do lado esquerdo. O revólver **Seis Irmãs**, de 6 tiros, fica no coldre direito. Assim ele saca os dois ao mesmo tempo.
+[foto: ../novidades/fotos/armas-duas-maos.jpg]
+
 === Nº 5 | As portas de vaivém
 Pesquisando os saloons de verdade do século 19, descobrimos que as famosas portas de vaivém eram bem menos comuns do que nos filmes. Já o pôquer... esse era real mesmo.
 [foto: imagens/03_saloon1.jpg]
