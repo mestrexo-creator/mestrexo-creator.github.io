@@ -28,6 +28,22 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 12/12/2026 | Mundo do Mago: os primeiros vídeos
+jogo: mundo-do-mago
+O **Mundo do Mago**, nossa aventura de fantasia em 3D para PC, ganhou hoje os primeiros vídeos. São seis clipes curtos, e todos já estão na página do jogo.
+
+[video: ../mundo-do-mago/video/o-mundo.mp4]
+
+O que tem nos vídeos:
+- **O mundo e o vilarejo**, vistos do alto, com o mago correndo pelo campo;
+- **a Câmara das Aranhas**, com magias de fogo e de gelo;
+- **o castelo Castellum Ferreus**, com uma luta no primeiro andar;
+- **os animais** que vivem pelo mapa;
+- **o andar dos sapos** e **a Árvore dos Vigias**, ainda em criação.
+
+Tudo ainda está em criação e vai mudar bastante até o lançamento. Veja os seis vídeos na [página do Mundo do Mago](../mundo-do-mago/).
+
+
 === 11/12/2026 | Golden Key: o Cavaleiro Abissal deu o primeiro golpe
 jogo: golden-key
 O Golden Key (nome provisório, ainda em produção) ganhou hoje uma novidade aprovada para um dos inimigos mais pesados do jogo: o **Cavaleiro Abissal**.

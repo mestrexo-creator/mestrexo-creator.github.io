@@ -231,7 +231,7 @@
     var arquivo = caixa.getAttribute("data-posts");
     var filtro = (caixa.getAttribute("data-jogo") || "").toLowerCase();
     var limite = parseInt(caixa.getAttribute("data-limite") || "0", 10);
-    var nomes = { tamboken: "TAMBOKEN", "golden-key": "Golden Key" };
+    var nomes = { tamboken: "TAMBOKEN", "golden-key": "Golden Key", "mundo-do-mago": "Mundo do Mago" };
     var base = new URL(arquivo, location.href).href;
     fetch(arquivo, { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })

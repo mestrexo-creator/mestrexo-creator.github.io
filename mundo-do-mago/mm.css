@@ -150,3 +150,12 @@
 .mm-foto { position: relative; }
 .mm-foto figcaption { position: absolute; left: 10px; bottom: 10px; padding: 2px 9px 3px; border-radius: 3px; background: rgba(12, 18, 16, .78); color: var(--mm-texto); font-size: .78rem; }
 .mm-lugar .mm-foto img { border-width: 0 0 1px; border-radius: 0; }
+
+/* vídeos (12/12) */
+.mm-foto video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #0c1210; border: 1px solid var(--mm-borda); border-radius: var(--raio); }
+.mm-lugar .mm-foto video { border-width: 0 0 1px; border-radius: 0; }
+.mm-capa .mm-video video { box-shadow: 0 20px 50px rgba(0, 0, 0, .55); }
+.mm-video figcaption { top: 10px; bottom: auto; pointer-events: none; }
+.mm-duas .mm-video { margin-top: 22px; }
+.mm-trailers { display: grid; gap: 14px; }
+.mm-capa .mm-trailers video { box-shadow: 0 20px 50px rgba(0, 0, 0, .55); }

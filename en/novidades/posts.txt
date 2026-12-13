@@ -7,6 +7,22 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 12/12/2026 | Mundo do Mago: the first videos
+jogo: mundo-do-mago
+**Mundo do Mago**, our 3D fantasy adventure for PC, got its first videos today. There are six short clips, and all of them are already on the game's page.
+
+[video: ../../mundo-do-mago/video/o-mundo.mp4]
+
+What's in the videos:
+- **the world and the village** from above, with the wizard running across the fields;
+- **the Spiders' Chamber**, with fire and ice magic;
+- **Castellum Ferreus**, with a fight on the first floor;
+- **the animals** that live around the map;
+- **the frog floor** and **the Watchers' Tree**, still being made.
+
+Everything is still in progress and will change a lot before launch. See all six videos on the [Mundo do Mago page](../mundo-do-mago/).
+
+
 === Dec 11, 2026 | Golden Key: the Abyssal Knight landed his first strike
 jogo: golden-key
 Golden Key (working title, still in production) got approved news today for one of the heaviest enemies in the game: the **Abyssal Knight**.
