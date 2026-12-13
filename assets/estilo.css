@@ -274,6 +274,7 @@ a.zap:not(:has(svg))::before {
 .abas .aba:hover, .abas .aba.ativa { color: #fff; }
 .abas .aba-tamboken:hover::after, .abas .aba-tamboken.ativa::after { background: #e0702a; }
 .abas .aba-gk:hover::after, .abas .aba-gk.ativa::after { background: #c9a24c; }
+.abas .aba-mago:hover::after, .abas .aba-mago.ativa::after { background: #7fa36a; }
 .abas .aba-novidades:hover::after, .abas .aba-novidades.ativa::after { background: #8a8a96; }
 .abas .aba-ancora:hover::after, .abas .aba-ancora.ativa::after { background: #8cc4e6; }
 .abas .idioma { color: #b9b9c2; border-color: #3a3a44; margin-left: 8px; }
