@@ -5,6 +5,10 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 8 | No Blood
+Nobody bleeds in TAMBOKEN: robots fall apart in sparks, bolts and steam, and outlaws pass out with little stars spinning over their heads.
+[video: ../../tamboken/video/r_rebater.mp4]
+
 === No. 7 | The Hero Is Afraid of Horses
 A gunslinging samurai who faces steel bosses... and is terrified of horses. It's a running joke throughout the adventure.
 [photo: ../../tamboken/imagens/05_cavalo.jpg]
