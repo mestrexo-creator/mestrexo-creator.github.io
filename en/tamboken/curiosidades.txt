@@ -5,6 +5,10 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 7 | The Hero Is Afraid of Horses
+A gunslinging samurai who faces steel bosses... and is terrified of horses. It's a running joke throughout the adventure.
+[photo: ../../tamboken/imagens/05_cavalo.jpg]
+
 === No. 6 | Where the Weapons Go
 Bento's katana is called **Brasa-Mansa** (Gentle Ember) and hangs on his left hip. The six-shot revolver **Seis Irmãs** (Six Sisters) sits in the right holster, so he can draw both at once.
 [photo: ../../tamboken/../novidades/fotos/armas-duas-maos.jpg]

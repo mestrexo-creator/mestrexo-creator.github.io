@@ -8,6 +8,10 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 7 | O herói tem medo de cavalo
+Um samurai pistoleiro que encara chefões de aço... e morre de medo de cavalo. É uma piada que volta várias vezes durante a aventura.
+[foto: imagens/05_cavalo.jpg]
+
 === Nº 6 | Onde ficam as armas
 A katana do Bento se chama **Brasa-Mansa** e fica na cintura, do lado esquerdo. O revólver **Seis Irmãs**, de 6 tiros, fica no coldre direito. Assim ele saca os dois ao mesmo tempo.
 [foto: ../novidades/fotos/armas-duas-maos.jpg]
