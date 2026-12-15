@@ -1,0 +1,14 @@
+/* Celular: fundos em pé (9:16) que a Muse gerou para TAMBOKEN, Âncora e Mundo do Mago (15/12/2026).
+   A arte fica em cima e a parte de baixo já escurece para o texto. Golden Key continua com o recorte do fundo largo.
+   Os recortes antigos (*-celular) continuam na pasta, sem uso nesta página. */
+@media (max-width: 860px) {
+  .capa-in { background-size: cover; background-position: center top;
+    background-image: url("fundos/tamboken-vertical-720.jpg");
+    background-image: image-set(url("fundos/tamboken-vertical-720.webp") type("image/webp"), url("fundos/tamboken-vertical-720.jpg") type("image/jpeg")); }
+}
+@media (max-width: 600px) {
+  .f-ancora.poster { background-image: url("fundos/ancora-vertical-720.jpg");
+    background-image: image-set(url("fundos/ancora-vertical-720.webp") type("image/webp"), url("fundos/ancora-vertical-720.jpg") type("image/jpeg")); }
+  .f-mago.poster { background-image: url("fundos/mundo-do-mago-vertical-720.jpg");
+    background-image: image-set(url("fundos/mundo-do-mago-vertical-720.webp") type("image/webp"), url("fundos/mundo-do-mago-vertical-720.jpg") type("image/jpeg")); }
+}
