@@ -8,6 +8,10 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 9 | A luz é pintada
+No PS1, a luz e a sombra eram pintadas direto no desenho, não calculadas na hora. O TAMBOKEN faz igual, e usa uma folha de textura só para a cidade inteira. Por isso roda leve até em celular simples.
+[foto: ../novidades/fotos/tamboken-texturas-leves.jpg]
+
 === Nº 8 | Sem sangue
 No TAMBOKEN ninguém sangra: os robôs se desmontam em faíscas, parafusos e vapor, e os bandidos desmaiam com estrelinhas girando na cabeça.
 [video: video/r_rebater.mp4]

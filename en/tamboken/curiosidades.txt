@@ -5,6 +5,10 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 9 | Light Is Painted
+On the PS1, light and shadow were painted right into the textures instead of calculated live. TAMBOKEN does the same, with a single texture sheet for the whole town. That's why it runs smoothly even on basic phones.
+[photo: ../../tamboken/../novidades/fotos/tamboken-texturas-leves.jpg]
+
 === No. 8 | No Blood
 Nobody bleeds in TAMBOKEN: robots fall apart in sparks, bolts and steam, and outlaws pass out with little stars spinning over their heads.
 [video: ../../tamboken/video/r_rebater.mp4]
