@@ -1,0 +1,36 @@
+/* Fundo preso por faixa (efeito de site de jogo): o fundo de cada faixa fica parado na tela
+   e o conteúdo rola por cima; ao passar para a próxima faixa, o fundo troca.
+   Técnica: a faixa recorta (clip-path) uma camada position: fixed que herda o fundo da própria faixa.
+   Funciona também no Safari do iPhone, onde background-attachment: fixed não funciona.
+   Quem pede menos movimento no aparelho (prefers-reduced-motion) fica com o fundo normal. */
+@media (prefers-reduced-motion: no-preference) {
+  .capa-in, .faixa.poster { clip-path: inset(0); isolation: isolate; }
+  .capa-in::after, .faixa.poster::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: inherit; }
+
+  /* Golden Key no computador: a cena (com bordas que somem no escuro) fica à direita,
+     no máximo da altura da tela e nunca larga a ponto de entrar embaixo do texto. */
+  @media (min-width: 1201px) {
+    .f-gk.poster::after { background-color: #08090c; background-repeat: no-repeat;
+      background-image: url("fundos/golden-key-cena-alta-1200.jpg");
+      background-image: image-set(url("fundos/golden-key-cena-alta-1200.webp") type("image/webp"), url("fundos/golden-key-cena-alta-1200.jpg") type("image/jpeg"));
+      background-size: auto min(100%, calc((100vw - 500px) * 0.917)); background-position: right center; }
+  }
+  /* Âncora no computador: a pedra fica embaixo da tela, longe do texto. */
+  @media (min-width: 1001px) {
+    .f-ancora.poster::after { background-size: cover; background-position: 30% 80%; }
+  }
+  /* Tablet e celular: as faixas empilham (imagem em cima, texto embaixo). Ali a imagem presa
+     cobre a tela inteira, para a "janela" do alto da faixa sempre mostrar a cena enquanto rola. */
+  @media (max-width: 1000px) {
+    .faixa.poster::after { background-size: cover; background-position: center; }
+  }
+  /* Golden Key no tablet e celular: a cena inteira (cavaleiro e heróis) na largura da tela,
+     no meio da altura; as bordas da imagem somem no escuro do fundo. */
+  @media (max-width: 1200px) {
+    .f-gk.poster::after { background-color: #08090c; background-repeat: no-repeat;
+      background-image: url("fundos/golden-key-cena-alta-1200.jpg");
+      background-image: image-set(url("fundos/golden-key-cena-alta-1200.webp") type("image/webp"), url("fundos/golden-key-cena-alta-1200.jpg") type("image/jpeg"));
+      background-size: 100% auto; background-position: center; }
+  }
+}
