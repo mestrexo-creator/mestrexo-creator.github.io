@@ -20,4 +20,12 @@
   @media (min-width: 1001px) {
     .f-ancora.poster::after { background-size: cover; background-position: 30% 80%; }
   }
+  /* Tablet e celular: as faixas empilham (imagem em cima, texto embaixo). Ali a imagem presa
+     cobre a tela inteira, para a "janela" do alto da faixa sempre mostrar a cena enquanto rola. */
+  @media (max-width: 1200px) {
+    .f-gk.poster::after { background-size: cover; background-position: center; }
+  }
+  @media (max-width: 1000px) {
+    .faixa.poster::after { background-size: cover; background-position: center; }
+  }
 }
