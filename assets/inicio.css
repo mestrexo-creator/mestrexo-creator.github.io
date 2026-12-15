@@ -203,10 +203,13 @@ body.inicio {
   background: #1a0f0a 72% center / cover no-repeat;
   background-image: url("fundos/tamboken-1280.jpg");
   background-image: image-set(url("fundos/tamboken-1920.webp") type("image/webp"), url("fundos/tamboken-1280.jpg") type("image/jpeg")); }
-.capa-in::before { content: ""; position: absolute; inset: 0;
+.capa-in::before { content: ""; position: absolute; inset: 0; z-index: 1;
   background: linear-gradient(90deg, rgba(16, 10, 8, .9) 0, rgba(16, 10, 8, .72) 30%, rgba(16, 10, 8, .15) 58%, rgba(16, 10, 8, 0) 70%),
               linear-gradient(to top, var(--fundo) 0, rgba(16, 14, 18, 0) 22%); }
-.capa-in .envolve { position: relative; z-index: 1; width: 100%; padding-top: 48px; padding-bottom: 56px; }
+/* (15/12) trailer do Bento lutando no fundo do topo; a foto fica embaixo enquanto o vídeo carrega */
+.capa-in-video { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% center; }
+@media (prefers-reduced-motion: reduce) { .capa-in-video { display: none; } }
+.capa-in .envolve { position: relative; z-index: 2; width: 100%; padding-top: 48px; padding-bottom: 56px; }
 .capa-in-texto { max-width: 34rem; }
 .capa-in-kicker { margin: 0 0 12px; font-weight: 700; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; color: var(--poeira); text-shadow: 0 1px 8px #000; }
 .capa-in h1 { margin: 0; font-family: "Rye", Georgia, serif; font-weight: normal; font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.02; color: #fff8ec; text-shadow: 3px 3px 0 #000, 0 0 24px rgba(0, 0, 0, .6); }
