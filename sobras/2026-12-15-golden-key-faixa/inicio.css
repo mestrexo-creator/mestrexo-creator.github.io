@@ -1,0 +1,287 @@
+/* =====================================================================
+   PÁGINA INICIAL — "dois mundos, um estúdio".
+   O sertão do TAMBOKEN e a Cripta do Golden Key lado a lado no topo;
+   depois uma faixa por jogo, a oficina dos personagens 3D, as
+   novidades e o convite para testar. Carregado DEPOIS do estilo.css.
+   ===================================================================== */
+/* A Cripta usa a letra do próprio Golden Key (a mesma do golden-key/gk.css). */
+@font-face { font-family: "Cinzel"; src: url("fontes/Cinzel.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Cinzel Decorative"; src: url("fontes/CinzelDecorative-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+body.inicio {
+  --fundo: #100e12;
+  --linha: #2b2730;
+  --texto-claro: #ece6dc;
+  --suave: #b3aa9d;
+  --sol: #e0702a;
+  --poeira: #f2c46b;
+  --osso: #e3d7bd;
+  --gelo: #8fb3c9;
+  --mar: #8cc4e6;
+  background: var(--fundo);
+  color: var(--texto-claro);
+}
+.inicio .topo { background: rgba(16, 14, 18, .94); border-bottom-color: var(--linha); }
+.inicio .marca { color: #fff; }
+.inicio a { color: var(--poeira); }
+/* os botões guardam a cor do texto deles (senão o texto some no fundo dourado) */
+.inicio .botao, .inicio .botao:hover { color: var(--tinta); }
+.inicio .botao.secundario { color: var(--poeira); }
+.inicio .botao.secundario:hover { color: #fff; }
+.inicio h2 { font-size: clamp(2rem, 4.4vw, 3rem); margin: 0 0 .35em; }
+.inicio .botao.secundario { box-shadow: 4px 4px 0 #3a3440; }
+.inicio :focus-visible { outline: 3px solid var(--poeira); outline-offset: 3px; }
+
+/* ---------- Topo: dois mundos ---------- */
+.dm { position: relative; display: grid; grid-template-columns: 1fr 1fr; min-height: 600px; overflow: hidden; border-bottom: 1px solid var(--linha); background: #000; }
+.dm-lado { position: relative; display: block; overflow: hidden; color: #fff; text-decoration: none; background: #000 center / cover no-repeat; }
+.dm-sertao { background-image: url("../tamboken/video/capa_loop.jpg"); }
+.dm-cripta { background-image: url("../golden-key/video/trailer_capa.jpg"); }
+.dm-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.dm-lado::after { content: ""; position: absolute; inset: 0; transition: opacity .3s; }
+.dm-sertao::after { background: linear-gradient(160deg, rgba(26, 15, 10, .55), rgba(224, 112, 42, .12) 45%, rgba(16, 14, 18, .2)); }
+.dm-cripta::after { background: linear-gradient(200deg, rgba(10, 14, 22, .45), rgba(143, 179, 201, .12) 45%, rgba(16, 14, 18, .2)); }
+.dm-lado:hover::after, .dm-lado:focus-visible::after { opacity: .35; }
+.dm-nome { position: absolute; z-index: 2; top: 34px; display: block; max-width: 18em; }
+.dm-sertao .dm-nome { left: 6%; }
+.dm-cripta .dm-nome { right: 6%; text-align: right; }
+.dm-nome b { display: block; font-family: "Rye", Georgia, serif; font-weight: normal; font-size: clamp(1.7rem, 3vw, 2.5rem); line-height: 1; text-shadow: 3px 3px 0 #000, 0 0 18px rgba(0, 0, 0, .7); }
+.dm-sertao .dm-nome b { color: var(--poeira); }
+.dm-cripta .dm-nome b { color: var(--osso); font-family: "Cinzel Decorative", "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .03em; }
+.dm-nome small { display: block; margin-top: 6px; font-size: 1rem; color: #fff; text-shadow: 0 1px 6px #000; }
+.dm-costura { position: absolute; z-index: 3; left: 50%; top: -10%; width: 4px; height: 120%; margin-left: -2px;
+  background: linear-gradient(to bottom, var(--sol), var(--poeira) 45%, var(--gelo));
+  box-shadow: 0 0 22px rgba(242, 196, 107, .55); transform: rotate(9deg); pointer-events: none; }
+.dm-estudio { position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; padding: 120px 20px 44px; text-align: center;
+  background: linear-gradient(to top, rgba(16, 14, 18, .97) 38%, rgba(16, 14, 18, .75) 62%, rgba(16, 14, 18, 0)); pointer-events: none; }
+.dm-estudio > * { pointer-events: auto; }
+.dm-estudio h1 { font-size: clamp(2.6rem, 6.4vw, 4.8rem); color: #fff; margin: 0; text-shadow: 4px 4px 0 #000; }
+.dm-frase { font-size: clamp(1.1rem, 2.2vw, 1.35rem); line-height: 1.45; margin: 10px auto 0; max-width: 32em; color: var(--texto-claro); }
+.dm-estudio .botoes { justify-content: center; }
+
+/* ---------- Faixas dos jogos ---------- */
+.faixa { padding: 76px 0; border-bottom: 1px solid var(--linha); }
+.faixa-grade { display: grid; grid-template-columns: 5fr 7fr; gap: 44px; align-items: center; }
+.faixa-texto p { margin: 0 0 14px; max-width: 30em; }
+.estagio { display: inline-block; font-size: .85rem; font-weight: 700; letter-spacing: .02em; padding: 2px 12px; border-radius: 20px; border: 1px solid currentColor; }
+.faixa-fatos { color: var(--suave); font-size: .95rem; }
+.faixa .botoes, .faixa-texto .botao { margin-top: 8px; }
+
+.f-tamboken { background: radial-gradient(ellipse at 85% 10%, rgba(224, 112, 42, .22), transparent 55%), #1a0f0a; }
+.f-tamboken h2 { color: var(--poeira); }
+.f-tamboken .estagio { color: var(--sol); }
+.f-gk { background: radial-gradient(ellipse at 15% 90%, rgba(143, 179, 201, .14), transparent 55%), #0c0e13; }
+.f-gk h2 { color: var(--osso); font-family: "Cinzel Decorative", "Cinzel", Georgia, serif; font-weight: 700; }
+.f-gk .estagio { color: var(--gelo); }
+.f-gk .faixa-grade { grid-template-columns: 7fr 5fr; }
+.f-gk .clipes { order: -1; }
+.f-gk .botao, .f-gk .botao:hover { color: #14161c; background: var(--osso); border-color: var(--osso); box-shadow: 4px 4px 0 #3c4a57; }
+
+.clipes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; }
+.clipe { position: relative; overflow: hidden; border-radius: 6px; background: #000; min-height: 150px; cursor: pointer; }
+.clipe:first-child { grid-row: span 2; min-height: 312px; }
+.clipe video, .clipe img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.clipe span { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 9px; font-weight: 700; font-size: .95rem; color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, .85), transparent); }
+
+.f-ancora { padding: 60px 0; background: radial-gradient(ellipse at 80% 50%, rgba(140, 196, 230, .16), transparent 55%), #0e1620; }
+.f-ancora h2 { color: #fff; font-family: system-ui, "Segoe UI", Roboto, sans-serif; font-weight: 700; letter-spacing: 0; }
+.f-ancora .estagio { color: var(--mar); }
+.inicio .f-ancora .botao.secundario { color: var(--mar); border-color: var(--mar); box-shadow: 4px 4px 0 #233646; }
+.faixa-app { grid-template-columns: 7fr 5fr; }
+.ancora-telas { display: flex; gap: 16px; justify-content: center; }
+.ancora-telas img { width: 150px; border-radius: 18px; border: 1px solid #2b3d4d; box-shadow: 0 16px 36px rgba(0, 0, 0, .5); }
+.ancora-telas img + img { margin-top: 36px; }
+
+/* ---------- Oficina: personagens 3D ---------- */
+.oficina { padding: 76px 0; background: #0b0a0d; border-bottom: 1px solid var(--linha); }
+.oficina h2 { color: #fff; }
+.oficina-intro { color: var(--suave); margin: 0 0 28px; max-width: 34em; }
+.vitrine { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.vitrine figure { margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid var(--linha);
+  background: radial-gradient(ellipse at 50% 35%, #4a4f58, #1b1c21 62%, #111114); }
+.vitrine img { width: 100%; height: 250px; object-fit: cover; object-position: 50% 35%; }
+.vitrine figcaption { padding: 10px 12px 12px; font-size: .9rem; color: var(--suave); border-top: 1px solid var(--linha); background: #121115; }
+.vitrine figcaption b { display: block; color: var(--osso); font-family: "Cinzel", Georgia, serif; font-weight: 700; font-size: 1rem; letter-spacing: .02em; }
+
+/* ---------- Novidades ---------- */
+.in-novidades { padding: 64px 0; }
+.in-novidades h2 { color: #fff; }
+.in-lista { list-style: none; margin: 18px 0 0; padding: 0; max-width: 780px; }
+.in-lista li { border-bottom: 1px solid var(--linha); }
+.in-lista a { display: flex; gap: 16px; align-items: baseline; padding: 14px 4px; color: var(--texto-claro); text-decoration: none; }
+.in-lista a:hover { color: #fff; background: rgba(255, 255, 255, .03); }
+.in-lista time { flex: none; font-size: .85rem; color: var(--suave); min-width: 6.5em; }
+.in-lista .in-titulo { font-weight: 700; }
+.in-todas { margin: 18px 0 0; }
+
+/* ---------- Convite para testar ---------- */
+.in-chamada { padding: 72px 0; text-align: center; background: radial-gradient(ellipse at 50% 0%, rgba(242, 196, 107, .12), transparent 60%), #141116; border-top: 1px solid var(--linha); }
+.in-chamada h2 { color: #fff; }
+.in-chamada > .envolve > p { max-width: 620px; margin: 0 auto; color: var(--suave); }
+.passos { list-style: none; counter-reset: passo; margin: 30px auto 6px; padding: 0; max-width: 860px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; text-align: left; }
+.passos li { counter-increment: passo; position: relative; padding: 16px 16px 16px 58px; border: 1px solid var(--linha); border-radius: 8px; background: #19151b; color: var(--suave); font-size: .95rem; line-height: 1.45; }
+.passos li::before { content: counter(passo); position: absolute; left: 16px; top: 14px; font-family: "Rye", Georgia, serif; font-size: 1.6rem; line-height: 1; color: var(--poeira); }
+.passos b { display: block; color: #fff; font-size: 1.02rem; }
+.in-chamada .botoes { justify-content: center; }
+
+.inicio .rodape { border-top-color: var(--linha); }
+
+/* ---------- Celular e tablet ---------- */
+@media (max-width: 860px) {
+  .dm { grid-template-columns: 1fr; min-height: 0; }
+  .dm-lado { min-height: 210px; }
+  .dm-cripta { border-top: 3px solid var(--poeira); }
+  .dm-costura { display: none; }
+  .dm-nome { top: auto; bottom: 14px; padding: 6px 10px 7px; border-radius: 4px; background: rgba(10, 8, 12, .72); }
+  .dm-estudio { position: static; padding: 30px 20px 38px; background: var(--fundo); }
+  .faixa { padding: 54px 0; }
+  .faixa-grade, .f-gk .faixa-grade, .faixa-app { grid-template-columns: 1fr; gap: 26px; }
+  .f-gk .clipes { order: 0; }
+  .clipe:first-child { min-height: 230px; }
+  .clipe { min-height: 110px; }
+  .vitrine { grid-template-columns: repeat(2, 1fr); }
+  .vitrine img { height: 190px; }
+  .passos { grid-template-columns: 1fr; }
+  .in-lista a { flex-direction: column; gap: 2px; }
+  .ancora-telas img { width: 120px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dm-lado::after { transition: none; }
+}
+
+/* ---------- Manutenção 12/12/2026 ----------
+   No computador, a frase de cada jogo no topo ficava em cima dos textos do próprio jogo
+   (placar, dicas) que aparecem no vídeo. Uma faixa escura atrás da frase deixa ela legível. */
+@media (min-width: 861px) {
+  .dm-nome small { display: inline-block; padding: 3px 9px 4px; border-radius: 4px; background: rgba(10, 8, 12, .7); }
+}
+
+/* ---------- Mundo do Mago (12/12/2026) ----------
+   Ainda sem capturas do jogo: no lugar das imagens, uma lista dos lugares prontos.
+   Quando houver capturas, dá para trocar a lista por .clipes como no Golden Key. */
+.f-mago { background: radial-gradient(ellipse at 85% 40%, rgba(159, 216, 255, .13), transparent 55%), radial-gradient(ellipse at 10% 110%, rgba(127, 163, 106, .18), transparent 50%), #0d1411; }
+.f-mago h2 { color: #e9c46a; font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .03em; }
+.f-mago .estagio { color: #9fd8ff; }
+.inicio .f-mago .botao.secundario { color: #e9c46a; border-color: #e9c46a; box-shadow: 4px 4px 0 #2c4033; }
+.mago-lugares { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.mago-lugares li { padding: 18px 18px 20px; border: 1px solid #2c4033; border-radius: var(--raio); background: linear-gradient(180deg, #1b2c22, #132019); color: var(--suave); font-size: .95rem; line-height: 1.4; }
+.mago-lugares li::before { content: "✦"; display: block; color: #9fd8ff; margin-bottom: 4px; }
+.mago-lugares b { display: block; color: #e6eadf; font-family: "Cinzel", Georgia, serif; font-size: 1.05rem; margin-bottom: 4px; }
+@media (max-width: 860px) { .f-mago .faixa-grade { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .mago-lugares { grid-template-columns: 1fr; } }
+
+/* =====================================================================
+   NOVA INICIAL (15/12/2026): fundos por jogo.
+   Topo com o TAMBOKEN em tela cheia; Golden Key, Âncora e Mundo do Mago
+   em faixas-pôster com o fundo de cada um. Os fundos estão em assets/fundos/:
+   -1920 e -1280 para computador (2,33 : 1), -celular para o telefone
+   (TAMBOKEN em pé 9:16; os outros 4:5). WebP com JPG de reserva.
+   O CSS antigo (.dm) fica aqui sem uso; a cópia anterior está em
+   sobras/2026-12-15-antes-fundos-novos/.
+   ===================================================================== */
+
+/* ---------- Menu: botão no celular ---------- */
+.menu-botao { display: none; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 1px solid var(--linha, #3d2416); border-radius: 22px;
+  background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer; }
+.menu-botao span, .menu-botao span::before, .menu-botao span::after { display: block; width: 16px; height: 2px; background: currentColor; border-radius: 2px; position: relative; }
+.menu-botao span::before, .menu-botao span::after { content: ""; position: absolute; left: 0; }
+.menu-botao span::before { top: -5px; }
+.menu-botao span::after { top: 5px; }
+@media (max-width: 860px) {
+  .js .menu-botao { display: inline-flex; }
+  .js .topo .menu { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 4px 0 12px; }
+  .js .topo .menu.aberto { display: flex; }
+  .js .topo .menu a { padding: 12px 4px; min-height: 44px; border-top: 1px solid var(--linha); font-size: 1.05rem; }
+  .js .topo .menu .idioma { border: 1px solid var(--linha); border-radius: 22px; text-align: center; margin-top: 10px; padding: 10px; }
+}
+
+/* ---------- Topo: TAMBOKEN em tela cheia ---------- */
+.capa-in { position: relative; display: flex; align-items: center; min-height: min(86vh, 760px); overflow: hidden; border-bottom: 1px solid var(--linha);
+  background: #1a0f0a 72% center / cover no-repeat;
+  background-image: url("fundos/tamboken-1280.jpg");
+  background-image: image-set(url("fundos/tamboken-1920.webp") type("image/webp"), url("fundos/tamboken-1280.jpg") type("image/jpeg")); }
+.capa-in::before { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(16, 10, 8, .9) 0, rgba(16, 10, 8, .72) 30%, rgba(16, 10, 8, .15) 58%, rgba(16, 10, 8, 0) 70%),
+              linear-gradient(to top, var(--fundo) 0, rgba(16, 14, 18, 0) 22%); }
+.capa-in .envolve { position: relative; z-index: 1; width: 100%; padding-top: 48px; padding-bottom: 56px; }
+.capa-in-texto { max-width: 34rem; }
+.capa-in-kicker { margin: 0 0 12px; font-weight: 700; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; color: var(--poeira); text-shadow: 0 1px 8px #000; }
+.capa-in h1 { margin: 0; font-family: "Rye", Georgia, serif; font-weight: normal; font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.02; color: #fff8ec; text-shadow: 3px 3px 0 #000, 0 0 24px rgba(0, 0, 0, .6); }
+.capa-in h1 span { display: block; color: #f08a2e; }
+.capa-in-frase { margin: 16px 0 0; font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.5; color: #fff; text-shadow: 0 1px 10px #000; }
+
+/* ---------- Faixas-pôster (Golden Key, Âncora, Mundo do Mago) ---------- */
+.faixa.poster { position: relative; display: flex; align-items: center; min-height: 560px; padding: 56px 0; overflow: hidden; background-repeat: no-repeat; }
+.faixa.poster::before { content: ""; position: absolute; inset: 0; pointer-events: none; }
+.faixa.poster .envolve { position: relative; z-index: 1; width: 100%; }
+.faixa.poster .faixa-texto p { text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
+.faixa.poster .faixa-fatos { color: #ddd3c4; }
+
+/* Golden Key: o fundo fica à direita do texto, com o Cavaleiro e os três heróis livres. */
+.f-gk.poster { background-color: #000;
+  background-image: url("fundos/golden-key-1280.jpg");
+  background-image: image-set(url("fundos/golden-key-1920.webp") type("image/webp"), url("fundos/golden-key-1280.jpg") type("image/jpeg"));
+  background-size: auto 100%; background-position: calc(50% - 385px) center; }
+.f-gk.poster::before { background: linear-gradient(90deg, #08090c 0, #08090c calc(50% - 400px), rgba(8, 9, 12, .55) calc(50% - 250px), rgba(8, 9, 12, 0) calc(50% - 130px)); }
+.f-gk.poster .faixa-grade { display: block; }
+.f-gk.poster .faixa-texto { max-width: 370px; }
+
+/* Âncora: texto em cima, à esquerda (a pedra da âncora fica embaixo); as telas reais à direita. */
+.f-ancora.poster { align-items: flex-start; min-height: 620px; padding: 52px 0; background-color: #1c1430; background-size: auto 112%; background-position: 30% top;
+  background-image: url("fundos/ancora-1280.jpg");
+  background-image: image-set(url("fundos/ancora-1920.webp") type("image/webp"), url("fundos/ancora-1280.jpg") type("image/jpeg")); }
+.f-ancora.poster::before { background: linear-gradient(90deg, rgba(18, 12, 30, .72) 0, rgba(18, 12, 30, .45) 42%, rgba(18, 12, 30, 0) 66%), linear-gradient(to bottom, rgba(18, 12, 30, .35), rgba(18, 12, 30, 0) 45%); }
+.f-ancora.poster .faixa-grade { align-items: start; }
+.f-ancora.poster .estagio { color: #ffd2a1; }
+.inicio .f-ancora.poster .botao.secundario { color: #fff; border-color: #fff; background: rgba(18, 12, 30, .45); box-shadow: 4px 4px 0 #3a2550; }
+
+/* Mundo do Mago: à parte, com uma divisa antes. Texto à esquerda, o vilarejo e o mago à direita. */
+.a-parte { padding: 18px 20px; text-align: center; background: #0b0a0d; border-bottom: 1px solid var(--linha); }
+.a-parte span { display: inline-flex; align-items: center; gap: 14px; font-size: .82rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #b9b3c2; }
+.a-parte span::before, .a-parte span::after { content: ""; width: 60px; height: 1px; background: #4a4552; }
+.f-mago.poster { background-color: #0d1411; background-size: cover; background-position: right center; border-bottom: 0;
+  background-image: url("fundos/mundo-do-mago-1280.jpg");
+  background-image: image-set(url("fundos/mundo-do-mago-1920.webp") type("image/webp"), url("fundos/mundo-do-mago-1280.jpg") type("image/jpeg")); }
+.f-mago.poster::before { background: linear-gradient(90deg, rgba(9, 16, 12, .92) 0, rgba(9, 16, 12, .8) 32%, rgba(9, 16, 12, .2) 56%, rgba(9, 16, 12, 0) 68%); }
+.f-mago.poster .faixa-grade { display: block; }
+.f-mago.poster .faixa-texto { max-width: 470px; }
+.mago-lugares-faixa { padding: 26px 0 56px; background: #0d1411; border-bottom: 1px solid var(--linha); }
+.mago-lugares-faixa .mago-lugares { grid-template-columns: repeat(4, 1fr); }
+
+/* Tela grande: o fundo de 1280 basta até 1400 px de largura. */
+@media (max-width: 1400px) {
+  .capa-in { background-image: url("fundos/tamboken-1280.jpg"); background-image: image-set(url("fundos/tamboken-1280.webp") type("image/webp"), url("fundos/tamboken-1280.jpg") type("image/jpeg")); }
+  .f-gk.poster { background-image: url("fundos/golden-key-1280.jpg"); background-image: image-set(url("fundos/golden-key-1280.webp") type("image/webp"), url("fundos/golden-key-1280.jpg") type("image/jpeg")); }
+  .f-ancora.poster { background-image: url("fundos/ancora-1280.jpg"); background-image: image-set(url("fundos/ancora-1280.webp") type("image/webp"), url("fundos/ancora-1280.jpg") type("image/jpeg")); }
+  .f-mago.poster { background-image: url("fundos/mundo-do-mago-1280.jpg"); background-image: image-set(url("fundos/mundo-do-mago-1280.webp") type("image/webp"), url("fundos/mundo-do-mago-1280.jpg") type("image/jpeg")); }
+}
+
+/* Tablet e celular: as faixas-pôster viram imagem em cima e texto embaixo, para nada cobrir os personagens.
+   Tablet usa o fundo largo; celular (até 600 px) usa o recorte 4:5. --alto é a altura da imagem. */
+@media (max-width: 1000px) {
+  .faixa.poster { --alto: 42.86vw; display: block; min-height: 0; padding: calc(var(--alto) - 60px) 0 48px; background-size: 100% auto; background-position: center top; }
+  .f-gk.poster { background-color: #08090c; }
+  .f-gk.poster::before { background: linear-gradient(to bottom, rgba(8, 9, 12, 0) calc(var(--alto) - 220px), #08090c calc(var(--alto) - 20px)); }
+  .f-ancora.poster { padding-top: calc(var(--alto) - 60px); background-color: #15102a; }
+  .f-ancora.poster::before { background: linear-gradient(to bottom, rgba(21, 16, 42, 0) calc(var(--alto) - 220px), #15102a calc(var(--alto) - 20px)); }
+  .f-mago.poster { background-color: #0d1411; }
+  .f-mago.poster::before { background: linear-gradient(to bottom, rgba(13, 20, 17, 0) calc(var(--alto) - 220px), #0d1411 calc(var(--alto) - 20px)); }
+  .f-gk.poster .faixa-texto, .f-mago.poster .faixa-texto { max-width: none; }
+  .mago-lugares-faixa .mago-lugares { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .faixa.poster, .f-ancora.poster { --alto: 125vw; padding-top: calc(var(--alto) - 90px); }
+  .f-gk.poster { background-image: url("fundos/golden-key-celular.jpg"); background-image: image-set(url("fundos/golden-key-celular.webp") type("image/webp"), url("fundos/golden-key-celular.jpg") type("image/jpeg")); }
+  .f-ancora.poster { background-image: url("fundos/ancora-celular.jpg"); background-image: image-set(url("fundos/ancora-celular.webp") type("image/webp"), url("fundos/ancora-celular.jpg") type("image/jpeg")); }
+  .f-mago.poster { background-image: url("fundos/mundo-do-mago-celular.jpg"); background-image: image-set(url("fundos/mundo-do-mago-celular.webp") type("image/webp"), url("fundos/mundo-do-mago-celular.jpg") type("image/jpeg")); }
+}
+@media (max-width: 860px) {
+  .capa-in { align-items: flex-end; min-height: 88vh; min-height: 88svh; background-position: center top;
+    background-image: url("fundos/tamboken-celular.jpg"); background-image: image-set(url("fundos/tamboken-celular.webp") type("image/webp"), url("fundos/tamboken-celular.jpg") type("image/jpeg")); }
+  .capa-in::before { background: linear-gradient(to top, rgba(16, 10, 8, .97) 0, rgba(16, 10, 8, .8) 34%, rgba(16, 10, 8, 0) 62%); }
+  .capa-in .envolve { padding-bottom: 32px; }
+  .capa-in .botoes { flex-direction: column; }
+  .capa-in .botao { justify-content: center; }
+}
+@media (max-width: 480px) { .mago-lugares-faixa .mago-lugares { grid-template-columns: 1fr; } }
