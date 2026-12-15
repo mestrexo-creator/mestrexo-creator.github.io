@@ -22,10 +22,15 @@
   }
   /* Tablet e celular: as faixas empilham (imagem em cima, texto embaixo). Ali a imagem presa
      cobre a tela inteira, para a "janela" do alto da faixa sempre mostrar a cena enquanto rola. */
-  @media (max-width: 1200px) {
-    .f-gk.poster::after { background-size: cover; background-position: center; }
-  }
   @media (max-width: 1000px) {
     .faixa.poster::after { background-size: cover; background-position: center; }
+  }
+  /* Golden Key no tablet e celular: a cena inteira (cavaleiro e heróis) na largura da tela,
+     no meio da altura; as bordas da imagem somem no escuro do fundo. */
+  @media (max-width: 1200px) {
+    .f-gk.poster::after { background-color: #08090c; background-repeat: no-repeat;
+      background-image: url("fundos/golden-key-cena-alta-1200.jpg");
+      background-image: image-set(url("fundos/golden-key-cena-alta-1200.webp") type("image/webp"), url("fundos/golden-key-cena-alta-1200.jpg") type("image/jpeg"));
+      background-size: 100% auto; background-position: center; }
   }
 }
