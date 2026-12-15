@@ -8,6 +8,10 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 10 | A escada de mentira
+Nos jogos antigos de PS1, muita escada era uma rampa lisa com os degraus só desenhados por cima. O desenho fazia o trabalho, e o TAMBOKEN usa o mesmo truque.
+[foto: imagens/01_rua_12.jpg]
+
 === Nº 9 | A luz é pintada
 No PS1, a luz e a sombra eram pintadas direto no desenho, não calculadas na hora. O TAMBOKEN faz igual, e usa uma folha de textura só para a cidade inteira. Por isso roda leve até em celular simples.
 [foto: ../novidades/fotos/tamboken-texturas-leves.jpg]

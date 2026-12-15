@@ -5,6 +5,10 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 10 | The Fake Staircase
+In old PS1 games, many staircases were just smooth ramps with the steps painted on top. The art did the work, and TAMBOKEN uses the same trick.
+[photo: ../../tamboken/imagens/01_rua_12.jpg]
+
 === No. 9 | Light Is Painted
 On the PS1, light and shadow were painted right into the textures instead of calculated live. TAMBOKEN does the same, with a single texture sheet for the whole town. That's why it runs smoothly even on basic phones.
 [photo: ../../tamboken/../novidades/fotos/tamboken-texturas-leves.jpg]
