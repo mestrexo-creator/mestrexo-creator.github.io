@@ -7,6 +7,23 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 15, 2026 | Âncora: the focus app is in the home stretch
+jogo: ancora
+**Âncora**, our focus and motivation app in Portuguese, is in the home stretch and coming soon to Android.
+
+The idea is simple: you don't need motivation to start, just the next five minutes.
+
+[foto: ../../ancora/imagens/previa.jpg]
+
+What's in the app:
+- **Focus sessions** from 1 to 25 minutes, started with one button;
+- **a coach who talks to you** before and after each session;
+- **music to concentrate**, in three stations: Deep Focus, Calm and Breathing, and Rest;
+- **journeys** with chapters for hard days;
+- **an island** in the background that changes with the time of day.
+
+See the screens and hear the coach's first line on the [Âncora page](../../ancora/).
+
 === 12/12/2026 | Mundo do Mago: the first videos
 jogo: mundo-do-mago
 **Mundo do Mago**, our 3D fantasy adventure for PC, got its first videos today. There are six short clips, and all of them are already on the game's page.

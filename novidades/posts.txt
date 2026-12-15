@@ -28,6 +28,23 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 15/12/2026 | Âncora: o app de foco está na reta final
+jogo: ancora
+O **Âncora**, nosso app de foco e motivação em português, está na reta final e chega em breve no Android.
+
+A ideia é simples: você não precisa de motivação para começar, só dos próximos cinco minutos.
+
+[foto: ../ancora/imagens/previa.jpg]
+
+O que tem no app:
+- **Treino de foco** de 1 a 25 minutos, começando com um botão;
+- **um coach que fala com você** antes e depois do treino;
+- **música para concentrar**, em três estações: Foco Profundo, Calma e Respiração, e Descanso;
+- **jornadas** com capítulos para dias difíceis;
+- **uma ilha** de fundo que muda com a hora do dia.
+
+Veja as telas e ouça a primeira fala do coach na [página do Âncora](../ancora/).
+
 === 12/12/2026 | Mundo do Mago: os primeiros vídeos
 jogo: mundo-do-mago
 O **Mundo do Mago**, nossa aventura de fantasia em 3D para PC, ganhou hoje os primeiros vídeos. São seis clipes curtos, e todos já estão na página do jogo.
