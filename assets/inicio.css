@@ -221,8 +221,8 @@ body.inicio {
 /* Golden Key: o fundo fica à direita do texto, com o Cavaleiro e os três heróis livres. */
 /* Usa o recorte "cena" (Cavaleiro + heróis, sem a parte preta), preso à direita. */
 .f-gk.poster { background-color: #08090c; min-height: 600px;
-  background-image: url("fundos/golden-key-cena-1200.jpg");
-  background-image: image-set(url("fundos/golden-key-cena-1200.webp") type("image/webp"), url("fundos/golden-key-cena-1200.jpg") type("image/jpeg"));
+  background-image: url("fundos/golden-key-cena-1200.jpg?v=2");
+  background-image: image-set(url("fundos/golden-key-cena-1200.webp?v=2") type("image/webp"), url("fundos/golden-key-cena-1200.jpg?v=2") type("image/jpeg"));
   background-size: auto 100%; background-position: right center; }
 .f-gk.poster::before { background: linear-gradient(90deg, #08090c 0, #08090c calc(100% - 900px), rgba(8, 9, 12, .6) calc(100% - 830px), rgba(8, 9, 12, 0) calc(100% - 750px)); }
 .f-gk.poster .faixa-grade { display: block; }
