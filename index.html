@@ -12,20 +12,23 @@
 <meta property="og:url" content="https://mestrexo-creator.github.io/">
 <meta property="og:title" content="Mestre X Jogos — TAMBOKEN, Golden Key e o app Âncora">
 <meta property="og:description" content="Jogos de ação em 3D e um app de foco, feitos no Brasil com Godot e Blender. Seja testador no Android.">
-<meta property="og:image" content="https://mestrexo-creator.github.io/tamboken/imagens/previa.jpg">
+<meta property="og:image" content="https://mestrexo-creator.github.io/assets/fundos/compartilhar-inicio.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="TAMBOKEN: Bento corre com a katana pela rua da Vila Poeira">
+<meta property="og:image:alt" content="TAMBOKEN: o samurai com revólver na rua da Vila Poeira, ao pôr do sol">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mestrexo-creator.github.io/assets/fundos/compartilhar-inicio.jpg">
 <link rel="canonical" href="https://mestrexo-creator.github.io/">
 <link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/">
 <link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/">
 <link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/">
 <meta name="theme-color" content="#0f0f12">
 <link rel="icon" href="tamboken/imagens/cartao.jpg">
+<script>document.documentElement.classList.add("js");</script>
 <link rel="stylesheet" href="assets/estilo.css">
 <link rel="stylesheet" href="assets/inicio.css">
-<link rel="preload" as="image" href="tamboken/video/capa_loop.jpg">
+<link rel="preload" as="image" type="image/webp" href="assets/fundos/tamboken-celular.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="assets/fundos/tamboken-1920.webp" media="(min-width: 861px)" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,7 +42,8 @@
       "sameAs": [
         "https://www.youtube.com/channel/UCubZuuw1K6Xbbtes1tuRmyg",
         "https://www.instagram.com/dercisantoso",
-        "https://www.facebook.com/mestrex.santos"
+        "https://www.facebook.com/mestrex.santos",
+        "https://www.tiktok.com/@derci621"
       ]
     },
     {
@@ -68,7 +72,8 @@
 <header class="topo">
   <div class="envolve">
     <a class="marca" href="./" aria-current="page" data-estudio>Mestre X Jogos</a>
-    <nav class="menu abas" aria-label="Jogos">
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-jogos"><span aria-hidden="true"></span>Menu</button>
+    <nav class="menu abas" id="menu-jogos" aria-label="Jogos">
       <a class="aba aba-tamboken" href="tamboken/">TAMBOKEN</a>
       <a class="aba aba-gk" href="golden-key/">Golden Key</a>
       <a class="aba aba-mago" href="mundo-do-mago/">Mundo do Mago</a>
@@ -80,27 +85,20 @@
 </header>
 
 <main id="conteudo">
-  <!-- TOPO: dois mundos, um estúdio. Cada metade é um jogo.
-       Os vídeos só carregam em tela larga e sem "reduzir movimento"; no celular fica a foto. -->
-  <section class="dm" aria-labelledby="t-estudio">
-    <a class="dm-lado dm-sertao" href="tamboken/" aria-label="TAMBOKEN: seis balas, uma lâmina">
-      <video class="dm-video" muted loop playsinline preload="none" poster="tamboken/video/capa_loop.jpg" data-src="tamboken/video/capa_loop.mp4" aria-hidden="true"></video>
-      <span class="dm-nome"><b>TAMBOKEN</b><small>Seis balas. Uma lâmina.</small></span>
-    </a>
-    <a class="dm-lado dm-cripta" href="golden-key/" aria-label="Golden Key: uma chave partida, três estranhos">
-      <video class="dm-video" muted loop playsinline preload="none" poster="golden-key/video/trailer_capa.jpg" data-src="golden-key/video/capa_loop.mp4" aria-hidden="true"></video>
-      <span class="dm-nome"><b>Golden Key</b><small>Uma chave partida. Três estranhos.</small></span>
-    </a>
-    <span class="dm-costura" aria-hidden="true"></span>
-    <div class="dm-estudio">
-      <h1 id="t-estudio" data-estudio>Mestre X Jogos</h1>
-      <p class="dm-frase">Jogos de ação em 3D para celular, feitos no Brasil com Godot e Blender.</p>
-      <div class="botoes">
-        <a class="botao" href="participe/">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
-          <span><b>Quero testar</b><small>Teste fechado no Android</small></span>
-        </a>
-        <a class="botao secundario" href="novidades/"><span>Ver novidades<small>Diário de produção</small></span></a>
+  <!-- TOPO (15/12/2026): o TAMBOKEN em tela cheia, com o fundo novo. Os "dois mundos" antigos estão em sobras/2026-12-15-antes-fundos-novos/. -->
+  <section class="capa-in" aria-labelledby="t-capa">
+    <div class="envolve">
+      <div class="capa-in-texto">
+        <p class="capa-in-kicker">TAMBOKEN · Teste fechado no Android</p>
+        <h1 id="t-capa">Seis balas. <span>Uma lâmina.</span></h1>
+        <p class="capa-in-frase">Bento é um samurai com revólver no faroeste brasileiro. Rebata balas com a espada e enfrente os chefes da Ferro-Sol na Vila Poeira.</p>
+        <div class="botoes">
+          <a class="botao" href="participe/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
+            <span><b>Quero testar</b><small>Teste fechado no Android</small></span>
+          </a>
+          <a class="botao secundario" href="tamboken/"><span>Conhecer o TAMBOKEN<small>Vídeo, fotos e história</small></span></a>
+        </div>
       </div>
     </div>
   </section>
@@ -126,7 +124,7 @@
       </div>
     </section>
 
-    <section class="faixa f-gk" data-produto="gk" aria-labelledby="t-gk">
+    <section class="faixa f-gk poster" data-produto="gk" aria-labelledby="t-gk">
       <div class="envolve faixa-grade">
         <div class="faixa-texto">
           <p class="estagio">Em produção</p>
@@ -135,16 +133,11 @@
           <p class="faixa-fatos">Escolha Ryzen, O Mestre ou Raya</p>
           <a class="botao" href="golden-key/"><span><b>Conhecer o Golden Key</b><small>Heróis, chefões e trailer</small></span></a>
         </div>
-        <ul class="clipes" aria-label="Fotos do Golden Key">
-          <li class="clipe"><img src="golden-key/imagens/esqueleto.jpg" width="960" height="750" loading="lazy" decoding="async" alt="Ryzen enfrenta um esqueleto de escudo e espada"><span>A Cripta</span></li>
-          <li class="clipe"><img src="golden-key/imagens/zumbi.jpg" width="960" height="614" loading="lazy" decoding="async" alt="Um zumbi agarra o guerreiro Ryzen"><span>Os mortos não dormem</span></li>
-          <li class="clipe"><img src="golden-key/video/trailer_capa.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Cena do trailer do Golden Key"><span>Trailer na página do jogo</span></li>
-        </ul>
       </div>
     </section>
 
 
-    <section class="faixa f-ancora" data-produto="ancora" aria-labelledby="t-ancora">
+    <section class="faixa f-ancora poster" data-produto="ancora" aria-labelledby="t-ancora">
       <div class="envolve faixa-grade faixa-app">
         <div class="faixa-texto">
           <p class="estagio">App em teste</p>
@@ -161,7 +154,8 @@
   </div>
 
   <!-- MUNDO DO MAGO: projeto à parte, para PC. Não faz parte dos dois mundos do topo nem das faixas dos jogos de celular. -->
-  <section class="faixa f-mago" data-produto="mago" aria-labelledby="t-mago">
+  <div class="a-parte" aria-hidden="true"><span>Projeto à parte · Para PC</span></div>
+  <section class="faixa f-mago poster" data-produto="mago" aria-labelledby="t-mago">
     <div class="envolve faixa-grade">
       <div class="faixa-texto">
         <p class="estagio">Projeto à parte · Em criação · Para PC</p>
@@ -169,6 +163,10 @@
         <p>Aventura em 3D de fantasia medieval, feita para a Steam. Um mundo vivo, com animais em família, um vilarejo onde cada um tem seu trabalho e a Árvore dos Vigias.</p>
         <a class="botao secundario" href="mundo-do-mago/"><span>Conhecer o Mundo do Mago<small>O que já está pronto</small></span></a>
       </div>
+    </div>
+  </section>
+  <div class="mago-lugares-faixa">
+    <div class="envolve">
       <ul class="mago-lugares" aria-label="Lugares do jogo">
         <li><b>A Árvore dos Vigias</b>Quase completa por fora</li>
         <li><b>A Câmara das Aranhas</b>Andar dos sapos e andar das aranhas</li>
@@ -176,7 +174,7 @@
         <li><b>Rios, montanhas e cachoeiras</b>E um castelo com chefes</li>
       </ul>
     </div>
-  </section>
+  </div>
 
   <!-- OFICINA: os personagens 3D, cada um sob a sua luz. -->
   <section class="oficina" aria-labelledby="t-oficina">
@@ -241,6 +239,7 @@
       <a href="https://www.youtube.com/channel/UCubZuuw1K6Xbbtes1tuRmyg" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.instagram.com/dercisantoso" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/mestrex.santos" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@derci621" target="_blank" rel="noopener">TikTok</a>
       <a href="mailto:mestrexo@gmail.com">Contato</a>
       <a href="en/" lang="en">English</a>
     </nav>
@@ -304,6 +303,19 @@
       }).join("");
     })
     .catch(function () { /* fica a lista escrita acima */ });
+})();
+</script>
+<script>
+// Menu do celular: o botão "Menu" abre e fecha as abas. Sem JavaScript, as abas ficam sempre à mostra.
+(function () {
+  document.documentElement.classList.add("js");
+  var b = document.querySelector(".menu-botao"), m = document.getElementById("menu-jogos");
+  if (!b || !m) return;
+  b.addEventListener("click", function () {
+    var aberto = b.getAttribute("aria-expanded") === "true";
+    b.setAttribute("aria-expanded", aberto ? "false" : "true"); m.classList.toggle("aberto", !aberto);
+  });
+  m.addEventListener("click", function (e) { if (e.target.tagName === "A") { b.setAttribute("aria-expanded", "false"); m.classList.remove("aberto"); } });
 })();
 </script>
 <script data-goatcounter="https://mestrex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

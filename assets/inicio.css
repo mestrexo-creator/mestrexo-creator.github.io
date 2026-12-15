@@ -170,3 +170,118 @@ body.inicio {
 .mago-lugares b { display: block; color: #e6eadf; font-family: "Cinzel", Georgia, serif; font-size: 1.05rem; margin-bottom: 4px; }
 @media (max-width: 860px) { .f-mago .faixa-grade { grid-template-columns: 1fr; } }
 @media (max-width: 480px) { .mago-lugares { grid-template-columns: 1fr; } }
+
+/* =====================================================================
+   NOVA INICIAL (15/12/2026): fundos por jogo.
+   Topo com o TAMBOKEN em tela cheia; Golden Key, Âncora e Mundo do Mago
+   em faixas-pôster com o fundo de cada um. Os fundos estão em assets/fundos/:
+   -1920 e -1280 para computador (2,33 : 1), -celular para o telefone
+   (TAMBOKEN em pé 9:16; os outros 4:5). WebP com JPG de reserva.
+   O CSS antigo (.dm) fica aqui sem uso; a cópia anterior está em
+   sobras/2026-12-15-antes-fundos-novos/.
+   ===================================================================== */
+
+/* ---------- Menu: botão no celular ---------- */
+.menu-botao { display: none; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 1px solid var(--linha, #3d2416); border-radius: 22px;
+  background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer; }
+.menu-botao span, .menu-botao span::before, .menu-botao span::after { display: block; width: 16px; height: 2px; background: currentColor; border-radius: 2px; position: relative; }
+.menu-botao span::before, .menu-botao span::after { content: ""; position: absolute; left: 0; }
+.menu-botao span::before { top: -5px; }
+.menu-botao span::after { top: 5px; }
+@media (max-width: 860px) {
+  .js .menu-botao { display: inline-flex; }
+  .js .topo .menu { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 4px 0 12px; }
+  .js .topo .menu.aberto { display: flex; }
+  .js .topo .menu a { padding: 12px 4px; min-height: 44px; border-top: 1px solid var(--linha); font-size: 1.05rem; }
+  .js .topo .menu .idioma { border: 1px solid var(--linha); border-radius: 22px; text-align: center; margin-top: 10px; padding: 10px; }
+}
+
+/* ---------- Topo: TAMBOKEN em tela cheia ---------- */
+.capa-in { position: relative; display: flex; align-items: center; min-height: min(86vh, 760px); overflow: hidden; border-bottom: 1px solid var(--linha);
+  background: #1a0f0a 72% center / cover no-repeat;
+  background-image: url("fundos/tamboken-1280.jpg");
+  background-image: image-set(url("fundos/tamboken-1920.webp") type("image/webp"), url("fundos/tamboken-1280.jpg") type("image/jpeg")); }
+.capa-in::before { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(16, 10, 8, .9) 0, rgba(16, 10, 8, .72) 30%, rgba(16, 10, 8, .15) 58%, rgba(16, 10, 8, 0) 70%),
+              linear-gradient(to top, var(--fundo) 0, rgba(16, 14, 18, 0) 22%); }
+.capa-in .envolve { position: relative; z-index: 1; width: 100%; padding-top: 48px; padding-bottom: 56px; }
+.capa-in-texto { max-width: 34rem; }
+.capa-in-kicker { margin: 0 0 12px; font-weight: 700; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; color: var(--poeira); text-shadow: 0 1px 8px #000; }
+.capa-in h1 { margin: 0; font-family: "Rye", Georgia, serif; font-weight: normal; font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.02; color: #fff8ec; text-shadow: 3px 3px 0 #000, 0 0 24px rgba(0, 0, 0, .6); }
+.capa-in h1 span { display: block; color: #f08a2e; }
+.capa-in-frase { margin: 16px 0 0; font-size: clamp(1.05rem, 2vw, 1.25rem); line-height: 1.5; color: #fff; text-shadow: 0 1px 10px #000; }
+
+/* ---------- Faixas-pôster (Golden Key, Âncora, Mundo do Mago) ---------- */
+.faixa.poster { position: relative; display: flex; align-items: center; min-height: 560px; padding: 56px 0; overflow: hidden; background-repeat: no-repeat; }
+.faixa.poster::before { content: ""; position: absolute; inset: 0; pointer-events: none; }
+.faixa.poster .envolve { position: relative; z-index: 1; width: 100%; }
+.faixa.poster .faixa-texto p { text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
+.faixa.poster .faixa-fatos { color: #ddd3c4; }
+
+/* Golden Key: o fundo fica à direita do texto, com o Cavaleiro e os três heróis livres. */
+.f-gk.poster { background-color: #000;
+  background-image: url("fundos/golden-key-1280.jpg");
+  background-image: image-set(url("fundos/golden-key-1920.webp") type("image/webp"), url("fundos/golden-key-1280.jpg") type("image/jpeg"));
+  background-size: auto 100%; background-position: calc(50% - 385px) center; }
+.f-gk.poster::before { background: linear-gradient(90deg, #08090c 0, #08090c calc(50% - 400px), rgba(8, 9, 12, .55) calc(50% - 250px), rgba(8, 9, 12, 0) calc(50% - 130px)); }
+.f-gk.poster .faixa-grade { display: block; }
+.f-gk.poster .faixa-texto { max-width: 370px; }
+
+/* Âncora: texto em cima, à esquerda (a pedra da âncora fica embaixo); as telas reais à direita. */
+.f-ancora.poster { align-items: flex-start; min-height: 620px; padding: 52px 0; background-color: #1c1430; background-size: auto 112%; background-position: 30% top;
+  background-image: url("fundos/ancora-1280.jpg");
+  background-image: image-set(url("fundos/ancora-1920.webp") type("image/webp"), url("fundos/ancora-1280.jpg") type("image/jpeg")); }
+.f-ancora.poster::before { background: linear-gradient(90deg, rgba(18, 12, 30, .72) 0, rgba(18, 12, 30, .45) 42%, rgba(18, 12, 30, 0) 66%), linear-gradient(to bottom, rgba(18, 12, 30, .35), rgba(18, 12, 30, 0) 45%); }
+.f-ancora.poster .faixa-grade { align-items: start; }
+.f-ancora.poster .estagio { color: #ffd2a1; }
+.inicio .f-ancora.poster .botao.secundario { color: #fff; border-color: #fff; background: rgba(18, 12, 30, .45); box-shadow: 4px 4px 0 #3a2550; }
+
+/* Mundo do Mago: à parte, com uma divisa antes. Texto à esquerda, o vilarejo e o mago à direita. */
+.a-parte { padding: 18px 20px; text-align: center; background: #0b0a0d; border-bottom: 1px solid var(--linha); }
+.a-parte span { display: inline-flex; align-items: center; gap: 14px; font-size: .82rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #b9b3c2; }
+.a-parte span::before, .a-parte span::after { content: ""; width: 60px; height: 1px; background: #4a4552; }
+.f-mago.poster { background-color: #0d1411; background-size: cover; background-position: right center; border-bottom: 0;
+  background-image: url("fundos/mundo-do-mago-1280.jpg");
+  background-image: image-set(url("fundos/mundo-do-mago-1920.webp") type("image/webp"), url("fundos/mundo-do-mago-1280.jpg") type("image/jpeg")); }
+.f-mago.poster::before { background: linear-gradient(90deg, rgba(9, 16, 12, .92) 0, rgba(9, 16, 12, .8) 32%, rgba(9, 16, 12, .2) 56%, rgba(9, 16, 12, 0) 68%); }
+.f-mago.poster .faixa-grade { display: block; }
+.f-mago.poster .faixa-texto { max-width: 470px; }
+.mago-lugares-faixa { padding: 26px 0 56px; background: #0d1411; border-bottom: 1px solid var(--linha); }
+.mago-lugares-faixa .mago-lugares { grid-template-columns: repeat(4, 1fr); }
+
+/* Tela grande: o fundo de 1280 basta até 1400 px de largura. */
+@media (max-width: 1400px) {
+  .capa-in { background-image: url("fundos/tamboken-1280.jpg"); background-image: image-set(url("fundos/tamboken-1280.webp") type("image/webp"), url("fundos/tamboken-1280.jpg") type("image/jpeg")); }
+  .f-gk.poster { background-image: url("fundos/golden-key-1280.jpg"); background-image: image-set(url("fundos/golden-key-1280.webp") type("image/webp"), url("fundos/golden-key-1280.jpg") type("image/jpeg")); }
+  .f-ancora.poster { background-image: url("fundos/ancora-1280.jpg"); background-image: image-set(url("fundos/ancora-1280.webp") type("image/webp"), url("fundos/ancora-1280.jpg") type("image/jpeg")); }
+  .f-mago.poster { background-image: url("fundos/mundo-do-mago-1280.jpg"); background-image: image-set(url("fundos/mundo-do-mago-1280.webp") type("image/webp"), url("fundos/mundo-do-mago-1280.jpg") type("image/jpeg")); }
+}
+
+/* Tablet e celular: as faixas-pôster viram imagem em cima e texto embaixo, para nada cobrir os personagens.
+   Tablet usa o fundo largo; celular (até 600 px) usa o recorte 4:5. --alto é a altura da imagem. */
+@media (max-width: 1000px) {
+  .faixa.poster { --alto: 42.86vw; display: block; min-height: 0; padding: calc(var(--alto) - 60px) 0 48px; background-size: 100% auto; background-position: center top; }
+  .f-gk.poster { background-color: #08090c; }
+  .f-gk.poster::before { background: linear-gradient(to bottom, rgba(8, 9, 12, 0) calc(var(--alto) - 220px), #08090c calc(var(--alto) - 20px)); }
+  .f-ancora.poster { padding-top: calc(var(--alto) - 60px); background-color: #15102a; }
+  .f-ancora.poster::before { background: linear-gradient(to bottom, rgba(21, 16, 42, 0) calc(var(--alto) - 220px), #15102a calc(var(--alto) - 20px)); }
+  .f-mago.poster { background-color: #0d1411; }
+  .f-mago.poster::before { background: linear-gradient(to bottom, rgba(13, 20, 17, 0) calc(var(--alto) - 220px), #0d1411 calc(var(--alto) - 20px)); }
+  .f-gk.poster .faixa-texto, .f-mago.poster .faixa-texto { max-width: none; }
+  .mago-lugares-faixa .mago-lugares { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .faixa.poster, .f-ancora.poster { --alto: 125vw; padding-top: calc(var(--alto) - 90px); }
+  .f-gk.poster { background-image: url("fundos/golden-key-celular.jpg"); background-image: image-set(url("fundos/golden-key-celular.webp") type("image/webp"), url("fundos/golden-key-celular.jpg") type("image/jpeg")); }
+  .f-ancora.poster { background-image: url("fundos/ancora-celular.jpg"); background-image: image-set(url("fundos/ancora-celular.webp") type("image/webp"), url("fundos/ancora-celular.jpg") type("image/jpeg")); }
+  .f-mago.poster { background-image: url("fundos/mundo-do-mago-celular.jpg"); background-image: image-set(url("fundos/mundo-do-mago-celular.webp") type("image/webp"), url("fundos/mundo-do-mago-celular.jpg") type("image/jpeg")); }
+}
+@media (max-width: 860px) {
+  .capa-in { align-items: flex-end; min-height: 88vh; min-height: 88svh; background-position: center top;
+    background-image: url("fundos/tamboken-celular.jpg"); background-image: image-set(url("fundos/tamboken-celular.webp") type("image/webp"), url("fundos/tamboken-celular.jpg") type("image/jpeg")); }
+  .capa-in::before { background: linear-gradient(to top, rgba(16, 10, 8, .97) 0, rgba(16, 10, 8, .8) 34%, rgba(16, 10, 8, 0) 62%); }
+  .capa-in .envolve { padding-bottom: 32px; }
+  .capa-in .botoes { flex-direction: column; }
+  .capa-in .botao { justify-content: center; }
+}
+@media (max-width: 480px) { .mago-lugares-faixa .mago-lugares { grid-template-columns: 1fr; } }
