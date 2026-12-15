@@ -12,7 +12,7 @@
   var video = caixa.querySelector("video");
   var fechar = caixa.querySelector(".gk-fechar");
 
-  /* YouTube na janela (09/12/2026); o mp4 do site fica de reserva ("Ver sem YouTube") */
+  /* Trailer novo (15/12/2026) toca do próprio site. Para voltar ao YouTube: pôr data-youtube="ID" no botão. */
   var yt = botao.getAttribute("data-youtube");
   var moldura = caixa.querySelector(".gk-yt");
   var reserva = caixa.querySelector(".gk-reserva");
@@ -38,6 +38,8 @@
   }
   function aoFechar() { video.pause(); if (moldura) moldura.innerHTML = ""; if (fundo && !calmo && !economia) fundo.play().catch(function () {}); botao.focus(); }
   botao.addEventListener("click", abrir);
+  /* Link direto (15/12/2026): golden-key/#trailer já abre a janela do trailer */
+  if (location.hash === "#trailer") abrir();
   fechar.addEventListener("click", function () { if (caixa.close) caixa.close(); else { caixa.removeAttribute("open"); aoFechar(); } });
   caixa.addEventListener("close", aoFechar);
   caixa.addEventListener("click", function (e) { if (e.target === caixa && caixa.close) caixa.close(); });

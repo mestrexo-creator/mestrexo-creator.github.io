@@ -88,6 +88,8 @@ body.inicio {
 .f-ancora h2 { color: #fff; font-family: system-ui, "Segoe UI", Roboto, sans-serif; font-weight: 700; letter-spacing: 0; }
 .f-ancora .estagio { color: var(--mar); }
 .inicio .f-ancora .botao.secundario { color: var(--mar); border-color: var(--mar); box-shadow: 4px 4px 0 #233646; }
+.inicio .f-gk .botao.secundario, .inicio .f-gk .botao.secundario:hover { color: var(--osso); background: rgba(10, 12, 16, .6); border-color: var(--osso); box-shadow: 4px 4px 0 #3c4a57; }
+.inicio .f-gk .botao.secundario small { color: inherit; opacity: .85; }
 .faixa-app { grid-template-columns: 7fr 5fr; }
 .ancora-telas { display: flex; gap: 16px; justify-content: center; }
 .ancora-telas img { width: 150px; border-radius: 18px; border: 1px solid #2b3d4d; box-shadow: 0 16px 36px rgba(0, 0, 0, .5); }
