@@ -325,3 +325,22 @@ h1.titulo-pagina { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--ouro); ma
 .narrados { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; }
 .narrados figure { margin: 0; width: min(320px, 100%); }
 .narrados .telefone { width: 100%; }
+
+/* ============ 16/12: no computador, trailer menor numa moldura e fundo parado atrás (celular continua igual) ============ */
+@media (min-width: 1000px) {
+  .capa.capa-moldura {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 820px); align-items: center; gap: 40px;
+    padding: 56px max(32px, calc((100vw - 1500px) / 2)) 64px;
+    background:
+      linear-gradient(rgba(26, 15, 10, .72), rgba(26, 15, 10, .78)),
+      image-set(url("fundos/tamboken-1920.webp") type("image/webp"), url("fundos/tamboken-1280.jpg") type("image/jpeg")) center / cover fixed;
+  }
+  .capa.capa-moldura::after { display: none; }
+  .capa-moldura .capa-video {
+    grid-column: 2; grid-row: 1; max-height: none; border-radius: 6px;
+    border: 6px solid var(--madeira); outline: 2px solid var(--ouro); outline-offset: 3px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .7);
+  }
+  .capa-moldura .capa-texto { position: static; grid-column: 1; grid-row: 1; padding: 0; }
+  .capa-moldura .capa-texto .envolve { padding: 0; max-width: none; }
+}
