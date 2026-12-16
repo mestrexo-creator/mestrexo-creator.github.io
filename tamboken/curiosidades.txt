@@ -8,6 +8,10 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 12 | Som com "grão" de PlayStation
+Os efeitos de som tocam em qualidade mais baixa de propósito, com o agudo e o grave cortados. É isso que dá aquele "grão" dos jogos de PlayStation antigo.
+[video: video/tamboken_clipe.mp4]
+
 === Nº 11 | Lanternas de papel no faroeste
 A rua principal da Vila Poeira tem lanternas de papel penduradas, misturando o faroeste com o Japão, igual ao herói.
 [foto: imagens/07_rua_26.jpg]

@@ -5,6 +5,10 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 12 | Sound with a PlayStation "Grain"
+Sound effects play at a lower quality on purpose, with highs and lows trimmed. That's what gives them the grainy feel of old PlayStation games.
+[video: ../../tamboken/video/tamboken_clipe.mp4]
+
 === No. 11 | Paper Lanterns in the Wild West
 Vila Poeira's main street is lined with paper lanterns, mixing the Wild West with Japan, just like the hero.
 [photo: ../../tamboken/imagens/07_rua_26.jpg]
