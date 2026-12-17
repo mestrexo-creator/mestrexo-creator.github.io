@@ -8,6 +8,9 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 14 | O chapéu foi refeito
+O chapéu do Bento foi refeito: a primeira versão tinha a aba larga demais. Agora a aba é média, como a dos pistoleiros clássicos do cinema.
+
 === Nº 13 | A música muda na briga
 Quando a luta começa, a música ganha bateria, baixo e trompete na hora. E cada chefão tem um tema só dele.
 [video: video/r_combo.mp4]

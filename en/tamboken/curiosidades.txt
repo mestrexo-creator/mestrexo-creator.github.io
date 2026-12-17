@@ -5,6 +5,9 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 14 | The Hat Was Redone
+Bento's hat was redone: the first version's brim was too wide. Now it's medium-sized, like the classic movie gunslingers.
+
 === No. 13 | The Music Changes in a Fight
 When a fight starts, the music instantly adds drums, bass and trumpet. And every boss has a theme of its own.
 [video: ../../tamboken/video/r_combo.mp4]
