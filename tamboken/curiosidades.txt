@@ -8,6 +8,10 @@
 
 # ---------- COMECE AQUI (mais nova logo abaixo) ----------
 
+=== Nº 13 | A música muda na briga
+Quando a luta começa, a música ganha bateria, baixo e trompete na hora. E cada chefão tem um tema só dele.
+[video: video/r_combo.mp4]
+
 === Nº 12 | Som com "grão" de PlayStation
 Os efeitos de som tocam em qualidade mais baixa de propósito, com o agudo e o grave cortados. É isso que dá aquele "grão" dos jogos de PlayStation antigo.
 [video: video/tamboken_clipe.mp4]

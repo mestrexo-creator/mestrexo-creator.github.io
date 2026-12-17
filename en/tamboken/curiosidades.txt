@@ -5,6 +5,10 @@
 
 # ---------- START HERE (newest right below) ----------
 
+=== No. 13 | The Music Changes in a Fight
+When a fight starts, the music instantly adds drums, bass and trumpet. And every boss has a theme of its own.
+[video: ../../tamboken/video/r_combo.mp4]
+
 === No. 12 | Sound with a PlayStation "Grain"
 Sound effects play at a lower quality on purpose, with highs and lows trimmed. That's what gives them the grainy feel of old PlayStation games.
 [video: ../../tamboken/video/tamboken_clipe.mp4]
