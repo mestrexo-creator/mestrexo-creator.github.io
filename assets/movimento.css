@@ -1,0 +1,119 @@
+/* =====================================================================
+   MOVIMENTO E CARREGAMENTO (17/12/2026, Issue #2)
+   Segue a skill design-motion-principles (github.com/kylezantos/design-motion-principles, MIT).
+   Lentes deste site: Jakub (polimento sutil) principal, Jhey (brincadeira) secundário,
+   Emil (rapidez) no menu e no formulário.
+   Regras: só transform, opacity, filter e background-position; entrada com ease-out,
+   saída mais curta e mais sutil; esqueleto e progresso em linear; nada de scale(0);
+   tudo some para quem pede menos movimento (fim deste arquivo).
+   ===================================================================== */
+:root {
+  --mv-entra: cubic-bezier(0.22, 1, 0.36, 1);   /* ease-out-quint: entradas */
+  --mv-sai: cubic-bezier(0.55, 0, 1, 0.45);     /* ease-in: saídas */
+  --mv-troca: cubic-bezier(0.65, 0, 0.35, 1);   /* ease-in-out: troca de estado */
+  --esq-tom: color-mix(in oklab, var(--tinta-2, #2a1810) 82%, var(--texto-suave, #cdb48c));
+  --esq-brilho: color-mix(in oklab, var(--texto-suave, #cdb48c) 22%, transparent);
+}
+
+/* Texto só para leitor de tela */
+.mv-so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Esqueleto (skeleton) ---------- */
+.esq { display: grid; gap: 18px; }
+.esq-cartao { background: var(--tinta-2, #2a1810); border: 2px solid var(--madeira, #3d2416); border-left-width: 6px; border-radius: var(--raio, 4px); padding: 22px 26px; }
+.esq-linha, .esq-midia { display: block; border-radius: 4px; background-color: var(--esq-tom); }
+.esq-linha { height: .85em; margin: 0 0 .8em; }
+.esq-linha.titulo { height: 1.35em; width: 62%; margin-bottom: .6em; }
+.esq-linha.data { width: 28%; height: .7em; margin-bottom: 1.2em; }
+.esq-linha.curta { width: 46%; margin-bottom: 0; }
+.esq-midia { aspect-ratio: 16 / 9; margin: 4px 0 14px; }
+.curiosidades .esq, .esq.grade { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+/* Formulário de testadores: caixa branca, esqueleto claro */
+[data-formulario] { position: relative; }
+.esq-form { position: absolute; inset: 0 0 auto; padding: 28px 26px; display: grid; gap: 14px; pointer-events: none;
+  --esq-tom: #e8e2dc; --esq-brilho: rgba(255, 255, 255, .75); }
+.esq-form .esq-linha { margin: 0; }
+.esq-form .campo { height: 44px; border-radius: 6px; }
+.mv-form-espera iframe { opacity: 0; }
+
+/* Imagens e vídeos esperando: a própria caixa vira esqueleto (o tamanho já está reservado) */
+img.mv-espera, video.mv-espera { background-color: var(--esq-tom); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .esq-linha, .esq-midia, img.mv-espera, video.mv-espera {
+    background-image: linear-gradient(110deg, transparent 35%, var(--esq-brilho) 50%, transparent 65%);
+    background-size: 220% 100%; background-repeat: no-repeat;
+    animation: mv-brilho 1.8s linear infinite;
+  }
+}
+@keyframes mv-brilho { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+
+/* ---------- Chegada do conteúdo (troca esqueleto -> conteúdo, sem pulo seco) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  img.mv-chegou, video.mv-chegou { animation: mv-aparece 420ms var(--mv-entra) backwards; }
+  .mv-posts-chegou > * { animation: mv-sobe 380ms var(--mv-entra) backwards; }
+  .mv-form-pronto iframe { animation: mv-aparece 320ms var(--mv-entra) backwards; }
+  .esq-form.mv-saindo { animation: mv-some 160ms var(--mv-sai) forwards; }
+}
+@keyframes mv-aparece { from { opacity: 0; filter: blur(4px); } }
+@keyframes mv-sobe { from { opacity: 0; transform: translateY(8px); filter: blur(3px); } }
+@keyframes mv-some { to { opacity: 0; } }
+
+/* ---------- Lupa das fotos: entrada, troca e saída ---------- */
+.lupa img.mv-espera { min-width: min(60vw, 900px); aspect-ratio: 16 / 9; }
+@media (prefers-reduced-motion: no-preference) {
+  .lupa { animation: mv-aparece-fundo 220ms var(--mv-entra) backwards; }
+  .lupa > img { animation: mv-lupa-entra 320ms var(--mv-entra) backwards; }
+  .lupa.mv-fechando { animation: mv-some 160ms var(--mv-sai) forwards; }
+  .lupa.mv-fechando > img { animation: mv-lupa-sai 160ms var(--mv-sai) forwards; }
+  .lupa > img.mv-troca-prox { animation: mv-desliza-prox 220ms var(--mv-entra) backwards; }
+  .lupa > img.mv-troca-ant { animation: mv-desliza-ant 220ms var(--mv-entra) backwards; }
+}
+@keyframes mv-aparece-fundo { from { opacity: 0; } }
+@keyframes mv-lupa-entra { from { opacity: 0; transform: scale(.96); filter: blur(4px); } }
+@keyframes mv-lupa-sai { to { opacity: 0; transform: scale(.98); } }
+@keyframes mv-desliza-prox { from { opacity: 0; transform: translateX(14px); } }
+@keyframes mv-desliza-ant { from { opacity: 0; transform: translateX(-14px); } }
+
+/* ---------- Menu do celular: abre descendo, fecha subindo (mais rápido) ---------- */
+@media (prefers-reduced-motion: no-preference) and (max-width: 860px) {
+  .js .topo .menu.aberto { animation: mv-menu-abre 220ms var(--mv-entra) backwards; transform-origin: top; }
+  .js .topo .menu.aberto.mv-fechando { animation: mv-menu-fecha 150ms var(--mv-sai) forwards; }
+}
+@keyframes mv-menu-abre { from { opacity: 0; transform: translateY(-8px); } }
+@keyframes mv-menu-fecha { to { opacity: 0; transform: translateY(-6px); } }
+
+/* ---------- Botões: resposta ao toque ---------- */
+.botao, .menu-botao, .galeria button, .zap, .jogo-cartao {
+  transition: transform 180ms var(--mv-entra), box-shadow 180ms var(--mv-entra), border-color 180ms var(--mv-entra), background-color 180ms var(--mv-entra), color 180ms var(--mv-entra);
+}
+.botao:active { transform: translate(0, 0) scale(.97); box-shadow: 2px 2px 0 var(--lanterna, #b8322a); transition-duration: 80ms; }
+.botao.secundario:active { box-shadow: 2px 2px 0 var(--madeira, #3d2416); }
+.menu-botao:active, .galeria button:active { transform: scale(.97); transition-duration: 80ms; }
+
+/* ---------- Barra de progresso ao trocar de página ---------- */
+.mv-progresso { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 100; pointer-events: none; overflow: hidden;
+  background: color-mix(in oklab, var(--ouro, #f2c46b) 18%, transparent); opacity: 0; transition: opacity 160ms linear; }
+.mv-progresso::before { content: ""; position: absolute; inset: 0; width: 40%; background: var(--ouro, #f2c46b); transform: translateX(-100%); }
+.mv-progresso.ativo { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .mv-progresso.ativo::before { animation: mv-progresso 1.1s linear infinite; }
+}
+@media (prefers-reduced-motion: reduce) { .mv-progresso::before { transform: none; width: 100%; opacity: .6; } }
+@keyframes mv-progresso { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+
+/* ---------- Troca suave entre páginas (View Transitions; navegadores sem suporte só abrem a página) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .topo { view-transition-name: topo; }
+  ::view-transition-old(root) { animation: 150ms var(--mv-sai) both mv-pagina-sai; }
+  ::view-transition-new(root) { animation: 300ms var(--mv-entra) both mv-pagina-entra; }
+  ::view-transition-group(topo) { animation-duration: 200ms; animation-timing-function: var(--mv-troca); }
+}
+@keyframes mv-pagina-sai { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes mv-pagina-entra { from { opacity: 0; transform: translateY(8px); } }
+
+/* ---------- Quem pede menos movimento: nada se mexe ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

@@ -70,7 +70,27 @@
       el.innerHTML = '<iframe loading="lazy" title="' + (ingles ? "Tester sign-up form" : "Formulário de testadores") +
         '"></iframe><p class="form-espera" style="padding:10px"><a target="_blank" rel="noopener">' +
         (ingles ? "Form not showing? Open it in a new tab" : "A caixa não apareceu? Abra em outra aba") + "</a></p>";
-      el.querySelector("iframe").src = form;
+      var quadro = el.querySelector("iframe");
+      // Esqueleto claro por cima enquanto o formulário do Google carrega (Issue #2).
+      var esq = document.createElement("div");
+      esq.className = "esq-form";
+      esq.setAttribute("aria-hidden", "true");
+      esq.innerHTML = '<span class="esq-linha titulo"></span><span class="esq-linha"></span><span class="esq-linha curta"></span>' +
+        '<span class="esq-linha data"></span><span class="esq-linha campo"></span>' +
+        '<span class="esq-linha data"></span><span class="esq-linha campo"></span>' +
+        '<span class="esq-linha data"></span><span class="esq-linha campo"></span>';
+      el.insertBefore(esq, el.firstChild);
+      el.classList.add("mv-form-espera");
+      var pronto = false;
+      function formPronto() {
+        if (pronto) return; pronto = true;
+        el.classList.remove("mv-form-espera");
+        el.classList.add("mv-form-pronto");
+        if (window.MV) MV.depoisDaSaida(esq, "mv-saindo", function () { esq.remove(); }); else esq.remove();
+      }
+      quadro.addEventListener("load", formPronto);
+      setTimeout(formPronto, 10000); // se o Google demorar demais, mostra assim mesmo
+      quadro.src = form;
       el.querySelector("a").href = form.replace(/[?&]embedded=true/, "");
     });
   }
@@ -130,21 +150,33 @@
           '<p class="lupa-conta" aria-live="polite"></p>';
         var grande = document.createElement("img");
         caixa.appendChild(grande);
-        function mostra(i) {
+        // lado: 1 = próxima, -1 = anterior, 0 = sem animação (primeira foto ou teclado).
+        function mostra(i, lado) {
           atual = (i + botoes.length) % botoes.length;
           var img = botoes[atual].querySelector("img");
+          grande.classList.remove("mv-troca-prox", "mv-troca-ant", "mv-espera");
           grande.src = img.getAttribute("data-grande") || img.currentSrc || img.src; grande.alt = img.alt;
+          if (!grande.complete) grande.classList.add("mv-espera"); // esqueleto até a foto grande chegar
+          if (lado) { void grande.offsetWidth; grande.classList.add(lado > 0 ? "mv-troca-prox" : "mv-troca-ant"); }
           caixa.querySelector(".lupa-conta").textContent = botoes.length > 1 ? (atual + 1) + " / " + botoes.length : "";
         }
-        function fechar() { caixa.remove(); document.removeEventListener("keydown", tecla); botoes[atual].focus(); }
-        function tecla(e) {
-          if (e.key === "Escape") fechar();
-          else if (e.key === "ArrowRight") mostra(atual + 1);
-          else if (e.key === "ArrowLeft") mostra(atual - 1);
+        var fechada = false;
+        function fechar(semAnimacao) {
+          if (fechada) return; fechada = true;
+          document.removeEventListener("keydown", tecla);
+          botoes[atual].focus();
+          if (semAnimacao || !window.MV) caixa.remove();
+          else MV.depoisDaSaida(caixa, "mv-fechando", function () { caixa.remove(); });
         }
+        function tecla(e) {
+          if (e.key === "Escape") fechar(true);
+          else if (e.key === "ArrowRight") mostra(atual + 1, 0);
+          else if (e.key === "ArrowLeft") mostra(atual - 1, 0);
+        }
+        grande.addEventListener("load", function () { grande.classList.remove("mv-espera"); });
         caixa.addEventListener("click", function (e) {
-          if (e.target.classList.contains("prox")) mostra(atual + 1);
-          else if (e.target.classList.contains("ant")) mostra(atual - 1);
+          if (e.target.classList.contains("prox")) mostra(atual + 1, 1);
+          else if (e.target.classList.contains("ant")) mostra(atual - 1, -1);
           else if (e.target !== grande) fechar();
         });
         var x0 = null;
@@ -152,11 +184,11 @@
         caixa.addEventListener("touchend", function (e) {
           if (x0 === null) return;
           var dx = e.changedTouches[0].clientX - x0; x0 = null;
-          if (Math.abs(dx) > 40) mostra(atual + (dx < 0 ? 1 : -1));
+          if (Math.abs(dx) > 40) mostra(atual + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
         });
         document.addEventListener("keydown", tecla);
         document.body.appendChild(caixa);
-        mostra(n);
+        mostra(n, 0);
         caixa.querySelector(".lupa-fechar").focus();
       });
     });
@@ -233,11 +265,22 @@
     var limite = parseInt(caixa.getAttribute("data-limite") || "0", 10);
     var nomes = { tamboken: "TAMBOKEN", "golden-key": "Golden Key", "mundo-do-mago": "Mundo do Mago", ancora: "Âncora" };
     var base = new URL(arquivo, location.href).href;
+    // Esqueleto no lugar dos posts enquanto o arquivo chega (Issue #2).
+    if (window.MV) {
+      caixa.setAttribute("aria-busy", "true");
+      caixa.innerHTML = MV.esqueleto(Math.min(limite || 3, 3), /curiosidades/.test(caixa.className)) +
+        '<p class="mv-so-leitor" role="status">' + (INGLES ? "Loading…" : "Carregando…") + "</p>";
+    }
+    function pronto() {
+      caixa.removeAttribute("aria-busy");
+      if (window.MV && !MV.calmo) caixa.classList.add("mv-posts-chegou");
+    }
     fetch(arquivo, { cache: "no-cache" })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (texto) {
         var posts = lerPosts(texto).filter(function (p) { return !filtro || !p.jogo || p.jogo === filtro; });
         if (limite) posts = posts.slice(0, limite);
+        pronto();
         if (!posts.length) { caixa.innerHTML = '<p class="aviso">' + esc(caixa.getAttribute("data-vazio") || "Ainda não há novidades.") + "</p>"; return; }
         var paginaNovidades = new URL(".", base).pathname;
         caixa.innerHTML = posts.map(function (p) {
@@ -256,6 +299,7 @@
         }
       })
       .catch(function () {
+        pronto();
         caixa.innerHTML = '<p class="aviso">' + esc(caixa.getAttribute("data-erro") || "Não foi possível carregar as novidades agora.") + "</p>";
       });
   });
