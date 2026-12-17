@@ -7,6 +7,22 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 16, 2026 | TAMBOKEN 0.60: the game picks its quality, and the store is open
+jogo: tamboken
+TAMBOKEN version **0.60** is now in the **closed test on the Play Store** (Android). It will reach everyone as soon as Google approves it, which usually takes a few days.
+
+**The game picks its own quality.** The first time you open it, TAMBOKEN checks whether your phone is lighter or stronger and picks the right quality. In **light mode** the image is a bit simpler, with no shadows and 30 frames per second, so it runs smoothly on simpler phones. You can change it anytime in **Settings → Graphics**.
+
+**The store is open.** The game now has the official Google Play store:
+- the **Full Game**;
+- the **Gunslinger Pack**;
+- **bags of bolts**;
+- and a **Restore purchases** button, to get back what you bought if you change phones.
+
+We already tested a real purchase in the closed test, and the bolts arrived just right. The **first 30 missions stay free**.
+
+**Everything from the light versions (0.57 to 0.59) is still there:** the game is lighter and faster, also installs on older 32-bit phones, and uses much less memory, with the same looks as always.
+
 === Dec 15, 2026 | Âncora: the focus app is in the home stretch
 jogo: ancora
 **Âncora**, our focus and motivation app in Portuguese, is in the home stretch and coming soon to Android.

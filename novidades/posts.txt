@@ -28,6 +28,22 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 16/12/2026 | TAMBOKEN 0.60: o jogo escolhe a qualidade e a loja abriu
+jogo: tamboken
+A versão **0.60** do TAMBOKEN já está no **teste fechado da Play Store** (Android). Para todo mundo, ela sai assim que o Google aprovar, o que costuma levar alguns dias.
+
+**O jogo escolhe a qualidade sozinho.** Na primeira vez que você abre, o TAMBOKEN descobre se o celular é mais fraco ou mais forte e escolhe a qualidade certa. No **modo leve**, a imagem fica um pouco mais simples, sem sombras e a 30 quadros por segundo, para rodar liso em aparelhos mais simples. Dá para trocar quando quiser em **Configurações → Imagem**.
+
+**A loja abriu.** Agora o jogo tem a loja oficial do Google Play:
+- o **Jogo Completo**;
+- o **Pacote do Pistoleiro**;
+- **sacos de parafusos**;
+- e o botão **Restaurar compras**, para recuperar o que você já comprou se trocar de celular.
+
+Já testamos uma compra de verdade no teste fechado, e os parafusos chegaram certinho. As **30 primeiras missões continuam grátis**.
+
+**Tudo o que veio nas versões leves (0.57 a 0.59) continua:** o jogo está mais leve e mais rápido, instala também em celulares mais antigos (32 bits) e usa bem menos memória, com a mesma cara de sempre.
+
 === 15/12/2026 | Âncora: o app de foco está na reta final
 jogo: ancora
 O **Âncora**, nosso app de foco e motivação em português, está na reta final e chega em breve no Android.
