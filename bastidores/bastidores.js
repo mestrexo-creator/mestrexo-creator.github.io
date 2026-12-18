@@ -58,3 +58,12 @@
   peloEndereco();
   window.addEventListener("hashchange", peloEndereco);
 })();
+
+/* No celular, o menu do topo rola de lado: mostra a aba "Bastidores" já à vista. */
+(function () {
+  var atual = document.querySelector('.topo .abas [aria-current="page"]');
+  if (!atual) return;
+  var faixa = atual.parentElement;
+  if (faixa.scrollWidth <= faixa.clientWidth) return;
+  faixa.scrollLeft = atual.offsetLeft + atual.offsetWidth - faixa.clientWidth + 16;
+})();
