@@ -43,7 +43,7 @@ body.bastidores main { background: linear-gradient(rgba(18, 16, 20, .86), rgba(1
 .bs-painel:focus-visible { outline: 2px dashed var(--cor); outline-offset: 10px; }
 
 /* ---------- Palco: a cena no meio, com a ficha por cima ---------- */
-.bs-palco { position: relative; margin-bottom: 140px; }
+.bs-palco { position: relative; margin-bottom: 164px; }
 .bs-quadro { margin: 0; padding: 10px; }
 .bs-quadro img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; border: 1px solid #000; }
 #b-golden-key .bs-quadro img { object-position: 50% 38%; }
@@ -111,4 +111,19 @@ body.bastidores main { background: linear-gradient(rgba(18, 16, 20, .86), rgba(1
 }
 @media (prefers-reduced-motion: reduce) {
   .bs-aba { transition: none; }
+}
+
+/* Você sabia? do TAMBOKEN: as curiosidades viram bilhetes de papel, só o texto
+   (as fotos e vídeos continuam na página do TAMBOKEN). */
+.bs-curiosidades.curiosidades { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; align-items: start; }
+.bs-curiosidades .post { background: #ecdcb6 url("../assets/estudio/grao.svg"); color: #2a170c; border: 0; border-radius: 2px;
+  box-shadow: 0 1px 0 #c9b384, 0 14px 26px rgba(0, 0, 0, .5); transform: rotate(-.8deg); }
+.bs-curiosidades .post:nth-child(2) { transform: rotate(.7deg); }
+.bs-curiosidades .post h3 { color: #8a3a12; }
+.bs-curiosidades .post .data { color: #7a5a38; }
+.bs-curiosidades .post a { color: #8a3a12; }
+.bs-curiosidades .post img, .bs-curiosidades .post video { display: none; }
+@media (max-width: 960px) {
+  .bs-curiosidades.curiosidades { grid-template-columns: 1fr; }
+  .bs-curiosidades .post, .bs-curiosidades .post:nth-child(2) { transform: none; }
 }
