@@ -149,6 +149,9 @@
 .in-bastidores .botoes { margin-top: 38px; }
 .rascunho { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 3px; font: 700 .68rem/1.6 "Bitter", Georgia, serif; letter-spacing: .03em;
   color: #1a0f0a; background: #f2c46b; vertical-align: middle; }
+/* Etiqueta de rascunho: um adesivo no canto da peça, para não apertar o título. */
+.peca .rascunho { position: absolute; top: -11px; right: 14px; margin: 0; z-index: 2; box-shadow: 0 2px 4px rgba(0, 0, 0, .4); }
+
 @media (max-width: 960px) {
   .pecas { grid-template-columns: 1fr; gap: 34px; max-width: 560px; }
   .peca-papel, .peca-tabua { transform: none; }

@@ -40,7 +40,7 @@ body.bastidores main { background: linear-gradient(rgba(18, 16, 20, .86), rgba(1
 .bs-painel + .bs-painel { margin-top: 110px; }
 .bs-com-abas .bs-painel + .bs-painel { margin-top: 0; }
 .bs-painel { scroll-margin-top: 90px; }
-.bs-painel:focus-visible { outline: 2px dashed var(--cor); outline-offset: 10px; }
+.bs-painel:focus { outline: none; }
 
 /* ---------- Palco: a cena no meio, com a ficha por cima ---------- */
 .bs-palco { position: relative; margin-bottom: 164px; }

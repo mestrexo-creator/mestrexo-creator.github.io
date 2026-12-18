@@ -16,7 +16,6 @@
     a.setAttribute("aria-controls", paineis[i].id);
     paineis[i].setAttribute("role", "tabpanel");
     paineis[i].setAttribute("aria-labelledby", a.id);
-    paineis[i].setAttribute("tabindex", "0");
   });
   document.documentElement.classList.add("bs-com-abas");
 
