@@ -119,7 +119,7 @@
 
 /* ---------- Bastidores na inicial: três peças, cada uma num material ---------- */
 .in-bastidores { position: relative; padding: 76px 0 80px; background: #141015; border-bottom: 1px solid var(--linha, #2b2730); overflow: hidden; }
-.in-bastidores::before { content: ""; position: absolute; inset: 0; background: url("estudio/grao.svg"); opacity: .5; pointer-events: none; }
+.in-bastidores::before { content: ""; position: absolute; inset: 0; background: url("estudio/grao.svg"); opacity: .16; pointer-events: none; }
 .in-bastidores .envolve { position: relative; }
 .in-bastidores h2 { color: #fff; }
 .in-bastidores-intro { color: var(--suave, #b3aa9d); margin: 0 0 34px; max-width: 34em; }

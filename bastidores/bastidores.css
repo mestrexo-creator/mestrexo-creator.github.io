@@ -6,7 +6,7 @@
    Usa as placas, molduras e peças de ../assets/estudio.css.
    ===================================================================== */
 body.bastidores { background: #121014; color: #ece4d6; }
-body.bastidores main { background: url("../assets/estudio/grao.svg") #121014; }
+body.bastidores main { background: linear-gradient(rgba(18, 16, 20, .86), rgba(18, 16, 20, .86)), url("../assets/estudio/grao.svg") #121014; }
 
 /* ---------- Capa ---------- */
 .bs-capa { padding: 58px 0 36px; position: relative; }
@@ -43,14 +43,14 @@ body.bastidores main { background: url("../assets/estudio/grao.svg") #121014; }
 .bs-painel:focus-visible { outline: 2px dashed var(--cor); outline-offset: 10px; }
 
 /* ---------- Palco: a cena no meio, com a ficha por cima ---------- */
-.bs-palco { position: relative; margin-bottom: 104px; }
+.bs-palco { position: relative; margin-bottom: 118px; }
 .bs-quadro { margin: 0; padding: 10px; }
 .bs-quadro img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; border: 1px solid #000; }
 #b-golden-key .bs-quadro img { object-position: 50% 38%; }
-.bs-ficha { position: absolute; left: 34px; bottom: -78px; width: min(440px, 58%); padding: 22px 24px 22px; }
+.bs-ficha { position: absolute; left: 30px; bottom: -96px; width: min(400px, 50%); padding: 18px 22px 20px; }
 .bs-ficha h2 { margin: 0 0 6px; font: 700 1.95rem/1.1 "Cinzel", Georgia, serif; color: var(--cor); text-shadow: 0 2px 0 #000; }
 #b-tamboken .bs-ficha h2 { font: normal 2rem/1.1 "Rye", Georgia, serif; }
-.bs-ficha > p { margin: 0 0 14px; color: #e6dfd2; line-height: 1.45; }
+.bs-ficha > p { margin: 0 0 12px; font-size: .98rem; color: #e6dfd2; line-height: 1.45; }
 .bs-ficha dl { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0 0 18px; padding: 10px 0 0; border-top: 1px solid rgba(255, 255, 255, .1); }
 .bs-ficha dt { font-size: .74rem; color: #a99f91; }
 .bs-ficha dd { margin: 0; font-weight: 700; font-size: .95rem; color: #fff; }
