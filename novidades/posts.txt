@@ -28,6 +28,18 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 17/12/2026 | TAMBOKEN chegou na Google Play para todo mundo
+jogo: tamboken
+É oficial: o **TAMBOKEN** saiu do teste fechado e já está na **Google Play para todo mundo**, em 177 países.
+
+A versão que chegou é a **0.60**, com a qualidade que se ajusta sozinha ao seu celular e a loja com o botão Restaurar compras. As **30 primeiras missões são grátis**.
+
+[Baixe o TAMBOKEN na Google Play](https://play.google.com/store/apps/details?id=com.tamboken.jogo)
+
+Se ele ainda não aparecer na busca da loja, espere umas horinhas: o link acima já funciona.
+
+Muito obrigado a todo mundo que testou com a gente.
+
 === 16/12/2026 | TAMBOKEN 0.60: o jogo escolhe a qualidade e a loja abriu
 jogo: tamboken
 A versão **0.60** do TAMBOKEN já está no **teste fechado da Play Store** (Android). Para todo mundo, ela sai assim que o Google aprovar, o que costuma levar alguns dias.
