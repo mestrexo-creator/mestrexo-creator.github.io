@@ -1,0 +1,162 @@
+/* =====================================================================
+   ACABAMENTO DE ESTÚDIO (prévia de 18/12/2026)
+   Dá volume ao site sem trocar as cores nem os textos dos jogos:
+   relevo nos botões e nas abas, placas com filete de metal e molduras
+   com cantoneiras. Carregado DEPOIS dos outros CSS.
+   - Molduras e grão: desenhos próprios em assets/estudio/ (sem licença de terceiros).
+   - Técnica pesquisada em site-estudio-profissional/pesquisa-designers.md:
+     sombras em camadas (inset + externas), border-image com SVG, nada animado além de
+     transform e opacity, e tudo parado para quem pede menos movimento.
+   ===================================================================== */
+@font-face { font-family: "Cinzel"; src: url("fontes/Cinzel.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+
+:root {
+  --latao: #c9a24c;
+  --latao-claro: #f0d58c;
+  --breu: #08070a;
+  --luz-aresta: rgba(255, 240, 205, .2);
+  --sombra-funda: 0 1px 1px rgba(0, 0, 0, .2), 0 4px 6px rgba(0, 0, 0, .22), 0 14px 30px rgba(0, 0, 0, .38);
+  --moldura: url("estudio/moldura-latao.svg");
+}
+
+/* ---------- Topo: chapa escura com filete de latão embaixo ---------- */
+.topo { border-bottom: 1px solid var(--breu); box-shadow: 0 1px 0 rgba(201, 162, 76, .3), 0 10px 24px rgba(0, 0, 0, .45); }
+
+/* ---------- Abas do menu: fichas com relevo (computador) ---------- */
+@media (min-width: 861px) {
+  .abas .aba { margin-top: 7px; padding: 11px 14px 14px; border: 1px solid transparent; border-bottom: 0; border-radius: 7px 7px 0 0; }
+  .abas .aba:hover, .abas .aba.ativa, .abas .aba[aria-current="page"] {
+    background: linear-gradient(#2c2832, #18161c);
+    border-color: #000;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .11), inset 1px 0 0 rgba(255, 255, 255, .04), inset -1px 0 0 rgba(0, 0, 0, .45);
+  }
+  .abas .aba.ativa, .abas .aba[aria-current="page"] { color: #fff; }
+  .abas .aba::after { left: 8px; right: 8px; }
+  .abas .aba-bastidores:hover::after, .abas .aba-bastidores.ativa::after { background: var(--latao); }
+}
+/* Celular: nas páginas sem o botão Menu, as abas viram uma faixa que rola de lado
+   (antes quebravam em duas linhas). A borda direita esmaece para mostrar que tem mais. */
+@media (max-width: 860px) {
+  .topo .abas:not(#menu-jogos) { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: inline proximity; scrollbar-width: none;
+    width: 100%; padding-right: 28px;
+    -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .topo .abas:not(#menu-jogos)::-webkit-scrollbar { display: none; }
+  .topo .abas:not(#menu-jogos) .aba { flex: none; scroll-snap-align: start; min-height: 44px; display: inline-flex; align-items: center; }
+}
+
+/* ---------- Botões: tecla com relevo ----------
+   O seletor repetido (.botao.botao.botao.botao) é de propósito: ganha das cores por jogo
+   (.inicio .f-gk .botao.secundario etc.) só no relevo, e cada jogo continua com a sua cor. */
+.botao.botao.botao.botao {
+  position: relative; isolation: isolate;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 -3px 0 rgba(0, 0, 0, .2), 0 3px 0 rgba(0, 0, 0, .62), 0 10px 18px rgba(0, 0, 0, .34);
+  transition: transform .14s cubic-bezier(.22, 1, .36, 1), box-shadow .14s, filter .14s;
+}
+.botao.botao.botao.botao::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .3), rgba(255, 255, 255, .06) 46%, rgba(0, 0, 0, .08) 54%, rgba(0, 0, 0, .16));
+}
+.botao.botao.botao.botao:hover { transform: translateY(-1px); filter: brightness(1.06); }
+.botao.botao.botao.botao:active { transform: translateY(2px); box-shadow: inset 0 2px 5px rgba(0, 0, 0, .35), 0 1px 0 rgba(0, 0, 0, .62); }
+.botao.botao.botao.secundario {
+  background-color: rgba(8, 7, 10, .55);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), inset 0 0 0 1px rgba(0, 0, 0, .55), 0 3px 0 rgba(0, 0, 0, .65), 0 10px 18px rgba(0, 0, 0, .3);
+}
+.botao.botao.botao.secundario::before { background: linear-gradient(180deg, rgba(255, 255, 255, .08), transparent 55%); }
+.botao.botao.botao.em-breve { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06); }
+.botao.botao.botao.em-breve::before { display: none; }
+
+/* ---------- Placa: painel com relevo e moldura de cantoneiras ----------
+   Uso: class="placa" (latão). Variações: placa-cobre (TAMBOKEN), placa-osso (Golden Key),
+   placa-musgo (Mundo do Mago), placa-mar (Âncora). */
+.placa {
+  position: relative;
+  background: linear-gradient(180deg, rgba(24, 21, 27, .86), rgba(10, 9, 12, .9));
+  border: 1px solid #000; border-radius: 3px;
+  box-shadow: inset 0 1px 0 var(--luz-aresta), inset 0 0 0 1px rgba(255, 255, 255, .03), var(--sombra-funda);
+}
+.placa::before {
+  content: ""; position: absolute; inset: -8px; pointer-events: none;
+  border: 20px solid transparent; border-image: var(--moldura) 20 / 20px stretch;
+}
+.placa-cobre { --moldura: url("estudio/moldura-cobre.svg"); }
+.placa-osso { --moldura: url("estudio/moldura-osso.svg"); }
+.placa-musgo { --moldura: url("estudio/moldura-musgo.svg"); }
+.placa-mar { --moldura: url("estudio/moldura-mar.svg"); }
+
+/* ---------- Página inicial ---------- */
+/* O texto de cada jogo vira uma placa em cima do fundo do jogo. */
+.inicio .faixa .faixa-texto {
+  position: relative; padding: 30px 32px 28px;
+  background: linear-gradient(180deg, rgba(22, 19, 25, .8), rgba(9, 8, 11, .88));
+  border: 1px solid #000; border-radius: 3px;
+  box-shadow: inset 0 1px 0 var(--luz-aresta), inset 0 0 0 1px rgba(255, 255, 255, .03), var(--sombra-funda);
+  -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+}
+.inicio .faixa .faixa-texto::before {
+  content: ""; position: absolute; inset: -8px; pointer-events: none;
+  border: 20px solid transparent; border-image: var(--moldura) 20 / 20px stretch;
+}
+.inicio .f-tamboken { --moldura: url("estudio/moldura-cobre.svg"); }
+.inicio .f-gk { --moldura: url("estudio/moldura-osso.svg"); }
+.inicio .f-mago { --moldura: url("estudio/moldura-musgo.svg"); }
+.inicio .f-ancora { --moldura: url("estudio/moldura-mar.svg"); }
+.inicio .faixa-texto .estagio { background: rgba(0, 0, 0, .35); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); }
+
+/* Capa: o bloco de texto ganha a mesma placa, mais leve, para não esconder o vídeo. */
+.inicio .capa-in-texto { position: relative; }
+
+/* Vídeos curtos e vitrine: molduras de metal. */
+.inicio .clipe { border: 1px solid #000; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06), 0 0 0 1px rgba(201, 162, 76, .35), 0 10px 22px rgba(0, 0, 0, .45); }
+.inicio .vitrine figure { border-color: #000; box-shadow: 0 0 0 1px rgba(201, 162, 76, .28), var(--sombra-funda); }
+.inicio .vitrine figcaption {
+  background: linear-gradient(180deg, #1d1a20, #111014);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+  border-top: 1px solid #000;
+}
+.inicio .mago-lugares li { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 6px 14px rgba(0, 0, 0, .35); border-color: #0a120d; }
+.inicio .passos li { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 6px 14px rgba(0, 0, 0, .35); border-color: #000; }
+
+/* ---------- Bastidores na inicial: três peças, cada uma num material ---------- */
+.in-bastidores { position: relative; padding: 76px 0 80px; background: #141015; border-bottom: 1px solid var(--linha, #2b2730); overflow: hidden; }
+.in-bastidores::before { content: ""; position: absolute; inset: 0; background: url("estudio/grao.svg"); opacity: .5; pointer-events: none; }
+.in-bastidores .envolve { position: relative; }
+.in-bastidores h2 { color: #fff; }
+.in-bastidores-intro { color: var(--suave, #b3aa9d); margin: 0 0 34px; max-width: 34em; }
+.pecas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 30px; align-items: start; }
+.peca { position: relative; padding: 24px 24px 22px; line-height: 1.5; }
+.peca h3 { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; margin: 0 0 10px; }
+.peca h3 svg { width: 30px; height: 30px; flex: none; }
+.peca p { margin: 0; font-size: .98rem; }
+.peca .peca-de { display: block; margin-top: 12px; font-size: .82rem; opacity: .75; }
+/* Você sabia?: papel do TAMBOKEN preso com fita */
+.peca-papel { background: #ecdcb6 url("estudio/grao.svg"); color: #2a170c; transform: rotate(-1.2deg);
+  box-shadow: 0 1px 0 #c9b384, 0 14px 26px rgba(0, 0, 0, .5); border-radius: 2px; }
+.peca-papel h3 { color: #8a3a12; font-family: "Rye", Georgia, serif; }
+.peca-papel::before { content: ""; position: absolute; top: -12px; left: 50%; width: 96px; height: 26px; margin-left: -48px; transform: rotate(2deg);
+  background: rgba(236, 226, 200, .62); box-shadow: 0 1px 2px rgba(0, 0, 0, .25); }
+/* Dica do Mestre: placa de metal escuro com cantoneiras */
+.peca-placa h3 { color: var(--latao-claro); font-family: "Cinzel", Georgia, serif; font-weight: 700; }
+.peca-placa p { color: #e6dfd2; }
+/* Pra rir: tábua de madeira do vilarejo */
+.peca-tabua { color: #f4ead6; transform: rotate(1deg); border-radius: 4px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(0, 0, 0, .15)), repeating-linear-gradient(180deg, #5a3b22 0 30px, #4d321d 30px 31px, #5a3b22 31px 62px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .15), inset 0 -2px 0 rgba(0, 0, 0, .35), 0 14px 26px rgba(0, 0, 0, .5); }
+.peca-tabua::before, .peca-tabua::after { content: ""; position: absolute; top: 10px; width: 8px; height: 8px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #d8d2c4, #6d665a); box-shadow: 0 1px 1px rgba(0, 0, 0, .6); }
+.peca-tabua::before { left: 10px; } .peca-tabua::after { right: 10px; }
+.peca-tabua h3 { color: #f2c46b; font-family: "Cinzel", Georgia, serif; font-weight: 700; }
+.in-bastidores .botoes { margin-top: 38px; }
+.rascunho { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 3px; font: 700 .68rem/1.6 "Bitter", Georgia, serif; letter-spacing: .03em;
+  color: #1a0f0a; background: #f2c46b; vertical-align: middle; }
+@media (max-width: 960px) {
+  .pecas { grid-template-columns: 1fr; gap: 34px; max-width: 560px; }
+  .peca-papel, .peca-tabua { transform: none; }
+}
+
+@media (max-width: 860px) {
+  .inicio .faixa .faixa-texto { padding: 24px 22px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .botao.botao.botao.botao { transition: none; }
+}
