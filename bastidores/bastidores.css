@@ -43,15 +43,20 @@ body.bastidores main { background: linear-gradient(rgba(18, 16, 20, .86), rgba(1
 .bs-painel:focus-visible { outline: 2px dashed var(--cor); outline-offset: 10px; }
 
 /* ---------- Palco: a cena no meio, com a ficha por cima ---------- */
-.bs-palco { position: relative; margin-bottom: 118px; }
+.bs-palco { position: relative; margin-bottom: 140px; }
 .bs-quadro { margin: 0; padding: 10px; }
 .bs-quadro img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; border: 1px solid #000; }
 #b-golden-key .bs-quadro img { object-position: 50% 38%; }
-.bs-ficha { position: absolute; left: 30px; bottom: -96px; width: min(400px, 50%); padding: 18px 22px 20px; }
+.bs-ficha { position: absolute; left: 30px; bottom: -112px; width: min(640px, 80%); padding: 18px 22px 20px;
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "t t" "p p" "d b"; column-gap: 22px; align-items: end; }
+.bs-ficha h2 { grid-area: t; }
+.bs-ficha > p { grid-area: p; }
+.bs-ficha dl { grid-area: d; }
+.bs-ficha .botao { grid-area: b; }
 .bs-ficha h2 { margin: 0 0 6px; font: 700 1.95rem/1.1 "Cinzel", Georgia, serif; color: var(--cor); text-shadow: 0 2px 0 #000; }
 #b-tamboken .bs-ficha h2 { font: normal 2rem/1.1 "Rye", Georgia, serif; }
 .bs-ficha > p { margin: 0 0 12px; font-size: .98rem; color: #e6dfd2; line-height: 1.45; }
-.bs-ficha dl { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0 0 18px; padding: 10px 0 0; border-top: 1px solid rgba(255, 255, 255, .1); }
+.bs-ficha dl { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 10px 0 0; border-top: 1px solid rgba(255, 255, 255, .1); }
 .bs-ficha dt { font-size: .74rem; color: #a99f91; }
 .bs-ficha dd { margin: 0; font-weight: 700; font-size: .95rem; color: #fff; }
 .bs-ficha .botao { margin: 0; }
@@ -91,7 +96,9 @@ body.bastidores main { background: linear-gradient(rgba(18, 16, 20, .86), rgba(1
   .bs-palco { margin-bottom: 44px; }
   .bs-quadro { padding: 7px; }
   .bs-quadro img { aspect-ratio: 16 / 10; }
-  .bs-ficha { position: relative; left: auto; bottom: auto; width: auto; margin: -34px 14px 0; padding: 20px 20px 20px; }
+  .bs-ficha { position: relative; left: auto; bottom: auto; width: auto; margin: -34px 14px 0; padding: 20px 20px 20px;
+    grid-template-columns: 1fr; grid-template-areas: "t" "p" "d" "b"; row-gap: 0; }
+  .bs-ficha .botao { margin-top: 16px; justify-self: start; }
   .bs-ficha h2, #b-tamboken .bs-ficha h2 { font-size: 1.7rem; }
   .pecas.pecas-2 { grid-template-columns: 1fr; }
   .bs-sub { margin-top: 52px; }
