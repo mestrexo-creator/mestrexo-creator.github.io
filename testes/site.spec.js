@@ -12,6 +12,7 @@ const PAGINAS = [
   "/novidades/", "/en/novidades/",
   "/participe/", "/en/participe/",
   "/ancora/",
+  "/bastidores/",
 ];
 
 // Nada sai para a internet durante o teste: não conta visita no GoatCounter,
