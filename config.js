@@ -27,7 +27,7 @@ window.SITE = {
   jogos: {
     tamboken: {
       // Link da página do jogo na Play Store (pegue no Play Console).
-      playStore: "",
+      playStore: "https://play.google.com/store/apps/details?id=com.tamboken.jogo",
 
       // Link do teste fechado (o link "Participar no Android" que o
       // Play Console mostra). Se estiver vazio, o botão some.

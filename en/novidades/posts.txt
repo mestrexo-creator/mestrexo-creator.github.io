@@ -7,6 +7,31 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 18, 2026 | TAMBOKEN 0.61: a mechanical coyote and a tin cattle herd
+jogo: tamboken
+Fresh from the workshop: TAMBOKEN's critters got a **machine** makeover!
+
+- The **mechanical coyote** has red eyes, riveted plates, bolts and a smokestack. When it's defeated, it **falls apart into pieces**.
+- The **tin cattle herd** is here too: when a bull gets hit, it lets out **steam** and a metallic "clang".
+
+Their names and bestiary descriptions were updated in all 11 of the game's languages.
+
+[foto: ../../novidades/fotos/tamboken-boiada-de-lata.jpg]
+
+All of this comes in version **0.61**, which is almost ready to go up on **Google Play**.
+
+=== Dec 17, 2026 | TAMBOKEN is out on Google Play for everyone
+jogo: tamboken
+It's official: **TAMBOKEN** has left the closed test and is now on **Google Play for everyone**, in 177 countries.
+
+The version out now is **0.60**, with quality that adjusts itself to your phone and the store with a Restore purchases button. The **first 30 missions are free**.
+
+[Get TAMBOKEN on Google Play](https://play.google.com/store/apps/details?id=com.tamboken.jogo)
+
+If it doesn't show up in the store search yet, give it a few hours: the link above already works.
+
+A big thank you to everyone who tested with us.
+
 === Dec 16, 2026 | TAMBOKEN 0.60: the game picks its quality, and the store is open
 jogo: tamboken
 TAMBOKEN version **0.60** is now in the **closed test on the Play Store** (Android). It will reach everyone as soon as Google approves it, which usually takes a few days.
