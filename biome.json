@@ -1,0 +1,28 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
+	"files": {
+		"includes": [
+			"**/*.js",
+			"**/*.css",
+			"!**/sobras",
+			"!**/node_modules",
+			"!**/playwright-report",
+			"!**/test-results"
+		]
+	},
+	"formatter": { "enabled": false },
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"preset": "recommended",
+			"complexity": "off",
+			"style": "off",
+			"correctness": { "noInnerDeclarations": "off" },
+			"suspicious": {
+				"noDuplicateProperties": "off",
+				"noRedeclare": "warn",
+				"noRedundantUseStrict": "warn"
+			}
+		}
+	}
+}

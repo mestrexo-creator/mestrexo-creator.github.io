@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /sobras/
+Disallow: /testes/
 
 Sitemap: https://mestrexo-creator.github.io/sitemap.xml
