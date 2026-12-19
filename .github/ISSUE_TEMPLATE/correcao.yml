@@ -1,0 +1,25 @@
+name: Correção
+description: Algo quebrado ou errado no site
+title: "[Correção] "
+labels: ["correção"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que está errado
+      description: O que acontece e onde (página, celular ou computador, PT ou EN).
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que deveria acontecer
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Pronto quando
+      description: Lista do que precisa estar certo para fechar.
+      value: |
+        - [ ] 

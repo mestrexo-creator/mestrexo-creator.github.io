@@ -1,0 +1,129 @@
+/* =====================================================================
+   BASTIDORES (prévia de 18/12/2026)
+   A mesa do estúdio: abas de metal do lado (computador) ou em grade 2x2 (celular),
+   a cena do jogo no meio, numa moldura, com a ficha de informações por cima,
+   e embaixo o recheio: Você sabia?, Dica do Mestre, Pra rir e Da prancheta.
+   Usa as placas, molduras e peças de ../assets/estudio.css.
+   ===================================================================== */
+body.bastidores { background: #121014; color: #ece4d6; }
+body.bastidores main { background: linear-gradient(rgba(18, 16, 20, .86), rgba(18, 16, 20, .86)), url("../assets/estudio/grao.svg") #121014; }
+
+/* ---------- Capa ---------- */
+.bs-capa { padding: 58px 0 36px; position: relative; }
+.bs-capa::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 162, 76, .55) 20%, rgba(201, 162, 76, .55) 80%, transparent); }
+.bs-capa h1 { font-size: clamp(2.3rem, 5vw, 3.5rem); color: var(--ouro); margin: 0 0 12px; text-shadow: 0 2px 0 #000; }
+.bs-capa p { max-width: 36em; margin: 0; color: #cdbfa9; font-size: 1.08rem; line-height: 1.6; }
+
+/* ---------- A mesa ---------- */
+.bs-mesa { padding: 40px 0 100px; }
+.bs-grade { display: grid; grid-template-columns: 246px minmax(0, 1fr); gap: 46px; align-items: start; }
+
+/* Abas: placas de metal, a escolhida sai um pouco para o lado da cena */
+.bs-abas { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 86px; }
+.bs-aba { position: relative; display: flex; align-items: center; gap: 13px; padding: 14px 16px; text-decoration: none; color: #e8e0d2;
+  background: linear-gradient(180deg, #27232b, #141216); border: 1px solid #000; border-radius: 4px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), inset 3px 0 0 rgba(255, 255, 255, .04), 0 6px 14px rgba(0, 0, 0, .45);
+  transition: transform .18s cubic-bezier(.22, 1, .36, 1), background .18s; }
+.bs-aba svg { width: 36px; height: 36px; flex: none; color: var(--cor); }
+.bs-aba b { display: block; font: 700 1.04rem/1.2 "Cinzel", Georgia, serif; letter-spacing: .02em; }
+.bs-aba small { display: block; margin-top: 3px; font-size: .78rem; color: #a99f91; }
+.bs-aba:hover { color: #fff; transform: translateX(3px); }
+.bs-aba:focus-visible { outline: 2px solid var(--cor); outline-offset: 3px; }
+.bs-aba[aria-selected="true"] { color: #fff; transform: translateX(12px);
+  background: linear-gradient(180deg, #3a3340, #1e1b22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .17), inset 4px 0 0 var(--cor), 0 10px 24px rgba(0, 0, 0, .55); }
+.bs-aba[aria-selected="true"]::after { content: ""; position: absolute; right: -9px; top: 50%; width: 16px; height: 16px; margin-top: -8px;
+  transform: rotate(45deg); background: #2c2731; border-top: 1px solid #000; border-right: 1px solid #000; }
+
+/* Sem JavaScript, os quatro painéis ficam um embaixo do outro. */
+.bs-painel + .bs-painel { margin-top: 110px; }
+.bs-com-abas .bs-painel + .bs-painel { margin-top: 0; }
+.bs-painel { scroll-margin-top: 90px; }
+.bs-painel:focus { outline: none; }
+
+/* ---------- Palco: a cena no meio, com a ficha por cima ---------- */
+.bs-palco { position: relative; margin-bottom: 164px; }
+.bs-quadro { margin: 0; padding: 10px; }
+.bs-quadro img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; border: 1px solid #000; }
+#b-golden-key .bs-quadro img { object-position: 50% 38%; }
+.bs-ficha { position: absolute; left: 30px; bottom: -112px; width: min(640px, 80%); padding: 18px 22px 20px;
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "t t" "p p" "d b"; column-gap: 22px; align-items: end; }
+.bs-ficha h2 { grid-area: t; }
+.bs-ficha > p { grid-area: p; }
+.bs-ficha dl { grid-area: d; }
+.bs-ficha .botao { grid-area: b; }
+.bs-ficha h2 { margin: 0 0 6px; font: 700 1.95rem/1.1 "Cinzel", Georgia, serif; color: var(--cor); text-shadow: 0 2px 0 #000; }
+#b-tamboken .bs-ficha h2 { font: normal 2rem/1.1 "Rye", Georgia, serif; }
+.bs-ficha > p { margin: 0 0 12px; font-size: .98rem; color: #e6dfd2; line-height: 1.45; }
+.bs-ficha dl { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 10px 0 0; border-top: 1px solid rgba(255, 255, 255, .1); }
+.bs-ficha dt { font-size: .74rem; color: #a99f91; }
+.bs-ficha dd { margin: 0; font-weight: 700; font-size: .95rem; color: #fff; }
+.bs-ficha .botao { margin: 0; }
+
+/* ---------- Recheio ---------- */
+.bs-painel .pecas { margin-top: 0; }
+.pecas.pecas-2 { grid-template-columns: 1fr 1fr; }
+.bs-sub { margin: 66px 0 6px; font-size: 1.55rem; color: var(--cor); }
+#b-tamboken .bs-sub { color: var(--ouro); }
+.bs-sub-intro { margin: 0 0 20px; color: #b3aa9d; }
+.bs-curiosidades { margin-top: 6px; }
+
+/* Da prancheta: fotos de verdade dos jogos, presas com tachinha */
+.bs-galeria { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.bs-galeria figure { position: relative; margin: 0; padding: 10px 10px 12px; background: #f1ead8; border-radius: 2px;
+  box-shadow: 0 1px 0 #cfc3a6, 0 14px 26px rgba(0, 0, 0, .5); transform: rotate(-1.4deg); }
+.bs-galeria li:nth-child(2) figure { transform: rotate(1.1deg); }
+.bs-galeria li:nth-child(3) figure { transform: rotate(-.5deg); }
+.bs-galeria figure::before { content: ""; position: absolute; top: -7px; left: 50%; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; z-index: 1;
+  background: radial-gradient(circle at 35% 32%, rgba(255, 255, 255, .85), var(--cor) 42%, rgba(0, 0, 0, .55)); box-shadow: 0 3px 4px rgba(0, 0, 0, .5); }
+.bs-galeria img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.bs-galeria figcaption { margin-top: 9px; text-align: center; color: #2a1d12; font-size: .9rem; font-weight: 600; }
+.bs-galeria-telas { max-width: 640px; }
+.bs-galeria-telas img { aspect-ratio: 3 / 5; object-position: 50% 0; }
+
+/* ---------- Celular e tela média ---------- */
+@media (max-width: 960px) {
+  .bs-capa { padding: 40px 0 26px; }
+  .bs-mesa { padding-top: 26px; }
+  .bs-grade { grid-template-columns: 1fr; gap: 30px; }
+  .bs-abas { position: static; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .bs-aba { padding: 11px 12px; gap: 10px; min-height: 60px; }
+  .bs-aba svg { width: 30px; height: 30px; }
+  .bs-aba:hover { transform: none; }
+  .bs-aba[aria-selected="true"] { transform: none; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .17), inset 0 -3px 0 var(--cor), 0 8px 18px rgba(0, 0, 0, .5); }
+  .bs-aba[aria-selected="true"]::after { right: auto; left: 50%; top: auto; bottom: -9px; margin: 0 0 0 -8px; border: 0; border-bottom: 1px solid #000; border-right: 1px solid #000; background: #1f1c23; }
+  .bs-palco { margin-bottom: 44px; }
+  .bs-quadro { padding: 7px; }
+  .bs-quadro img { aspect-ratio: 16 / 10; }
+  .bs-ficha { position: relative; left: auto; bottom: auto; width: auto; margin: -34px 14px 0; padding: 20px 20px 20px;
+    grid-template-columns: 1fr; grid-template-areas: "t" "p" "d" "b"; row-gap: 0; }
+  .bs-ficha .botao { margin-top: 16px; justify-self: start; }
+  .bs-ficha h2, #b-tamboken .bs-ficha h2 { font-size: 1.7rem; }
+  .pecas.pecas-2 { grid-template-columns: 1fr; }
+  .bs-sub { margin-top: 52px; }
+  .bs-galeria { grid-template-columns: 1fr 1fr; gap: 24px 18px; }
+  .bs-galeria li:nth-child(3) { grid-column: 1 / -1; max-width: 70%; justify-self: center; }
+  .bs-galeria-telas li:nth-child(3) { max-width: 50%; }
+}
+@media (max-width: 380px) {
+  .bs-aba small { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bs-aba { transition: none; }
+}
+
+/* Você sabia? do TAMBOKEN: as curiosidades viram bilhetes de papel, só o texto
+   (as fotos e vídeos continuam na página do TAMBOKEN). */
+.bs-curiosidades.curiosidades { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; align-items: start; }
+.bs-curiosidades .post { background: #ecdcb6 url("../assets/estudio/grao.svg"); color: #2a170c; border: 0; border-radius: 2px;
+  box-shadow: 0 1px 0 #c9b384, 0 14px 26px rgba(0, 0, 0, .5); transform: rotate(-.8deg); }
+.bs-curiosidades .post:nth-child(2) { transform: rotate(.7deg); }
+.bs-curiosidades .post h3 { color: #8a3a12; }
+.bs-curiosidades .post .data { color: #7a5a38; }
+.bs-curiosidades .post a { color: #8a3a12; }
+.bs-curiosidades .post img, .bs-curiosidades .post video { display: none; }
+@media (max-width: 960px) {
+  .bs-curiosidades.curiosidades { grid-template-columns: 1fr; }
+  .bs-curiosidades .post, .bs-curiosidades .post:nth-child(2) { transform: none; }
+}

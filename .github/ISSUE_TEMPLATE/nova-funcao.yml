@@ -1,0 +1,22 @@
+name: Nova função
+description: Algo novo no site
+title: "[Nova função] "
+labels: ["nova função"]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que é e para quem
+    validations:
+      required: true
+  - type: textarea
+    id: ferramentas
+    attributes:
+      label: Ferramentas e licença
+      description: Se usar ferramenta ou biblioteca, diga qual e confirme que é grátis e liberada para uso comercial.
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Pronto quando
+      value: |
+        - [ ] 
