@@ -1,0 +1,23 @@
+name: Melhoria
+description: Deixar melhor algo que já existe
+title: "[Melhoria] "
+labels: ["melhoria"]
+body:
+  - type: textarea
+    id: hoje
+    attributes:
+      label: Como está hoje
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como deve ficar
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Pronto quando
+      value: |
+        - [ ] 
