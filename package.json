@@ -1,0 +1,18 @@
+{
+  "name": "mestrexo-site",
+  "private": true,
+  "description": "Checagem de qualidade e testes do site Mestre X Jogos. O site em si não usa nada daqui.",
+  "scripts": {
+    "lint:js": "biome lint .",
+    "lint:html": "html-validate \"**/*.html\"",
+    "testar": "playwright test",
+    "checar": "npm run lint:js && npm run lint:html && npm run testar"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.66.0",
+    "html-validate": "11.29.0",
+    "http-server": "14.1.1"
+  }
+}
