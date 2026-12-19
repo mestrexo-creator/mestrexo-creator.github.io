@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="../assets/fundos-verticais.css?v=1">
 <link rel="stylesheet" href="../assets/fundo-fixo.css?v=3">
 <link rel="stylesheet" href="../assets/estudio.css?v=1">
+<link rel="stylesheet" href="../assets/movimento.css?v=1">
 <link rel="preload" as="image" type="image/webp" href="../assets/fundos/tamboken-vertical-720.webp" media="(max-width: 860px)" fetchpriority="high">
 <link rel="preload" as="image" type="image/webp" href="../assets/fundos/tamboken-1920.webp" media="(min-width: 861px)" fetchpriority="high">
 <script type="application/ld+json">
@@ -258,6 +259,7 @@
   </div>
 </footer>
 
+<script src="../assets/movimento.js?v=1"></script>
 <script src="../config.js"></script>
 <script src="../assets/site.js"></script>
 <script>
@@ -323,11 +325,17 @@
   document.documentElement.classList.add("js");
   var b = document.querySelector(".menu-botao"), m = document.getElementById("menu-jogos");
   if (!b || !m) return;
+  // Fecha com uma saída curta (assets/movimento.css); sem animação, fecha na hora.
+  function fechar() {
+    b.setAttribute("aria-expanded", "false");
+    if (window.MV) MV.depoisDaSaida(m, "mv-fechando", function () { m.classList.remove("aberto", "mv-fechando"); });
+    else m.classList.remove("aberto");
+  }
   b.addEventListener("click", function () {
-    var aberto = b.getAttribute("aria-expanded") === "true";
-    b.setAttribute("aria-expanded", aberto ? "false" : "true"); m.classList.toggle("aberto", !aberto);
+    if (b.getAttribute("aria-expanded") === "true") return fechar();
+    b.setAttribute("aria-expanded", "true"); m.classList.remove("mv-fechando"); m.classList.add("aberto");
   });
-  m.addEventListener("click", function (e) { if (e.target.tagName === "A") { b.setAttribute("aria-expanded", "false"); m.classList.remove("aberto"); } });
+  m.addEventListener("click", function (e) { if (e.target.tagName === "A") fechar(); });
 })();
 </script>
 <script data-goatcounter="https://mestrex.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
