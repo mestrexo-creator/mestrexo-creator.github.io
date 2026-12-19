@@ -28,6 +28,19 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 18/12/2026 | TAMBOKEN 0.61: coiote mecânico e boiada de lata
+jogo: tamboken
+Novidade fresquinha na oficina: os bichos do TAMBOKEN ganharam um jeito **de máquina**!
+
+- O **coiote mecânico** tem olhos vermelhos, placas rebitadas, parafusos e chaminé. Quando é derrotado, ele **desmonta em peças**.
+- A **boiada de lata** também chegou: quando um boi apanha, sai **vapor** e um "blém" de metal.
+
+Os nomes e as descrições no bestiário foram atualizados nos 11 idiomas do jogo.
+
+[foto: fotos/tamboken-boiada-de-lata.jpg]
+
+Tudo isso vem na versão **0.61**, que está quase pronta para subir na **Google Play**.
+
 === 17/12/2026 | TAMBOKEN chegou na Google Play para todo mundo
 jogo: tamboken
 É oficial: o **TAMBOKEN** saiu do teste fechado e já está na **Google Play para todo mundo**, em 177 países.
