@@ -161,3 +161,43 @@ test("fotos da inicial", async ({ page, isMobile }, info) => {
   await page.waitForTimeout(900);
   await foto("05-pagina-inteira", { fullPage: true });
 });
+
+// Fotos das páginas do Golden Key e do Mundo do Mago (estilo próprio de cada jogo, 20/12/2026).
+test("fotos das páginas dos jogos", async ({ page }, info) => {
+  const pasta = process.env.FOTOS_DIR;
+  const foto = async (nome) => {
+    const caminho = pasta ? `${pasta}/${info.project.name}-${nome}.png` : undefined;
+    const body = await page.screenshot({ animations: "disabled", path: caminho });
+    await info.attach(nome, { body, contentType: "image/png" });
+  };
+  await page.goto("/golden-key/");
+  await page.waitForLoadState("load");
+  await page.waitForTimeout(900);
+  await foto("10-golden-key-topo");
+  await page.locator(".gk-herois").scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, -90));
+  await page.waitForTimeout(500);
+  await foto("11-golden-key-herois");
+  await page.locator(".gk-galeria button").first().click();
+  await page.waitForTimeout(700);
+  await foto("12-golden-key-janela-da-foto");
+  await page.keyboard.press("Escape");
+  await page.goto("/mundo-do-mago/");
+  await page.waitForLoadState("load");
+  await page.waitForTimeout(900);
+  await foto("13-mundo-do-mago-topo");
+  await page.locator(".mm-lugares").scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, -140));
+  await page.waitForTimeout(500);
+  await foto("14-mundo-do-mago-lugares");
+  await page.goto("/");
+  await page.locator(".f-gk").scrollIntoViewIfNeeded();
+  await page.waitForTimeout(900);
+  await foto("15-inicial-cartao-golden-key");
+  await page.locator(".f-mago").scrollIntoViewIfNeeded();
+  await page.waitForTimeout(900);
+  await foto("16-inicial-cartao-mundo-do-mago");
+  await page.locator(".vitrine button").first().click();
+  await page.waitForTimeout(700);
+  await foto("17-inicial-janela-da-oficina");
+});

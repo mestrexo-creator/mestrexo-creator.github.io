@@ -1,0 +1,149 @@
+/* =====================================================================
+   ESTILO PRÓPRIO DE CADA JOGO (20/12/2026)
+   O TAMBOKEN já tinha o dele (faroeste: letra Rye, madeira, papel de cartaz).
+   Aqui o Golden Key e o Mundo do Mago ganham o seu, nas páginas deles,
+   nos cartões da página inicial e nas janelas de foto (lupa):
+
+   GOLDEN KEY  — arcade sombrio: letra gótica (Grenze Gotisch) nos títulos,
+                 Cinzel nas etiquetas, ouro velho e brasa, cantos cortados
+                 como placa de ferro.
+   MUNDO DO MAGO — medieval e mágico, pixel fino: letra uncial (Uncial Antiqua)
+                 nos títulos, letra de pixel (Pixelify Sans) nas etiquetas,
+                 musgo, luz de vela e brilho azul de magia, cantos em degrau
+                 de pixel.
+
+   Fontes: Google Fonts, SIL Open Font License 1.1 (uso comercial liberado),
+   arquivos e licenças em assets/fontes/. Carregado DEPOIS dos outros CSS da página.
+   Movimento: nada novo se mexe aqui; o resto segue movimento.css e efeitos.css.
+   ===================================================================== */
+@font-face { font-family: "Grenze Gotisch"; src: url("fontes/GrenzeGotisch.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Uncial Antiqua"; src: url("fontes/UncialAntiqua-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Pixelify Sans"; src: url("fontes/PixelifySans.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Cinzel"; src: url("fontes/Cinzel.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+
+:root {
+  --gk-letra: "Grenze Gotisch", "Cinzel", Georgia, serif;
+  --gk-etiqueta: "Cinzel", Georgia, serif;
+  --gk-ouro-j: #c9a24c;
+  --gk-ouro-claro-j: #f0d48a;
+  --gk-ouro-velho-j: #8c6f2e;
+  --gk-brasa: #c2412b;
+  --gk-noite-j: #0b0b0e;
+  /* placa de ferro: cantos cortados */
+  --gk-placa: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px);
+
+  --mm-letra: "Uncial Antiqua", "Cinzel", Georgia, serif;
+  --mm-pixel-letra: "Pixelify Sans", ui-monospace, monospace;
+  --mm-lume-j: #e9c46a;
+  --mm-magia-j: #9fd8ff;
+  --mm-musgo-j: #7fa36a;
+  --mm-noite-j: #0c1210;
+  --mm-borda-j: #2c4033;
+  /* cantos em degrau de pixel (2 degraus de 4 px) */
+  --mm-pixel: polygon(0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0, calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 8px, 100% 8px,
+    100% calc(100% - 8px), calc(100% - 4px) calc(100% - 8px), calc(100% - 4px) calc(100% - 4px), calc(100% - 8px) calc(100% - 4px), calc(100% - 8px) 100%,
+    8px 100%, 8px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 8px), 0 calc(100% - 8px));
+}
+
+/* =====================================================================
+   GOLDEN KEY — página do jogo (PT e EN)
+   ===================================================================== */
+.gk h1, .gk h2 { font-family: var(--gk-letra); font-weight: 700; letter-spacing: .01em; }
+.gk h2 { font-size: clamp(2rem, 4.4vw, 2.9rem); line-height: 1.05; }
+.gk h3 { font-family: var(--gk-etiqueta); }
+.gk .titulo-jogo { font-family: var(--gk-letra); font-weight: 800; font-size: clamp(3.2rem, 10vw, 6.2rem); line-height: .95; letter-spacing: 0; }
+.gk .lema { font-family: var(--gk-etiqueta); }
+/* Selo e faixas: etiqueta de ferro com a brasa acesa na ponta */
+.gk .selo { position: relative; padding-left: 22px; }
+.gk .selo::before { content: ""; position: absolute; left: 9px; top: 50%; width: 6px; height: 6px; margin-top: -3px; transform: rotate(45deg); background: var(--gk-brasa); box-shadow: 0 0 8px var(--gk-brasa); }
+/* Cartões: placa de ferro com cantos cortados e friso de ouro */
+.gk-heroi, .gk-novo { clip-path: var(--gk-placa); background:
+  linear-gradient(135deg, rgba(201, 162, 76, .5) 0 15px, transparent 15px) top left / 50% 50% no-repeat,
+  linear-gradient(-45deg, rgba(201, 162, 76, .5) 0 15px, transparent 15px) bottom right / 50% 50% no-repeat,
+  linear-gradient(180deg, #1c1b21, #141418); }
+.gk-heroi h3, .gk-novo h3 { font-family: var(--gk-letra); font-weight: 700; font-size: 1.9rem; letter-spacing: .01em; }
+.gk-procurado h3 { font-family: var(--gk-letra); font-weight: 700; font-size: 1.35rem; }
+.gk-texto p:first-of-type::first-letter { font-family: var(--gk-letra); font-weight: 800; font-size: 3.6em; color: var(--gk-ouro-j); }
+.gk-sem-retrato { font-family: var(--gk-letra); }
+.gk .botao { font-family: var(--gk-etiqueta); font-weight: 700; }
+/* Galeria: moldura de ouro fino, cantos cortados */
+.gk .galeria button { clip-path: var(--gk-placa); border-color: var(--gk-ouro-velho-j); }
+
+/* =====================================================================
+   MUNDO DO MAGO — página do jogo (PT e EN)
+   ===================================================================== */
+.mm h1, .mm h2, .mm h3 { font-family: var(--mm-letra); font-weight: 400; letter-spacing: .01em; }
+.mm h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; text-shadow: 0 0 18px rgba(159, 216, 255, .18); }
+.mm .titulo-jogo { font-family: var(--mm-letra); font-weight: 400; font-size: clamp(2.8rem, 8.6vw, 5.4rem); line-height: 1.02;
+  text-shadow: 0 3px 0 #000, 0 0 30px rgba(159, 216, 255, .35); }
+.mm .lema { font-family: var(--mm-letra); font-weight: 400; }
+.mm-texto p:first-of-type::first-letter { font-family: var(--mm-letra); font-weight: 400; font-size: 3.4em; color: var(--mm-lume-j); text-shadow: 0 0 14px rgba(159, 216, 255, .4); }
+/* Etiquetas em letra de pixel */
+.mm .selo, .mm .mm-etapa, .mm .lt-data, .mm .ficha dt, .mm-steam {
+  font-family: var(--mm-pixel-letra); font-weight: 500; letter-spacing: .08em; }
+.mm .selo { border-radius: 0; clip-path: var(--mm-pixel); border: 0; padding: 5px 14px; background: rgba(159, 216, 255, .12); }
+.mm-steam { border-style: solid; border-radius: 0; clip-path: var(--mm-pixel); border: 0; background: rgba(233, 196, 106, .1); }
+/* Cartões e quadros: cantos em degrau de pixel */
+.mm-lugar, .mm-quadro, .mm-foto img, .mm-foto video { clip-path: var(--mm-pixel); border-radius: 0; }
+.mm-quadro b { font-family: var(--mm-letra); font-weight: 400; }
+/* Botões: quadrados, letra de pixel, sombra dura de jogo antigo */
+.mm .botao { border-radius: 0; font-family: var(--mm-pixel-letra); font-weight: 600; letter-spacing: .04em; }
+.mm .botao small { font-family: var(--mm-pixel-letra); font-weight: 400; }
+
+/* =====================================================================
+   PÁGINA INICIAL — cartões de cada jogo com o estilo dele
+   ===================================================================== */
+/* Golden Key */
+.inicio .f-gk h2 { font-family: var(--gk-letra); font-weight: 800; font-size: clamp(2.6rem, 5.4vw, 3.6rem); line-height: .95; letter-spacing: 0;
+  background: linear-gradient(180deg, var(--gk-ouro-claro-j) 0%, var(--gk-ouro-j) 48%, #7a5a22 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 2px 0 #000); }
+.inicio .f-gk .estagio { font-family: var(--gk-etiqueta); font-weight: 700; text-transform: uppercase; letter-spacing: .16em; border-radius: 0; clip-path: var(--gk-placa); --gk-placa: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%); padding: 3px 16px; border: 0; background: rgba(143, 179, 201, .14); }
+.inicio .f-gk .botao { font-family: var(--gk-etiqueta); border-radius: 0; }
+/* Oficina (personagens do Golden Key): legenda em letra gótica */
+.inicio .vitrine figcaption b { font-family: var(--gk-letra); font-weight: 700; font-size: 1.28rem; letter-spacing: .01em; line-height: 1.1; color: var(--gk-ouro-claro-j); }
+/* Mundo do Mago */
+.inicio .f-mago h2 { font-family: var(--mm-letra); font-weight: 400; letter-spacing: .01em; text-shadow: 0 3px 0 #000, 0 0 24px rgba(159, 216, 255, .3); }
+.inicio .f-mago .estagio { font-family: var(--mm-pixel-letra); font-weight: 500; letter-spacing: .06em; border: 0; border-radius: 0; clip-path: var(--mm-pixel); background: rgba(159, 216, 255, .14); padding: 4px 14px; }
+.inicio .f-mago .botao { font-family: var(--mm-pixel-letra); border-radius: 0; }
+.inicio .f-mago .botao small { font-family: var(--mm-pixel-letra); font-weight: 400; }
+.inicio .mago-lugares li { clip-path: var(--mm-pixel); border-radius: 0; }
+.inicio .mago-lugares b { font-family: var(--mm-letra); font-weight: 400; font-size: 1.12rem; color: var(--mm-lume-j); }
+.inicio .mago-lugares li::before { font-family: var(--mm-pixel-letra); }
+.a-parte span { font-family: var(--mm-pixel-letra); font-weight: 500; letter-spacing: .12em; }
+/* Faixa de novidades: o nome de cada jogo na letra dele */
+.ef-faixa-lista .ef-tamboken b { font-family: "Rye", Georgia, serif; font-weight: 400; letter-spacing: .02em; }
+.ef-faixa-lista .ef-gk b { font-family: var(--gk-letra); font-weight: 700; font-size: 1.12rem; letter-spacing: .02em; }
+.ef-faixa-lista .ef-mago b { font-family: var(--mm-letra); font-weight: 400; letter-spacing: .02em; }
+
+/* =====================================================================
+   JANELAS DE FOTO (LUPA) — cada jogo com a sua
+   TAMBOKEN: a de sempre (moldura de madeira, estilo.css).
+   Golden Key: .gk .lupa (página do jogo) e .lupa-gk (oficina da inicial).
+   Mundo do Mago: .mm .lupa e .lupa-mm.
+   ===================================================================== */
+/* --- Golden Key: cripta escura, foto com moldura dupla de ouro, botões de ferro --- */
+.gk .lupa, .lupa.lupa-gk { background: radial-gradient(ellipse at 50% 45%, rgba(40, 34, 24, .9), rgba(5, 5, 7, .97) 70%); }
+.gk .lupa img, .lupa.lupa-gk img { border: 1px solid var(--gk-ouro-j); border-radius: 0;
+  box-shadow: 0 0 0 6px var(--gk-noite-j), 0 0 0 7px var(--gk-ouro-velho-j), 0 0 70px rgba(201, 162, 76, .22); }
+.gk .lupa button, .lupa.lupa-gk button { width: 46px; height: 46px; display: grid; place-items: center; padding: 0; font-size: 1.7rem; line-height: 1; color: var(--gk-ouro-j);
+  background: rgba(11, 11, 14, .85); border: 1px solid var(--gk-ouro-velho-j); border-radius: 0; clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px); }
+.gk .lupa .lupa-seta, .lupa.lupa-gk .lupa-seta { width: 50px; height: 64px; font-size: 2.4rem; }
+.gk .lupa button:hover, .gk .lupa button:focus-visible, .lupa.lupa-gk button:hover, .lupa.lupa-gk button:focus-visible { background: var(--gk-ouro-j); color: var(--gk-noite-j); outline: none; }
+.gk .lupa .lupa-conta, .lupa.lupa-gk .lupa-conta { font-family: var(--gk-etiqueta); font-weight: 700; letter-spacing: .24em; color: var(--gk-ouro-j); }
+
+/* --- Mundo do Mago: noite na mata, moldura de pixel em degraus e brilho de magia --- */
+.mm .lupa, .lupa.lupa-mm { background: radial-gradient(ellipse at 50% 40%, rgba(19, 38, 30, .92), rgba(6, 10, 8, .97) 70%); }
+.mm .lupa img, .lupa.lupa-mm img { border: 0; border-radius: 0; image-rendering: auto;
+  box-shadow: 0 0 0 4px var(--mm-noite-j), 0 0 0 6px var(--mm-musgo-j), 0 0 0 10px var(--mm-noite-j), 0 0 0 12px var(--mm-borda-j), 0 0 46px rgba(159, 216, 255, .3); }
+.mm .lupa button, .lupa.lupa-mm button { width: 46px; height: 46px; display: grid; place-items: center; padding: 0; font-family: var(--mm-pixel-letra); font-size: 1.6rem; line-height: 1;
+  color: var(--mm-magia-j); background: rgba(12, 18, 16, .88); border: 0; border-radius: 0; clip-path: var(--mm-pixel); }
+.mm .lupa .lupa-seta, .lupa.lupa-mm .lupa-seta { width: 50px; height: 64px; font-size: 2.2rem; }
+.mm .lupa button:hover, .mm .lupa button:focus-visible, .lupa.lupa-mm button:hover, .lupa.lupa-mm button:focus-visible { background: var(--mm-magia-j); color: var(--mm-noite-j); outline: none; }
+.mm .lupa .lupa-conta, .lupa.lupa-mm .lupa-conta { font-family: var(--mm-pixel-letra); font-weight: 500; letter-spacing: .12em; color: var(--mm-magia-j); }
+
+/* Celular: um pouco menos de enfeite, para caber */
+@media (max-width: 600px) {
+  .gk-heroi h3, .gk-novo h3 { font-size: 1.6rem; }
+  .inicio .vitrine figcaption b { font-size: 1.12rem; }
+  .gk .lupa img, .lupa.lupa-gk img { box-shadow: 0 0 0 4px var(--gk-noite-j), 0 0 0 5px var(--gk-ouro-velho-j), 0 0 40px rgba(201, 162, 76, .2); }
+}
