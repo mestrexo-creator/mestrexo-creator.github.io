@@ -33,8 +33,7 @@
 <link rel="stylesheet" href="assets/movimento.css?v=1">
 <link rel="stylesheet" href="assets/efeitos.css?v=1">
 <link rel="stylesheet" href="assets/estilo-dos-jogos.css?v=1">
-<link rel="preload" as="image" type="image/webp" href="assets/fundos/tamboken-vertical-720.webp" media="(max-width: 860px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="assets/fundos/tamboken-1920.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="stylesheet" href="assets/capa-trailers.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,28 +91,77 @@
 </header>
 
 <main id="conteudo">
-  <!-- TOPO (15/12/2026): o TAMBOKEN em tela cheia, com o fundo novo. Os "dois mundos" antigos estão em sobras/2026-12-15-antes-fundos-novos/. -->
-  <section class="capa-in" aria-labelledby="t-capa">
-    <video class="capa-in-video" autoplay muted loop playsinline preload="metadata" poster="tamboken/video/trailer_bento_loop.jpg" aria-hidden="true">
-      <source src="tamboken/video/trailer_bento_loop.webm" type="video/webm">
-      <source src="tamboken/video/trailer_bento_loop.mp4" type="video/mp4">
-    </video>
+  <!-- TOPO (20/12/2026): os trailers dos três jogos lado a lado (pedido do Mestre X).
+       O topo anterior (TAMBOKEN em tela cheia) está em sobras/2026-12-20-antes-estilo-dos-jogos/.
+       Prévias curtas e sem som em assets/capa/ (8 s, feitas dos trailers); o trailer com som só carrega no clique.
+       Visual em assets/capa-trailers.css; funcionamento em assets/capa-trailers.js. -->
+  <section class="capa-tres" aria-labelledby="t-capa">
     <div class="envolve">
-      <div class="capa-in-texto">
-        <p class="capa-in-kicker">TAMBOKEN · Já no Google Play</p>
-        <h1 id="t-capa">Seis balas. <span>Uma lâmina.</span></h1>
-        <p class="capa-in-frase">Bento é o samurai xerife da Vila Poeira. Rebata balas com a espada e enfrente os chefes da Ferro-Sol no faroeste brasileiro.</p>
-        <div class="botoes">
-          <a class="botao" data-principal="tamboken" href="https://play.google.com/store/apps/details?id=com.tamboken.jogo" target="_blank" rel="noopener"
-             data-txt-teste="Quero testar|Teste fechado no Android"
-             data-txt-pre="Pré-registro|No Google Play"
-             data-txt-play="Comece de graça|No Google Play">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
-            <span><b>Comece de graça</b><small>No Google Play</small></span>
-          </a>
-          <a class="botao secundario" href="tamboken/"><span>Conhecer o TAMBOKEN<small>Vídeo, fotos e história</small></span></a>
-        </div>
+      <div class="ct-cabeca">
+        <p class="ct-kicker">Estúdio independente · Feito no Brasil</p>
+        <h1 id="t-capa">Mestre X <span>Jogos</span></h1>
+        <p class="ct-frase">Três jogos em 3D, feitos com Godot e Blender. Veja os trailers:</p>
       </div>
+      <ul class="ct-lista">
+      <li class="ct-cartao ct-tamboken">
+        <div class="ct-tela">
+          <video class="ct-video" muted loop playsinline preload="none" width="1280" height="720" poster="tamboken/video/trailer_30s_capa.jpg"
+                 data-previa="assets/capa/previa-tamboken.mp4" data-trailer="tamboken/video/trailer_30s.mp4" aria-hidden="true"></video>
+          <button class="ct-play" type="button" aria-label="Ver o trailer: TAMBOKEN (30 s, com som)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg><span>Ver o trailer <small>30 s</small></span>
+          </button>
+        </div>
+        <div class="ct-texto">
+          <p class="ct-estagio">Já no Google Play</p>
+          <h2 class="ct-nome">TAMBOKEN</h2>
+          <p class="ct-desc">Ação 3D no faroeste brasileiro, para celular.</p>
+          <div class="botoes">
+            <a class="botao secundario" href="tamboken/"><span>Conhecer TAMBOKEN</span></a>
+            <a class="botao" data-principal="tamboken" href="https://play.google.com/store/apps/details?id=com.tamboken.jogo" target="_blank" rel="noopener"
+               data-txt-teste="Quero testar|Teste fechado no Android"
+               data-txt-pre="Pré-registro|No Google Play"
+               data-txt-play="Comece de graça|No Google Play">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>
+              <span><b>Comece de graça</b><small>No Google Play</small></span>
+            </a>
+          </div>
+        </div>
+      </li>
+      <li class="ct-cartao ct-gk">
+        <div class="ct-tela">
+          <video class="ct-video" muted loop playsinline preload="none" width="1280" height="720" poster="golden-key/video/trailer_capa.jpg"
+                 data-previa="assets/capa/previa-golden-key.mp4" data-trailer="golden-key/video/trailer.mp4" aria-hidden="true"></video>
+          <button class="ct-play" type="button" aria-label="Ver o trailer: Golden Key (1 min 25 s, com som)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg><span>Ver o trailer <small>1 min 25 s</small></span>
+          </button>
+        </div>
+        <div class="ct-texto">
+          <p class="ct-estagio">Em produção</p>
+          <h2 class="ct-nome">Golden Key</h2>
+          <p class="ct-desc">Hack and slash 3D sombrio, para celular.</p>
+          <div class="botoes">
+            <a class="botao secundario" href="golden-key/"><span>Conhecer Golden Key</span></a>
+          </div>
+        </div>
+      </li>
+      <li class="ct-cartao ct-mago">
+        <div class="ct-tela">
+          <video class="ct-video" muted loop playsinline preload="none" width="1280" height="720" poster="mundo-do-mago/video/aranhas.jpg"
+                 data-previa="assets/capa/previa-mundo-do-mago.mp4" data-trailer="mundo-do-mago/video/aranhas.mp4" aria-hidden="true"></video>
+          <button class="ct-play" type="button" aria-label="Ver o trailer: Mundo do Mago (25 s, com som)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg><span>Ver o trailer <small>25 s</small></span>
+          </button>
+        </div>
+        <div class="ct-texto">
+          <p class="ct-estagio">Em criação · Para PC</p>
+          <h2 class="ct-nome">Mundo do Mago</h2>
+          <p class="ct-desc">Aventura de fantasia medieval em 3D.</p>
+          <div class="botoes">
+            <a class="botao secundario" href="mundo-do-mago/"><span>Conhecer Mundo do Mago</span></a>
+          </div>
+        </div>
+      </li>
+      </ul>
     </div>
   </section>
 
@@ -325,6 +373,7 @@
 <script src="config.js"></script>
 <script src="assets/site.js"></script>
 <script src="assets/efeitos.js?v=1"></script>
+<script src="assets/capa-trailers.js?v=1"></script>
 <script>
 // Início: o JOGO EM DESTAQUE do config.js vira a primeira faixa,
 // e a lista de novidades mostra os títulos mais novos do posts.txt.

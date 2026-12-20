@@ -201,3 +201,18 @@ test("fotos das páginas dos jogos", async ({ page }, info) => {
   await page.waitForTimeout(700);
   await foto("17-inicial-janela-da-oficina");
 });
+
+test("inicial: os trailers dos três jogos no topo", async ({ page }) => {
+  await page.goto("/");
+  const cartoes = page.locator(".capa-tres .ct-cartao");
+  await expect(cartoes).toHaveCount(3);
+  const video = cartoes.first().locator(".ct-video");
+  await cartoes.first().locator(".ct-play").click();
+  await expect(cartoes.first()).toHaveClass(/ct-tocando/);
+  await expect(video).toHaveAttribute("src", /trailer_30s\.mp4$/);
+  expect(await video.evaluate((v) => v.controls && !v.muted)).toBe(true);
+  // Só um toca por vez
+  await cartoes.nth(1).locator(".ct-play").click();
+  await expect(cartoes.nth(1)).toHaveClass(/ct-tocando/);
+  await expect(cartoes.first()).not.toHaveClass(/ct-tocando/);
+});
