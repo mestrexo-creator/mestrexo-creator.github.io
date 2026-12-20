@@ -82,7 +82,7 @@
 .mm .selo, .mm .mm-etapa, .mm .lt-data, .mm .ficha dt, .mm-steam {
   font-family: var(--mm-pixel-letra); font-weight: 500; letter-spacing: .08em; }
 .mm .selo { border-radius: 0; clip-path: var(--mm-pixel); border: 0; padding: 5px 14px; background: rgba(159, 216, 255, .12); }
-.mm-steam { border-style: solid; border-radius: 0; clip-path: var(--mm-pixel); border: 0; background: rgba(233, 196, 106, .1); }
+.mm-steam { border-radius: 0; clip-path: var(--mm-pixel); border: 0; background: rgba(233, 196, 106, .1); }
 /* Cartões e quadros: cantos em degrau de pixel */
 .mm-lugar, .mm-quadro, .mm-foto img, .mm-foto video { clip-path: var(--mm-pixel); border-radius: 0; }
 .mm-quadro b { font-family: var(--mm-letra); font-weight: 400; }
