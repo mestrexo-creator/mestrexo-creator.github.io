@@ -1,0 +1,1 @@
+Fotos do PR do estilo próprio do Golden Key e do Mundo do Mago e dos trailers no topo, tiradas pelo GitHub Actions no ramo melhoria/estilo-de-cada-jogo.
