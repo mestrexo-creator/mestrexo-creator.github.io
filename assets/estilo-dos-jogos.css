@@ -76,7 +76,8 @@
 .mm h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; text-shadow: 0 0 18px rgba(159, 216, 255, .18); }
 .mm .titulo-jogo { font-family: var(--mm-letra); font-weight: 400; font-size: clamp(2.8rem, 8.6vw, 5.4rem); line-height: 1.02;
   text-shadow: 0 3px 0 #000, 0 0 30px rgba(159, 216, 255, .35); }
-.mm .lema { font-family: var(--mm-letra); font-weight: 400; }
+/* A frase grande fica em letra comum (a uncial é para títulos curtos; frase longa nela cansa a vista) */
+.mm .lema { font-family: "Bitter", Georgia, serif; font-weight: 600; font-style: italic; }
 .mm-texto p:first-of-type::first-letter { font-family: var(--mm-letra); font-weight: 400; font-size: 3.4em; color: var(--mm-lume-j); text-shadow: 0 0 14px rgba(159, 216, 255, .4); }
 /* Etiquetas em letra de pixel */
 .mm .selo, .mm .mm-etapa, .mm .lt-data, .mm .ficha dt, .mm-steam {
