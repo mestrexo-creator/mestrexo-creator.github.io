@@ -1,0 +1,1 @@
+Fotos do PR "Efeitos do glossário na página inicial" (Issue #9), tiradas pelo GitHub Actions no ramo melhoria/efeitos-da-inicial antes de trocar o botão para "Comece de graça".
