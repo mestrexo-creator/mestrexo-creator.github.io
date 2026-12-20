@@ -142,6 +142,9 @@
         var atual = n;
         var caixa = document.createElement("div");
         caixa.className = "lupa";
+        // Janela no estilo do jogo: data-lupa="gk" ou "mm" (assets/estilo-dos-jogos.css).
+        var tema = gal.getAttribute("data-lupa");
+        if (tema) caixa.classList.add("lupa-" + tema);
         caixa.setAttribute("role", "dialog");
         caixa.setAttribute("aria-modal", "true");
         caixa.innerHTML = '<button type="button" class="lupa-fechar" aria-label="' + (ingles ? "Close" : "Fechar") + '">×</button>' +

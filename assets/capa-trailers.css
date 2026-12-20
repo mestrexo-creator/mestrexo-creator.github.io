@@ -1,0 +1,89 @@
+/* =====================================================================
+   TOPO DA PÁGINA INICIAL: OS TRAILERS DOS TRÊS JOGOS (20/12/2026)
+   No lugar da imagem de fundo esticada: um cartão por jogo, cada um com o
+   vídeo na proporção certa (16:9, nunca esticado), a moldura e a letra do jogo.
+   Computador: os três lado a lado, com prévias curtas e sem som rodando.
+   Celular: um cartão por vez, deslizando de lado, só a capa (nada baixa sozinho).
+   O trailer com som só carrega quando a pessoa toca em "Ver o trailer".
+   Carregado depois de efeitos.css e estilo-dos-jogos.css. JS: assets/capa-trailers.js.
+   ===================================================================== */
+.capa-tres { position: relative; padding: 46px 0 40px; border-bottom: 1px solid var(--linha, #2b2730); overflow: hidden;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(224, 112, 42, .18), transparent 45%),
+    radial-gradient(ellipse at 52% 0%, rgba(201, 162, 76, .12), transparent 45%),
+    radial-gradient(ellipse at 92% 0%, rgba(159, 216, 255, .14), transparent 45%),
+    linear-gradient(180deg, #141016, var(--fundo, #100e12) 70%); }
+.capa-tres .envolve { max-width: 1320px; }
+.ct-cabeca { text-align: center; margin: 0 auto 30px; max-width: 46rem; }
+.ct-kicker { margin: 0 0 8px; font-weight: 700; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--poeira, #f2c46b); }
+.capa-tres h1 { margin: 0; font-family: "Bitter", Georgia, serif; font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1; letter-spacing: .06em; text-transform: uppercase; color: #fff; text-shadow: 3px 3px 0 #000; }
+.capa-tres h1 span { color: var(--poeira, #f2c46b); }
+.ct-frase { margin: 12px 0 0; font-size: clamp(1rem, 1.8vw, 1.15rem); color: var(--texto-claro, #ece6dc); }
+
+.ct-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+.ct-cartao { position: relative; display: flex; flex-direction: column; min-width: 0;
+  background: linear-gradient(180deg, rgba(22, 19, 25, .92), rgba(9, 8, 11, .96));
+  border: 14px solid transparent; border-image: var(--moldura) 20 / 14px stretch; }
+.ct-tamboken { --moldura: url("estudio/moldura-cobre.svg"); --ct-cor: #f08a2e; }
+.ct-gk { --moldura: url("estudio/moldura-osso.svg"); --ct-cor: #c9a24c; }
+.ct-mago { --moldura: url("estudio/moldura-musgo.svg"); --ct-cor: #9fd8ff; }
+
+/* A tela do vídeo: sempre 16:9, o vídeo cobre sem esticar */
+.ct-tela { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+.ct-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+.ct-tela::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to top, rgba(0, 0, 0, .55), transparent 45%); transition: opacity 200ms var(--mv-entra, ease-out); }
+.ct-play { position: absolute; left: 12px; bottom: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px 8px 12px;
+  border: 1px solid var(--ct-cor); border-radius: 999px; background: rgba(10, 8, 12, .78); color: #fff; font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer;
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); transition: transform 180ms var(--mv-entra, ease-out), background-color 180ms var(--mv-entra, ease-out); }
+.ct-play svg { width: 20px; height: 20px; color: var(--ct-cor); }
+.ct-play small { font-weight: 400; opacity: .8; margin-left: 2px; }
+.ct-play:hover { background: rgba(10, 8, 12, .95); }
+.ct-play:active { transform: scale(.97); }
+.ct-play:focus-visible { outline: 3px solid var(--ct-cor); outline-offset: 2px; }
+.ct-cartao.ct-tocando .ct-play, .ct-cartao.ct-tocando .ct-tela::after { opacity: 0; pointer-events: none; }
+
+.ct-texto { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+.ct-estagio { align-self: flex-start; margin: 0 0 8px; padding: 2px 12px; font-size: .8rem; font-weight: 700; letter-spacing: .06em; border: 1px solid currentColor; border-radius: 20px; color: var(--ct-cor); }
+.ct-nome { margin: 0 0 6px; line-height: 1; color: #fff; }
+.ct-desc { margin: 0; color: var(--suave, #b3aa9d); font-size: .98rem; }
+.ct-texto .botoes { margin-top: auto; padding-top: 14px; gap: 10px; }
+.ct-texto .botao { padding: 10px 16px; font-size: .92rem; }
+
+/* Cada jogo com a sua letra (mesmas fontes do estilo-dos-jogos.css) */
+.ct-tamboken .ct-nome { font-family: "Rye", Georgia, serif; font-weight: 400; font-size: 2rem; color: #f2c46b; text-shadow: 2px 2px 0 #000; }
+.ct-gk .ct-nome { font-family: var(--gk-letra, "Cinzel", serif); font-weight: 800; font-size: 2.4rem; line-height: .95;
+  background: linear-gradient(180deg, #f0d48a 0%, #c9a24c 48%, #7a5a22 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 2px 0 #000); }
+.ct-gk .ct-estagio { font-family: var(--gk-etiqueta, "Cinzel", serif); text-transform: uppercase; letter-spacing: .14em; border-radius: 0; }
+.ct-mago .ct-nome { font-family: var(--mm-letra, "Cinzel", serif); font-weight: 400; font-size: 1.95rem; color: #e9c46a; text-shadow: 0 2px 0 #000, 0 0 18px rgba(159, 216, 255, .3); }
+.ct-mago .ct-estagio { font-family: var(--mm-pixel-letra, monospace); font-weight: 500; border: 0; border-radius: 0; clip-path: var(--mm-pixel); background: rgba(159, 216, 255, .14); padding: 4px 12px; }
+.ct-mago .botao { border-radius: 0; }
+.inicio .ct-mago .botao.secundario { color: #e9c46a; border-color: #e9c46a; box-shadow: 4px 4px 0 #2c4033; }
+.inicio .ct-gk .botao.secundario { color: #e3d7bd; border-color: #e3d7bd; box-shadow: 4px 4px 0 #3c4a57; border-radius: 0; }
+
+/* Entrada do topo (uma vez): cabeçalho e depois os cartões, 150 ms entre eles */
+@media (prefers-reduced-motion: no-preference) {
+  .js .ct-kicker, .js .capa-tres h1, .js .ct-frase, .js .ct-cartao { animation: ef-entra-topo 560ms var(--mv-entra) both; }
+  .js .capa-tres h1 { animation-delay: 110ms; }
+  .js .ct-frase { animation-delay: 220ms; }
+  .js .ct-cartao:nth-child(1) { animation-delay: 300ms; }
+  .js .ct-cartao:nth-child(2) { animation-delay: 450ms; }
+  .js .ct-cartao:nth-child(3) { animation-delay: 600ms; }
+}
+
+/* Tablet: os três ainda lado a lado, mais apertados */
+@media (max-width: 1100px) and (min-width: 861px) {
+  .ct-lista { gap: 16px; }
+  .ct-texto { padding: 14px 14px 16px; }
+  .ct-tamboken .ct-nome { font-size: 1.6rem; } .ct-gk .ct-nome { font-size: 2rem; } .ct-mago .ct-nome { font-size: 1.55rem; }
+  .ct-play span { font-size: .88rem; }
+}
+/* Celular: um cartão por vez, deslizando de lado (o próximo aparece na beirada) */
+@media (max-width: 860px) {
+  .capa-tres { padding: 30px 0 28px; }
+  .ct-cabeca { margin-bottom: 20px; padding: 0 4px; }
+  .ct-lista { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -20px; padding: 0 20px 10px; scrollbar-width: thin; }
+  .ct-cartao { flex: 0 0 86%; scroll-snap-align: center; }
+  .ct-texto .botoes { flex-direction: column; align-items: stretch; }
+  .ct-texto .botao { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .ct-lista { scroll-behavior: auto; } }
