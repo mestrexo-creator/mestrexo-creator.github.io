@@ -4,3 +4,4 @@ AGENTS.md: as regras como estavam (a seção 5 ganhou a exceção da entrada do 
 testes/site.spec.js: os testes como estavam (ganharam o teste dos efeitos).
 Para voltar: copie de volta para o lugar original.
 assets/site.js (copiado como site.js): a lupa passou a abrir também listas com data-lupa (a oficina da inicial).
+.github/workflows/qualidade.yml: a checagem como estava (ganhou o job Fotos para o PR, só quando roda à mão num ramo).

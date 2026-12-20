@@ -78,3 +78,34 @@ jobs:
         with:
           configPath: ./lighthouserc.json
           uploadArtifacts: true
+
+  # Fotos para o PR (AGENTS.md, seção 7): só quando alguém roda a checagem à mão num ramo.
+  # As fotos do computador e do celular vão para o ramo "fotos-previa" (só imagens, nunca vai para o ar).
+  fotos:
+    name: Fotos para o PR
+    if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test -g "fotos da" --reporter=list
+        env:
+          FOTOS_DIR: ${{ runner.temp }}/fotos
+      - name: Guardar as fotos no ramo fotos-previa
+        env:
+          RAMO: ${{ github.ref_name }}
+          TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/fotos"
+          printf 'Fotos do ramo %s, commit %s.\n' "$RAMO" "$GITHUB_SHA" > LEIA.txt
+          git init -q -b fotos-previa
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" add -A
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "Fotos de $RAMO"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/fotos-previa

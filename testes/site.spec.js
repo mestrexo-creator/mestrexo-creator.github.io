@@ -128,8 +128,13 @@ test("inicial com menos movimento: nada fica escondido nem rodando", async ({ pa
 
 // Fotos para o PR (AGENTS.md, seção 7): ficam anexadas no relatório do Playwright.
 test("fotos da inicial", async ({ page, isMobile }, info) => {
-  const foto = async (nome, opcoes = {}) =>
-    info.attach(nome, { body: await page.screenshot({ animations: "disabled", ...opcoes }), contentType: "image/png" });
+  // Com FOTOS_DIR (job "Fotos para o PR"), as fotos também viram arquivos: <pasta>/<computador|celular>-<nome>.png
+  const pasta = process.env.FOTOS_DIR;
+  const foto = async (nome, opcoes = {}) => {
+    const caminho = pasta ? `${pasta}/${info.project.name}-${nome}.png` : undefined;
+    const body = await page.screenshot({ animations: "disabled", path: caminho, ...opcoes });
+    await info.attach(nome, { body, contentType: "image/png" });
+  };
   await page.goto("/");
   await page.waitForLoadState("load");
   await page.waitForTimeout(1200);
