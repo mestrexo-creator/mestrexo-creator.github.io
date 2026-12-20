@@ -135,7 +135,7 @@
   // ---- Lupa das imagens ------------------------------------------------
   // Setas (e deslizar o dedo) passam para a próxima foto da mesma galeria.
   var ingles = (document.documentElement.lang || "").indexOf("en") === 0;
-  document.querySelectorAll(".galeria").forEach(function (gal) {
+  document.querySelectorAll(".galeria, [data-lupa]").forEach(function (gal) {
     var botoes = Array.prototype.slice.call(gal.querySelectorAll("button"));
     botoes.forEach(function (b, n) {
       b.addEventListener("click", function () {

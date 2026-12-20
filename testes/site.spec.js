@@ -90,3 +90,74 @@ test("formulário de testador está na página Participe", async ({ page }) => {
   await page.goto("/participe/");
   await expect(page.locator("[data-formulario] iframe")).toHaveAttribute("src", /docs\.google\.com\/forms/);
 });
+
+// ---- Efeitos da inicial (20/12/2026, glossário de efeitos) ----
+test("inicial: topo encolhe, faixa de novidades pausa, seções aparecem e a oficina abre na lupa", async ({ page }) => {
+  await page.goto("/");
+  const topo = page.locator(".topo");
+  await expect(topo).not.toHaveClass(/ef-rolou/);
+  await page.evaluate(() => window.scrollTo(0, 700));
+  await expect(topo).toHaveClass(/ef-rolou/);
+
+  const faixa = page.locator(".ef-faixa");
+  await expect(faixa.locator(".ef-faixa-lista").first()).toContainText("TAMBOKEN");
+  await expect(faixa).not.toContainText(/grátis/i);
+  const pausa = faixa.locator(".ef-faixa-pausa");
+  await pausa.click();
+  await expect(pausa).toHaveAttribute("aria-pressed", "true");
+  await expect(faixa).toHaveClass(/ef-parada/);
+
+  const cartao = page.locator(".vitrine li").first();
+  await cartao.scrollIntoViewIfNeeded();
+  await expect(cartao).toHaveClass(/ef-visto/);
+  await page.locator(".vitrine button").first().click();
+  const lupa = page.locator(".lupa[role=dialog]");
+  await expect(lupa).toBeVisible();
+  await expect(lupa.locator(".lupa-conta")).toHaveText(/^1 \/ 5$/);
+  await page.keyboard.press("Escape");
+  await expect(lupa).toBeHidden();
+});
+
+test("inicial com menos movimento: nada fica escondido nem rodando", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/");
+  await expect(page.locator(".ef-rv")).toHaveCount(0);
+  await expect(page.locator(".ef-faixa-lista[aria-hidden=true]")).toBeHidden();
+  await expect(page.locator(".ef-faixa-pausa")).toBeHidden();
+});
+
+// Fotos para o PR (AGENTS.md, seção 7): ficam anexadas no relatório do Playwright.
+test("fotos da inicial", async ({ page, isMobile }, info) => {
+  // Com FOTOS_DIR (job "Fotos para o PR"), as fotos também viram arquivos: <pasta>/<computador|celular>-<nome>.png
+  const pasta = process.env.FOTOS_DIR;
+  const foto = async (nome, opcoes = {}) => {
+    const caminho = pasta ? `${pasta}/${info.project.name}-${nome}.png` : undefined;
+    const body = await page.screenshot({ animations: "disabled", path: caminho, ...opcoes });
+    await info.attach(nome, { body, contentType: "image/png" });
+  };
+  await page.goto("/");
+  await page.waitForLoadState("load");
+  await page.waitForTimeout(1200);
+  await foto("01-topo");
+  await page.evaluate(() => window.scrollTo(0, document.querySelector(".ef-faixa").offsetTop - 140));
+  await page.waitForTimeout(900);
+  await foto("02-topo-encolhido-e-faixa");
+  await page.locator(".vitrine").scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollBy(0, -120));
+  await page.waitForTimeout(1200);
+  if (!isMobile) {
+    const fig = page.locator(".vitrine li").nth(1);
+    const caixa = await fig.boundingBox();
+    await page.mouse.move(caixa.x + caixa.width * 0.85, caixa.y + caixa.height * 0.2);
+    await page.waitForTimeout(500);
+  }
+  await foto("03-oficina" + (isMobile ? "" : "-hover-e-inclinacao"));
+  await page.locator(".vitrine button").nth(2).click();
+  await page.waitForTimeout(700);
+  await foto("04-lupa-da-oficina");
+  await page.keyboard.press("Escape");
+  // Rola a página inteira para tudo aparecer, depois a foto do todo.
+  for (let y = 0; y < 12000; y += 500) { await page.evaluate((v) => window.scrollTo(0, v), y); await page.waitForTimeout(120); }
+  await page.waitForTimeout(900);
+  await foto("05-pagina-inteira", { fullPage: true });
+});

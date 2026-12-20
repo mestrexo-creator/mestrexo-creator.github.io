@@ -1,0 +1,146 @@
+/* =====================================================================
+   EFEITOS DA PÁGINA INICIAL (20/12/2026)
+   Do "Glossário de efeitos do site Mestre X Jogos", na ordem sugerida:
+   topo fixo que encolhe -> entrada do topo -> parallax -> aparecer ao rolar
+   -> hover e borda acesa -> faixa de novidades -> inclinação e lupa da oficina.
+   Segue as regras de movimento do AGENTS.md (seção 5): só transform, translate,
+   scale, opacity e filter; entrada ease-out; hover e inclinação só no computador;
+   quem pede menos movimento recebe a página quieta (fim deste arquivo e o
+   bloco final do movimento.css). O JavaScript fica em assets/efeitos.js.
+   Carregar DEPOIS do movimento.css.
+   ===================================================================== */
+
+/* ---------- 4. Topo fixo que encolhe ao rolar ----------
+   O topo já era fixo (estilo.css). Ao rolar, ganha sombra e um vidro mais escuro
+   (camada que só muda de opacidade) e a marca encolhe um pouco. A altura não muda,
+   para a página não pular. */
+.topo::before { content: ""; position: absolute; inset: 0 0 -1px; z-index: -1; pointer-events: none; opacity: 0;
+  background: linear-gradient(180deg, rgba(8, 7, 10, .9), rgba(8, 7, 10, .78));
+  box-shadow: 0 1px 0 rgba(242, 196, 107, .28), 0 12px 30px rgba(0, 0, 0, .55);
+  transition: opacity 240ms var(--mv-entra); }
+.topo.ef-rolou::before { opacity: 1; }
+.topo .marca { display: inline-block; transform-origin: left center; transition: transform 240ms var(--mv-entra); }
+.topo.ef-rolou .marca { transform: scale(.9); }
+
+/* ---------- 6. Entrada do topo (uma vez, ao abrir) ----------
+   Faixa de cima, título, frase e botões entram em sequência, 150 ms entre eles. */
+@media (prefers-reduced-motion: no-preference) {
+  .js .capa-in-kicker, .js .capa-in h1, .js .capa-in-frase, .js .capa-in .botoes {
+    animation: ef-entra-topo 560ms var(--mv-entra) both; }
+  .js .capa-in h1 { animation-delay: 110ms; }
+  .js .capa-in-frase { animation-delay: 260ms; }
+  .js .capa-in .botoes { animation-delay: 410ms; }
+}
+@keyframes ef-entra-topo { from { opacity: 0; translate: 0 18px; filter: blur(3px); } }
+
+/* ---------- 3. Parallax ----------
+   Os fundos das faixas já ficam presos na tela (fundo-fixo.css). O vídeo do topo
+   desce a 70% da velocidade da rolagem (efeitos.js), só no computador. */
+.capa-in-video.ef-parallax { will-change: transform; }
+
+/* ---------- 2. Aparecer ao rolar (scroll reveal) ----------
+   O JavaScript só põe a classe .ef-rv quando tudo pode animar; sem JavaScript,
+   ou com menos movimento, nada fica escondido. Sobe 24 px e clareia em 600 ms, uma vez. */
+.ef-rv { opacity: 0; translate: 0 24px; }
+.ef-rv.ef-visto { opacity: 1; translate: 0 0;
+  transition: opacity 600ms var(--mv-entra), translate 600ms var(--mv-entra);
+  transition-delay: var(--ef-atraso, 0ms); }
+
+/* ---------- 1 e 8. Hover e borda acesa, na cor de cada jogo (só computador) ----------
+   Cartão cresce 3%, ganha brilho em volta (filter) e a borda acende (camada por cima
+   que só muda de opacidade). 200 ms. */
+.vitrine figure { --ef-cor: rgba(143, 179, 201, .75); }   /* oficina: personagens do Golden Key, cor gelo */
+.f-tamboken .clipe { --ef-cor: rgba(240, 138, 46, .85); } /* TAMBOKEN: pôr do sol */
+.mago-lugares li { --ef-cor: rgba(159, 216, 255, .7); }   /* Mundo do Mago: azul do céu */
+.passos li { --ef-cor: rgba(242, 196, 107, .7); }         /* convite: dourado do estúdio */
+.peca { --ef-cor: rgba(242, 196, 107, .55); }
+
+.vitrine figure, .clipe, .mago-lugares li, .passos li { position: relative; }
+.vitrine figure::after, .clipe::after, .mago-lugares li::after, .passos li::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
+  box-shadow: inset 0 0 0 2px var(--ef-cor), inset 0 0 22px var(--ef-cor);
+  transition: opacity 200ms var(--mv-entra); }
+.clipe::after { z-index: 1; }
+
+@media (hover: hover) and (pointer: fine) {
+  .vitrine figure, .mago-lugares li, .passos li, .peca {
+    transition: transform 200ms var(--mv-entra), scale 200ms var(--mv-entra), filter 200ms var(--mv-entra); }
+  .clipe video { transition: transform 260ms var(--mv-entra); }
+
+  .mago-lugares li:hover, .passos li:hover { scale: 1.03; filter: drop-shadow(0 0 12px var(--ef-cor)); }
+  .peca:hover { scale: 1.02; filter: drop-shadow(0 0 14px var(--ef-cor)); }
+  .clipe:hover video { transform: scale(1.04); }
+  .vitrine li:hover figure { filter: drop-shadow(0 0 14px var(--ef-cor)); }
+
+  .vitrine li:hover figure::after, .clipe:hover::after, .mago-lugares li:hover::after, .passos li:hover::after { opacity: 1; }
+}
+/* Teclado: a borda acende também no foco (vale no celular com teclado). */
+.vitrine figure:has(button:focus-visible)::after { opacity: 1; }
+.vitrine figure:has(button:focus-visible) { filter: drop-shadow(0 0 14px var(--ef-cor)); }
+
+/* ---------- 7. Inclinação dos cartões da oficina (card tilt), no máximo 6 graus ----------
+   efeitos.js põe --ef-rx e --ef-ry conforme o mouse; só no computador. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .vitrine li:hover figure {
+    transform: perspective(700px) rotateX(var(--ef-rx, 0deg)) rotateY(var(--ef-ry, 0deg)) scale(1.03); }
+  .vitrine figure.ef-mexendo { transition: transform 80ms linear, filter 200ms var(--mv-entra); }
+}
+
+/* ---------- 12. Lupa (lightbox) na oficina ----------
+   A foto de cada personagem virou botão: abre grande, com setas, deslizar e Esc (a lupa do site.js). */
+.vitrine[data-lupa] button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.vitrine[data-lupa] button img { display: block; }
+.vitrine[data-lupa] button:focus-visible { outline: 3px solid var(--poeira, #f2c46b); outline-offset: -3px; }
+
+/* ---------- 9. Faixa de novidades (marquee) ----------
+   Fina, lenta, para quando o mouse passa ou o dedo toca, e tem botão de pausar
+   (o movimento passa de 5 segundos). Com menos movimento, fica parada e quebra a linha. */
+.ef-faixa { position: relative; display: flex; align-items: center; background: #0b0a0d;
+  border-bottom: 1px solid var(--linha, #2b2730); border-top: 1px solid rgba(242, 196, 107, .22); }
+.ef-faixa-janela { flex: 1; min-width: 0; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.ef-faixa-trilho { display: flex; width: max-content; }
+.ef-faixa-lista { display: flex; flex: none; margin: 0; padding: 0; list-style: none; }
+.ef-faixa-lista li { display: flex; align-items: center; gap: 22px; padding: 11px 0 11px 22px; white-space: nowrap;
+  font-size: .9rem; font-weight: 700; letter-spacing: .04em; color: var(--texto-claro, #ece6dc); }
+.ef-faixa-lista li::after { content: "✦"; color: var(--poeira, #f2c46b); font-size: .8rem; }
+.ef-faixa-lista b { color: var(--poeira, #f2c46b); }
+.ef-faixa-lista .ef-gk b { color: var(--osso, #e3d7bd); }
+.ef-faixa-lista .ef-ancora b { color: var(--mar, #8cc4e6); }
+.ef-faixa-lista .ef-mago b { color: #9fd8ff; }
+.ef-faixa-pausa { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0 8px 0 4px;
+  border: 1px solid var(--linha, #2b2730); border-radius: 50%; background: transparent; color: var(--suave, #b3aa9d); cursor: pointer; }
+.ef-faixa-pausa:hover { color: #fff; }
+.ef-faixa-pausa svg { width: 14px; height: 14px; }
+.ef-faixa-pausa .ef-play, .ef-faixa.ef-parada .ef-faixa-pausa .ef-pause { display: none; }
+.ef-faixa.ef-parada .ef-faixa-pausa .ef-play { display: block; }
+.ef-faixa-pausa:active { transform: scale(.97); }
+/* Sem JavaScript: só a primeira lista, parada e quebrando a linha. */
+.ef-faixa-lista[aria-hidden="true"], .ef-faixa-pausa { display: none; }
+.js .ef-faixa-pausa { display: inline-flex; }
+.ef-faixa-lista { flex-wrap: wrap; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .js .ef-faixa-lista { flex-wrap: nowrap; }
+  .js .ef-faixa-lista[aria-hidden="true"] { display: flex; }
+  .js .ef-faixa-trilho { animation: ef-faixa-anda var(--ef-faixa-tempo, 46s) linear infinite; }
+  .js .ef-faixa:hover .ef-faixa-trilho, .js .ef-faixa:focus-within .ef-faixa-trilho,
+  .js .ef-faixa.ef-parada .ef-faixa-trilho, .js .ef-faixa.ef-tocando .ef-faixa-trilho { animation-play-state: paused; }
+}
+@keyframes ef-faixa-anda { to { transform: translateX(-50%); } }
+/* Menos movimento: a faixa fica parada, sem botão de pausar. */
+@media (prefers-reduced-motion: reduce) {
+  .js .ef-faixa-pausa { display: none; }
+  .ef-faixa-janela { -webkit-mask-image: none; mask-image: none; }
+}
+@media (max-width: 860px) {
+  .ef-faixa-lista li { font-size: .85rem; gap: 18px; padding-left: 18px; }
+}
+
+/* ---------- Quem pede menos movimento: nada esconde, nada mexe ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .ef-rv { opacity: 1; translate: none; }
+  .topo .marca, .topo.ef-rolou .marca { transform: none; }
+  .capa-in-video.ef-parallax { transform: none !important; }
+}

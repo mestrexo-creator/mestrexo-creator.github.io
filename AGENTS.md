@@ -40,6 +40,7 @@ O site é estático (HTML, CSS e JavaScript puro, sem build) e é publicado pelo
 | Nome do estúdio e links das lojas (Play Store, teste fechado, formulário) | `config.js` (o único arquivo que o dono mexe sozinho) |
 | Funções do site | `assets/site.js` |
 | Movimento e carregamento (esqueleto, fade, lupa, troca de página) | `assets/movimento.css` e `assets/movimento.js` |
+| Efeitos da página inicial (topo que encolhe, entrada do topo, parallax, aparecer ao rolar, hover, borda acesa, inclinação, faixa de novidades) | `assets/efeitos.css` e `assets/efeitos.js` |
 | Estilos | `assets/estilo.css`, `assets/inicio.css` e o `.css` da pasta de cada jogo |
 | Novidades | `novidades/posts.txt` e `en/novidades/posts.txt` |
 | Páginas em inglês | `en/` (toda mudança de texto em PT precisa do par em EN) |
@@ -53,6 +54,8 @@ Siga a skill [design-motion-principles](https://github.com/kylezantos/design-mot
 - Entrada: ease-out `cubic-bezier(0.22, 1, 0.36, 1)`, 200 a 400 ms. Saída mais curta e mais sutil que a entrada. Progresso e esqueleto: `linear`.
 - Nada começa de `scale(0)` (use 0.9 ou mais). Toque em botão: `scale(0.97)`.
 - Sem animação de entrada em títulos, parágrafos e menu fixos. Sem pulso ou brilho em loop sem motivo.
+  - Exceção (20/12/2026, glossário de efeitos): o topo da página inicial entra uma vez ao abrir (faixa de cima, título, frase e botões, 150 ms entre eles), e a faixa de novidades corre devagar, com botão de pausar.
+- Nomes dos efeitos e onde cada um entra: ver o cabeçalho de `assets/efeitos.css`. Hover e inclinação só no computador (`(hover: hover) and (pointer: fine)`).
 - Toda animação some com `prefers-reduced-motion: reduce`.
 - Imagem principal da página (a do topo) **nunca** usa `loading="lazy"`; ela usa `fetchpriority="high"`. As outras imagens usam `loading="lazy"` e `decoding="async"`, com `width`/`height` ou `aspect-ratio` para a página não pular.
 - Conteúdo carregado por JavaScript mostra esqueleto (skeleton) enquanto chega.
