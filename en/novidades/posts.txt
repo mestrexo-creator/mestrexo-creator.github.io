@@ -7,6 +7,19 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 22, 2026 | Mundo do Mago: rivers, waterfalls and music on the page
+jogo: mundo-do-mago
+The **Mundo do Mago** page has grown! It now has **eight videos**, all **with sound**, recorded in the game or in Blender.
+
+[video: ../../mundo-do-mago/video/rios-montanhas.mp4]
+
+What's new:
+- **Rivers, mountains and waterfalls:** a trip through the landscape, with tall mountains and water running across the map.
+- **The videos now have sound**, and the music steps aside while a video plays.
+- **♪ Music button:** tap it in the corner of the page to hear the game's theme while you look around.
+
+Everything is still in the works. Watch the videos and turn on the music on the [Mundo do Mago page](../mundo-do-mago/).
+
 === Dec 21, 2026 | Golden Key: the Crypt got new walls
 jogo: golden-key
 Golden Key's **Crypt** is getting a new look! The rooms are now built with a **kit of stone pieces**: walls, pillars, arches, niches and broken wall chunks that snap together like blocks.

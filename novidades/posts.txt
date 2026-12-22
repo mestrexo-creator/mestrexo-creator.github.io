@@ -28,6 +28,19 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 22/12/2026 | Mundo do Mago: rios, cachoeiras e música na página
+jogo: mundo-do-mago
+A página do **Mundo do Mago** cresceu! Agora são **oito vídeos**, todos **com som**, gravados no jogo ou no Blender.
+
+[video: ../mundo-do-mago/video/rios-montanhas.mp4]
+
+O que chegou:
+- **Rios, montanhas e cachoeiras:** um passeio pela paisagem, com as montanhas altas e a água descendo pelo mapa.
+- **Os vídeos ganharam som**, e a música dá licença enquanto um vídeo toca.
+- **Botão ♪ Música:** aperte no cantinho da página para ouvir o tema do jogo enquanto passeia por ela.
+
+Tudo ainda está em criação. Veja os vídeos e ligue a música na [página do Mundo do Mago](../mundo-do-mago/).
+
 === 21/12/2026 | Golden Key: a Cripta ganhou paredes novas
 jogo: golden-key
 A **Cripta** do Golden Key está mudando de cara! As salas agora são montadas com um **kit de peças de pedra**: paredes, pilastras, arcos, nichos e pedaços de parede quebrada que se encaixam como blocos.
