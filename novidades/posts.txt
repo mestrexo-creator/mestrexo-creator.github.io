@@ -28,6 +28,18 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 21/12/2026 | Golden Key: a Cripta ganhou paredes novas
+jogo: golden-key
+A **Cripta** do Golden Key está mudando de cara! As salas agora são montadas com um **kit de peças de pedra**: paredes, pilastras, arcos, nichos e pedaços de parede quebrada que se encaixam como blocos.
+
+- As paredes ficaram com **tijolo de pedra de verdade**, cantos com pilastras e portas em arco.
+- Cada sala pode ter um jeito diferente sem perder o clima **escuro e sombrio** da masmorra.
+- As primeiras salas já foram refeitas e **aprovadas**, e as próximas estão sendo montadas.
+
+[foto: fotos/golden-key-cripta-paredes-novas.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular.
+
 === 18/12/2026 | TAMBOKEN 0.61: coiote mecânico e boiada de lata
 jogo: tamboken
 Novidade fresquinha na oficina: os bichos do TAMBOKEN ganharam um jeito **de máquina**!

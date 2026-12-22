@@ -7,6 +7,18 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 21, 2026 | Golden Key: the Crypt got new walls
+jogo: golden-key
+Golden Key's **Crypt** is getting a new look! The rooms are now built with a **kit of stone pieces**: walls, pillars, arches, niches and broken wall chunks that snap together like blocks.
+
+- The walls now have **real stone bricks**, pillar corners and arched doorways.
+- Every room can look different without losing the dungeon's **dark, grim** mood.
+- The first rooms have already been rebuilt and **approved**, and the next ones are being put together.
+
+[foto: ../../novidades/fotos/golden-key-cripta-paredes-novas.jpg]
+
+Golden Key (working title) is still **in production**, made for phones.
+
 === Dec 18, 2026 | TAMBOKEN 0.61: a mechanical coyote and a tin cattle herd
 jogo: tamboken
 Fresh from the workshop: TAMBOKEN's critters got a **machine** makeover!
