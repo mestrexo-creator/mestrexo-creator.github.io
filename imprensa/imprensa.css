@@ -1,0 +1,38 @@
+/* Kit de imprensa (/imprensa/ e /en/imprensa/). Usa as placas e botões de assets/estudio.css. */
+.kit-capa { padding: 56px 0 24px; }
+.kit-capa h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); color: var(--ouro); margin: 0 0 .35em; }
+.kit-intro { max-width: 760px; font-size: 1.08rem; }
+.kit-indice { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.kit-indice a { display: inline-block; padding: 7px 14px; border: 1px solid var(--ouro-2); border-radius: 999px; text-decoration: none; }
+.kit-jogo { padding: 48px 0; border-top: 1px solid rgba(201, 162, 76, .25); }
+.kit-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+.kit-texto { padding: 26px 28px; }
+.kit-texto h3 { font-size: 1.1rem; margin-top: 18px; }
+.kit-texto h3:first-child { margin-top: 0; }
+.kit-texto blockquote { margin: 0 0 6px; padding: 12px 16px; border-left: 3px solid var(--ouro-2); background: rgba(0, 0, 0, .28); border-radius: 0 6px 6px 0; }
+.kit-texto ul { margin: 6px 0 0; padding-left: 20px; }
+.kit-texto li { margin: 4px 0; }
+.kit-ficha { margin: 0 0 22px; padding: 18px 22px; }
+.kit-ficha dl { margin: 0; display: grid; gap: 10px; }
+.kit-ficha dt { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ouro-2); }
+.kit-ficha dd { margin: 0; overflow-wrap: anywhere; }
+.kit-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border-radius: 8px; }
+.kit-nota { font-size: .88rem; opacity: .8; margin: 8px 0 0; }
+.kit-baixar { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.kit-baixar .botao { font-size: .85rem; padding: 10px 16px; }
+.kit-fotos { list-style: none; padding: 0; margin: 32px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.kit-fotos img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; }
+.kit-fotos.quadradas { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.kit-fotos.quadradas img { aspect-ratio: 1 / 1; }
+.kit-fotos a { display: block; transition: transform .2s cubic-bezier(0.22, 1, 0.36, 1); }
+.kit-fotos a:hover { transform: translateY(-2px); }
+.kit-gk h2 { color: #d8c79a; }
+.kit-contato { padding: 48px 0 72px; }
+.kit-contato-caixa { max-width: 820px; padding: 26px 28px; }
+@media (max-width: 860px) {
+  .kit-cols { grid-template-columns: 1fr; }
+  .kit-fotos { grid-template-columns: repeat(2, 1fr); }
+  .kit-fotos.quadradas { grid-template-columns: repeat(2, 1fr); }
+  .kit-texto, .kit-contato-caixa { padding: 22px 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .kit-fotos a { transition: none; } .kit-fotos a:hover { transform: none; } }
