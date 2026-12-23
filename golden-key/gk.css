@@ -156,3 +156,9 @@ button.botao { font: inherit; cursor: pointer; display: inline-flex; align-items
 .gk .faq details { border-bottom-color: var(--gk-borda); }
 .gk .faq summary::after { color: var(--gk-ouro); }
 .gk .faq details p { color: var(--gk-suave); }
+
+/* Abertura do pergaminho na seção da história (23/12/2026) */
+.gk-abertura { margin-top: 28px; }
+.gk-abertura figure { margin: 0 auto; max-width: 900px; }
+.gk-abertura video { width: 100%; height: auto; display: block; border: 1px solid #3c3943; background: #000; }
+.gk-abertura figcaption { margin-top: 10px; font-size: .92rem; color: var(--gk-suave); text-align: center; }
