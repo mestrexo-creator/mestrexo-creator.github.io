@@ -64,4 +64,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/mundo-do-mago/"/>
   </url>
   <url><loc>https://mestrexo-creator.github.io/bastidores/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://mestrexo-creator.github.io/imprensa/</loc><lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/imprensa/"/>
+  </url>
+  <url><loc>https://mestrexo-creator.github.io/en/imprensa/</loc><lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mestrexo-creator.github.io/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mestrexo-creator.github.io/en/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mestrexo-creator.github.io/imprensa/"/>
+  </url>
 </urlset>
