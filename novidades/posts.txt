@@ -28,6 +28,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 23/12/2026 | Golden Key: a Cripta agora é breu de verdade
+jogo: golden-key
+A **Cripta** do Golden Key ficou muito mais assustadora. Agora tudo começa **apagado**: tochas, braseiros, velas e até a fogueira. É o herói que vai **acendendo o caminho** com a tocha na mão, e o fogo que ele acende continua aceso.
+
+- **Breu total:** sem a tocha, não se vê quase nada. E a luz não atravessa mais as paredes.
+- **Fogo novo:** a fogueira foi refeita e as tochas de parede ganharam uma chama viva.
+- **Pedra nova em tudo:** os corredores e as salas do primeiro andar já estão montados com o kit de peças de pedra.
+- **Lugares cavados e desabados:** algumas salas agora parecem cavadas na terra, como a catacumba e o ossuário, e outras têm um canto que desabou.
+- **Mortos-vivos mais sombrios:** os esqueletos perderam aquele brilho de plástico.
+- **Câmera limpa:** o inimigo que entra na frente da câmera fica meio transparente, para você não perder o herói de vista.
+
+[foto: fotos/golden-key-cripta-ossuario-no-breu.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular.
+
 === 22/12/2026 | Mundo do Mago: rios, cachoeiras e música na página
 jogo: mundo-do-mago
 A página do **Mundo do Mago** cresceu! Agora são **oito vídeos**, todos **com som**, gravados no jogo ou no Blender.

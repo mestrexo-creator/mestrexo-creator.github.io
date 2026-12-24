@@ -7,6 +7,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 23, 2026 | Golden Key: the Crypt is now truly pitch dark
+jogo: golden-key
+The Golden Key **Crypt** just got a lot scarier. Everything now starts **unlit**: torches, braziers, candles and even the bonfire. The hero **lights the way** with the torch in hand, and every fire he lights stays lit.
+
+- **Pitch dark:** without the torch you can barely see anything. And light no longer passes through walls.
+- **New fire:** the bonfire was rebuilt and the wall torches got a lively flame.
+- **New stone everywhere:** the corridors and rooms of the first floor are now built with the stone piece kit.
+- **Dug-out and collapsed places:** some rooms now look dug into the earth, like the catacomb and the ossuary, and others have a corner that caved in.
+- **Darker undead:** the skeletons lost that plastic shine.
+- **Clear camera:** an enemy that gets in front of the camera turns half transparent, so you never lose sight of the hero.
+
+[foto: ../../novidades/fotos/golden-key-cripta-ossuario-no-breu.jpg]
+
+Golden Key (working title) is still **in production**, made for mobile.
+
 === Dec 22, 2026 | Mundo do Mago: rivers, waterfalls and music on the page
 jogo: mundo-do-mago
 The **Mundo do Mago** page has grown! It now has **eight videos**, all **with sound**, recorded in the game or in Blender.
