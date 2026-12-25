@@ -7,6 +7,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 24, 2026 | Golden Key: arches that collapse and the Crypt's second floor
+jogo: golden-key
+The Golden Key **Crypt** got one more floor with a new look, and now you can **bring stone down** in the middle of a fight.
+
+- **Breakable arches:** the corridor arches are now real stone. A strong blow or a strong spell from the hero brings an arch down, and bosses can do it too. Common enemies can't.
+- **Second floor done:** every room on the lower floor is built, each one with its own style.
+- **Castle courtyard:** one of the rooms became a courtyard with guard towers, a battlement wall and a raised portcullis.
+- **Duel arena:** another became an ancient arena, made for one-on-one fights.
+- **Corridors with a story:** the second-floor corridors are getting the new stone, with chains on the walls, roots on the ceiling and marks on the floor.
+- **A livelier village:** the villagers now walk with their feet firmly on the ground, no sliding, and go around things instead of walking through them.
+
+[foto: ../../novidades/fotos/golden-key-cripta-patio-de-castelo.jpg]
+
+Golden Key (working title) is still **in production**, made for mobile.
+
 === Dec 23, 2026 | Golden Key: the Crypt is now truly pitch dark
 jogo: golden-key
 The Golden Key **Crypt** just got a lot scarier. Everything now starts **unlit**: torches, braziers, candles and even the bonfire. The hero **lights the way** with the torch in hand, and every fire he lights stays lit.

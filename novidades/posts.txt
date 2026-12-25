@@ -28,6 +28,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 24/12/2026 | Golden Key: arcos que desabam e o segundo andar da Cripta
+jogo: golden-key
+A **Cripta** do Golden Key ganhou mais um andar de cara nova, e agora dá para **derrubar pedra** no meio da luta.
+
+- **Arcos que quebram:** os arcos dos corredores viraram pedra de verdade. Um golpe forte ou uma magia forte do herói derruba o arco, e os chefes também derrubam. Inimigo comum não consegue.
+- **Segundo andar pronto:** todas as salas do andar de baixo estão montadas, cada uma com o seu jeito.
+- **Pátio de castelo:** uma das salas virou um pátio com guaritas, muralha com ameias e grade levadiça.
+- **Arena de duelo:** outra virou uma arena antiga, feita para luta de um contra um.
+- **Corredores com história:** os corredores do segundo andar estão recebendo a pedra nova, com correntes na parede, raízes no teto e marcas no chão.
+- **Vila mais viva:** os moradores agora andam com o pé firme no chão, sem deslizar, e desviam das coisas em vez de atravessar.
+
+[foto: fotos/golden-key-cripta-patio-de-castelo.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular.
+
 === 23/12/2026 | Golden Key: a Cripta agora é breu de verdade
 jogo: golden-key
 A **Cripta** do Golden Key ficou muito mais assustadora. Agora tudo começa **apagado**: tochas, braseiros, velas e até a fogueira. É o herói que vai **acendendo o caminho** com a tocha na mão, e o fogo que ele acende continua aceso.
