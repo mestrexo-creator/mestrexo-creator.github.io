@@ -28,6 +28,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 26/12/2026 | Golden Key: o Minotauro e o Rei Esqueleto prontos para a briga
+jogo: golden-key
+Os chefes da **Cripta** do Golden Key estão ficando prontos, e dois deles já têm a luta fechada: o **Minotauro** e o **Rei Esqueleto**.
+
+- **Minotauro com corpo próprio:** ele ganhou **28 movimentos** feitos só para ele, como o tapão, a chifrada e a esmagada com os dois braços.
+- **Ele se defende:** são 10 golpes e 3 fases. Ele levanta a guarda, desvia e revida. Para abrir a guarda, só com golpe pesado.
+- **Rei Esqueleto em 3 fases:** ele grita, chama a guarda e, na fúria, bate no chão e solta uma onda.
+- **Salão do trono aceso:** é o lugar iluminado no meio do breu, com tochas, velas e lustres queimando.
+- **Imagem mais limpa:** o jogo deixou o visual pixelado de lado, e agora dá para ver melhor a pedra, o ferro e os rostos.
+- **Inimigos mais espertos:** os goblins dão a volta de lado, fingem o ataque e pulam para trás. Os slimes agora andam aos pulos e se esparramam no chão.
+
+[foto: fotos/golden-key-minotauro-luta.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular.
+
 === 24/12/2026 | Golden Key: arcos que desabam e o segundo andar da Cripta
 jogo: golden-key
 A **Cripta** do Golden Key ganhou mais um andar de cara nova, e agora dá para **derrubar pedra** no meio da luta.

@@ -7,6 +7,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 26, 2026 | Golden Key: the Minotaur and the Skeleton King are ready to fight
+jogo: golden-key
+The bosses of the Golden Key **Crypt** are coming together, and two of them now have their fights done: the **Minotaur** and the **Skeleton King**.
+
+- **A Minotaur with his own moves:** he got **28 animations** made just for him, like the big slap, the horn attack and the two-armed smash.
+- **He defends himself:** 10 attacks and 3 phases. He raises his guard, dodges and strikes back. Only a heavy blow breaks his guard.
+- **Skeleton King in 3 phases:** he screams, calls his guards and, in his fury, hits the ground and sends out a wave.
+- **A throne room full of fire:** it is the bright place in the middle of the dark, with torches, candles and chandeliers burning.
+- **A cleaner image:** the game left the pixelated look behind, and now you can see the stone, the iron and the faces better.
+- **Smarter enemies:** goblins circle around you sideways, fake attacks and jump back. Slimes now move by hopping and splat on the floor.
+
+[foto: ../../novidades/fotos/golden-key-minotauro-luta.jpg]
+
+Golden Key (working title) is still **in production**, made for mobile.
+
 === Dec 24, 2026 | Golden Key: arches that collapse and the Crypt's second floor
 jogo: golden-key
 The Golden Key **Crypt** got one more floor with a new look, and now you can **bring stone down** in the middle of a fight.
