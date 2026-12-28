@@ -7,6 +7,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 27, 2026 | Golden Key: the treasure room and a new dark fantasy look
+jogo: golden-key
+The Golden Key **Crypt** is being redrawn with a new look, in **dark fantasy pixel art**: true blacks, strong colors and fire as the one warm spot. The new look is still being put together, room by room, and these parts are already **approved**:
+
+- **The King's Treasure:** a door of braided gold, two stone kings standing guard, shelves up to the ceiling and coins spilling from the corners.
+- **The Deep Stairway:** a landing over the abyss, with a spiral shaft on one side and a bridge on the other.
+- **The Chamber of Niches:** carved moss-green stone and puddles that reflect the torchlight.
+- **A map covered in fog:** it starts hidden and opens up as you walk.
+- **New menus:** the health bar and the menus now share the same style.
+- **Livelier rats:** their feet stay firm on the ground, they go from a walk to a gallop, and their spine, mouth and tail all move.
+
+[foto: ../../novidades/fotos/golden-key-sala-do-tesouro.jpg]
+
+Golden Key (working title) is still **in production**, made for mobile.
+
 === Dec 26, 2026 | Golden Key: the Minotaur and the Skeleton King are ready to fight
 jogo: golden-key
 The bosses of the Golden Key **Crypt** are coming together, and two of them now have their fights done: the **Minotaur** and the **Skeleton King**.

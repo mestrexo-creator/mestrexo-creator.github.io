@@ -28,6 +28,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 27/12/2026 | Golden Key: a sala do tesouro e um visual novo de fantasia sombria
+jogo: golden-key
+A **Cripta** do Golden Key está sendo redesenhada com um visual novo, em **pixel art de fantasia sombria**: preto de verdade, cores fortes e o fogo como ponto quente. O visual ainda está em fase de montagem, sala por sala, e estas partes já foram **aprovadas**:
+
+- **Tesouro do Rei:** uma porta de ouro trançado, dois reis de pedra de guarda, prateleiras até o teto e moedas escorrendo pelos cantos.
+- **Escadaria Funda:** um patamar sobre o abismo, com um poço em caracol de um lado e uma ponte do outro.
+- **Câmara dos Nichos:** pedra verde-musgo entalhada e poças que refletem a luz da tocha.
+- **Mapa com neblina:** ele começa escondido e vai abrindo conforme você anda.
+- **Menus novos:** a barra de vida e os menus entraram no mesmo estilo.
+- **Ratos mais vivos:** agora eles pisam firme, passam do passo ao galope e mexem a coluna, a boca e o rabo.
+
+[foto: fotos/golden-key-sala-do-tesouro.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular.
+
 === 26/12/2026 | Golden Key: o Minotauro e o Rei Esqueleto prontos para a briga
 jogo: golden-key
 Os chefes da **Cripta** do Golden Key estão ficando prontos, e dois deles já têm a luta fechada: o **Minotauro** e o **Rei Esqueleto**.
