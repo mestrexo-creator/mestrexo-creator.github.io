@@ -7,6 +7,20 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 28, 2026 | Golden Key: the Labyrinth Hall turned purple
+jogo: golden-key
+The **Minotaur's** home has a brand new face! Golden Key's **dark fantasy** look has reached three more rooms of the **Crypt**:
+
+- **The Labyrinth Hall:** purple stone, a labyrinth drawn on the floor, red banners with a bull's head, balconies, chains and baskets of fire. And watch out in the fight: the pillars break and the wooden beam comes down with them.
+- **The East Gallery:** a double gate of red copper, 14 colorful coats of arms on the walls and a diamond-patterned floor. Light the middle torch and the two braziers catch fire right after.
+- **The Altar Room:** a huge portal of purple stone and a trail of orange embers running through the cracks in the floor.
+
+With the fires out, it is all still **pitch black**.
+
+[foto: ../../novidades/fotos/golden-key-salao-do-labirinto.jpg]
+
+Golden Key (working title) is still **in production**, made for mobile.
+
 === Dec 27, 2026 | Golden Key: the treasure room and a new dark fantasy look
 jogo: golden-key
 The Golden Key **Crypt** is being redrawn with a new look, in **dark fantasy pixel art**: true blacks, strong colors and fire as the one warm spot. The new look is still being put together, room by room, and these parts are already **approved**:

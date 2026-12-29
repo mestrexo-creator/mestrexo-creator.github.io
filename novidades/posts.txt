@@ -28,6 +28,20 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 28/12/2026 | Golden Key: o Salão do Labirinto ficou roxo
+jogo: golden-key
+A casa do **Minotauro** está de cara nova! O visual de **fantasia sombria** do Golden Key chegou a mais três salas da **Cripta**:
+
+- **Salão do Labirinto:** pedra roxa, um labirinto desenhado no chão, estandartes vermelhos com cabeça de touro, sacadas, correntes e cestos de fogo. E cuidado na briga: a pilastra quebra e a viga de madeira cai junto.
+- **Galeria Leste:** um portão duplo de cobre vermelho, 14 escudos de armas coloridos nas paredes e chão de losangos. Acenda a tocha do meio e os dois braseiros acendem logo depois.
+- **Sala do Altar:** um portal enorme de pedra púrpura e um caminho de brasa laranja que corre pelas fendas do chão.
+
+Com o fogo apagado, continua tudo no **breu**.
+
+[foto: fotos/golden-key-salao-do-labirinto.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular.
+
 === 27/12/2026 | Golden Key: a sala do tesouro e um visual novo de fantasia sombria
 jogo: golden-key
 A **Cripta** do Golden Key está sendo redesenhada com um visual novo, em **pixel art de fantasia sombria**: preto de verdade, cores fortes e o fogo como ponto quente. O visual ainda está em fase de montagem, sala por sala, e estas partes já foram **aprovadas**:
