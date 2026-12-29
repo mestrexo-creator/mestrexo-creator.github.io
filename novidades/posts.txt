@@ -28,6 +28,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 29/12/2026 | TAMBOKEN 0.61 já está na Google Play
+jogo: tamboken
+A versão **0.61** do TAMBOKEN saiu da oficina e já está na **Google Play**. Se você já tem o jogo, é só atualizar.
+
+O que chegou:
+- **Bichos de lata:** o coiote e a boiada agora são robôs, com vapor e parafusos voando.
+- **Saloon reformado**, com falas novas dubladas.
+- **Mapa bem mais rápido** para abrir.
+- **Incline o celular** e veja o mapa se mexer.
+- **Conserto:** inimigos que caíam ou deslizavam foram arrumados.
+
+[foto: ../tamboken/imagens/10_mapa_baia.jpg]
+
+[Veja o TAMBOKEN na Google Play](https://play.google.com/store/apps/details?id=com.tamboken.jogo)
+
 === 28/12/2026 | Golden Key: o Salão do Labirinto ficou roxo
 jogo: golden-key
 A casa do **Minotauro** está de cara nova! O visual de **fantasia sombria** do Golden Key chegou a mais três salas da **Cripta**:

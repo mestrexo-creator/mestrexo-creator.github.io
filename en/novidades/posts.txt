@@ -7,6 +7,21 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 29, 2026 | TAMBOKEN 0.61 is now on Google Play
+jogo: tamboken
+TAMBOKEN version **0.61** has left the workshop and is now on **Google Play**. If you already have the game, just update it.
+
+What's new:
+- **Tin critters:** the coyote and the cattle herd are now robots, with steam and bolts flying.
+- **Remodeled saloon**, with new voiced lines.
+- **Much faster map** loading.
+- **Tilt your phone** and watch the map move.
+- **Fixed:** enemies that used to fall or slide.
+
+[foto: ../../tamboken/imagens/10_mapa_baia.jpg]
+
+[See TAMBOKEN on Google Play](https://play.google.com/store/apps/details?id=com.tamboken.jogo)
+
 === Dec 28, 2026 | Golden Key: the Labyrinth Hall turned purple
 jogo: golden-key
 The **Minotaur's** home has a brand new face! Golden Key's **dark fantasy** look has reached three more rooms of the **Crypt**:
