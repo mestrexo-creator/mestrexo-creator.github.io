@@ -7,6 +7,20 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 30, 2026 | Golden Key: new colors in the Crypt and a livelier Ryzen
+jogo: golden-key
+The Golden Key **Crypt** has been through another round of painting! No single color rules a room anymore: each material has its own tone, always **dark**, showing up only near the fire.
+
+- **Five rooms with new colors:** the Bonfire Chapel, the Sarcophagus Chamber, the King's Treasury, the East Gallery and the Labyrinth Hall, which is no longer all purple.
+- **3D coins** scattered around the King's Treasury.
+- **A lower bonfire in the Chapel:** candles, wall torches and the torch in your hand now light the way.
+
+Our hero **Ryzen** has changed too: a redesigned outfit, new hair and neck, and now he **blinks, moves his mouth when he talks and looks angry** in a fight.
+
+[foto: ../../novidades/fotos/golden-key-tesouro-cores-novas.jpg]
+
+Golden Key (working title) is still **in production**, designed for mobile, and this new look is still being put together.
+
 === Dec 29, 2026 | TAMBOKEN 0.61 is now on Google Play
 jogo: tamboken
 TAMBOKEN version **0.61** has left the workshop and is now on **Google Play**. If you already have the game, just update it.
