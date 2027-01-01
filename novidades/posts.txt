@@ -28,6 +28,18 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 31/12/2026 | Golden Key: o Salão dos Sarcófagos e um terceiro andar a caminho
+jogo: golden-key
+Último dia do ano, e a **Cripta** do Golden Key não para de crescer!
+
+- **Salão dos Sarcófagos com cores novas:** o azul que tomava conta da sala saiu. Agora tem parede cinza e parda com musgo no rodapé, chão de lajes misturadas, colunas caídas de pedra rosada e um braseiro em brasa baixa.
+- **Visual desenhado virou o padrão:** o estilo pixelizado de fantasia sombria que você vem acompanhando aqui agora é o visual oficial do jogo. Quem preferir outro pode trocar nas configurações.
+- **Terceiro andar em construção:** já dá para descer uma escadaria larga e andar por um labirinto de passagens. Por enquanto é quase tudo pedra lisa: a decoração e os inimigos vêm depois.
+
+[foto: fotos/golden-key-salao-dos-sarcofagos.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular. Feliz Ano Novo, e até 2027!
+
 === 30/12/2026 | Golden Key: cores novas na Cripta e o Ryzen mais vivo
 jogo: golden-key
 A **Cripta** do Golden Key passou por mais uma rodada de pintura! Agora nenhuma cor manda sozinha na sala: cada material tem o seu tom, sempre **sombrio**, que só aparece perto do fogo.

@@ -7,6 +7,18 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Dec 31, 2026 | Golden Key: the Sarcophagus Hall and a third floor on the way
+jogo: golden-key
+It's the last day of the year, and the Golden Key **Crypt** keeps growing!
+
+- **New colors in the Sarcophagus Hall:** the blue that took over the room is gone. Now there are gray and brown walls with moss along the base, a floor of mixed stone slabs, fallen columns of pinkish stone and a brazier burning low.
+- **The hand-drawn look is now the default:** the pixelated dark fantasy style you have been following here is now the game's official look. If you prefer another one, you can switch in the settings.
+- **Third floor under construction:** you can already walk down a wide staircase and explore a maze of passages. For now it is almost all plain stone: decoration and enemies come later.
+
+[foto: ../../novidades/fotos/golden-key-salao-dos-sarcofagos.jpg]
+
+Golden Key (working title) is still **in production**, designed for mobile. Happy New Year, and see you in 2027!
+
 === Dec 30, 2026 | Golden Key: new colors in the Crypt and a livelier Ryzen
 jogo: golden-key
 The Golden Key **Crypt** has been through another round of painting! No single color rules a room anymore: each material has its own tone, always **dark**, showing up only near the fire.
