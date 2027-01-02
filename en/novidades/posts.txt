@@ -7,6 +7,19 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== Jan 2, 2027 | Golden Key: the third floor comes to life (with zombies that grab you)
+jogo: golden-key
+Our first news of 2027! The **third floor of the Crypt** in Golden Key was almost all plain stone at the turn of the year. Now it has decoration, enemies and chests.
+
+- **New places to explore:** a maze of passages, a corridor of reddish stone and a gallery with water tanks.
+- **Every corner has its residents:** rats, skeletons, goblins, captains, zombies and archers. Plus two chests for those who look carefully.
+- **A new look for the zombie:** greenish skin, sunken eyes and ragged clothes. It is also much lighter to run, with mobile in mind.
+- **New zombie attacks:** it grabs the hero by the shoulders, hits with a heavy slap and leaps at you. Watch for the crouch: that is the warning before the leap. If you dodge it, the zombie falls flat on the floor!
+
+[foto: ../../novidades/fotos/golden-key-zumbis-terceiro-andar.jpg]
+
+Golden Key (working title) is still **in production**, designed for mobile.
+
 === Dec 31, 2026 | Golden Key: the Sarcophagus Hall and a third floor on the way
 jogo: golden-key
 It's the last day of the year, and the Golden Key **Crypt** keeps growing!

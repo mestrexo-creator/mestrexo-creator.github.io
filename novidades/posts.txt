@@ -28,6 +28,19 @@
 
 # ---------- COMECE AQUI (post mais novo logo abaixo) ----------
 
+=== 02/01/2027 | Golden Key: o terceiro andar ganhou vida (e zumbis que agarram)
+jogo: golden-key
+Primeira novidade de 2027! O **terceiro andar da Cripta** do Golden Key, que na virada do ano era quase só pedra lisa, agora tem decoração, inimigos e baús.
+
+- **Lugares novos para explorar:** um labirinto de passagens, um corredor de pedra avermelhada e uma galeria com tanques de água.
+- **Cada canto tem seu morador:** ratos, esqueletos, goblins, capitães, zumbis e arqueiros. E dois baús para quem procurar bem.
+- **Zumbi de cara nova:** pele esverdeada, olhos fundos e roupa em trapos. Ele também ficou bem mais leve, pensando no celular.
+- **Zumbi com golpes novos:** ele segura o herói pelos ombros, dá tapa com peso e pula em cima de você. Repare quando ele se agacha: é o aviso do pulo. Se você escapar, ele cai no chão!
+
+[foto: fotos/golden-key-zumbis-terceiro-andar.jpg]
+
+O Golden Key (nome provisório) segue **em produção**, pensado para celular.
+
 === 31/12/2026 | Golden Key: o Salão dos Sarcófagos e um terceiro andar a caminho
 jogo: golden-key
 Último dia do ano, e a **Cripta** do Golden Key não para de crescer!
